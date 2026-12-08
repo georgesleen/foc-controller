@@ -1,0 +1,13 @@
+# KiCad local state, locks, backups, and recovery files
+*-backups/
+pcb/recovered/
+_autosave-*
+*.lck
+*.kicad_prl
+fp-info-cache
+
+# Simulation & test artifacts
+captures/
+.pytest_cache/
+__pycache__/
+*.py[cod]
