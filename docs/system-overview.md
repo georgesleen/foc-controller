@@ -105,15 +105,16 @@ flowchart TB
         TVS["TVS"]
         CAPS["Bulk caps"]
         CHOP["`**Brake chopper**
-        on 23 V · off 22.5 V`"]
+        on 22.8 V · off 22.2 V`"]
     end
 
     subgraph LOGIC["Logic power"]
+        AUXLDO["4.5 V aux LDO"]
         BUCK["5 V buck"]
         OR["Ideal-diode OR"]
         LDO["3.3 V LDO"]
         REF["2.5 V reference"]
-        GVDD["12 V gate supply"]
+        GVDD["11 V gate supply"]
     end
 
     MCU["Controller"]
@@ -123,27 +124,27 @@ flowchart TB
 
     USB -->|CC| PD
     USB -->|VBUS| EFUSE --> BUS
-    USB -.->|VBUS| OR
+    USB -.->|VBUS| AUXLDO -.->|4.5 V| OR
     XT60 --> RPP --> IBAT <--> BUS
     BUS --- TVS
     BUS --- CAPS
     BUS --- CHOP
-    BUS --> BUCK --> OR --> LDO -->|3.3 V| MCU
+    BUS --> BUCK -->|5 V| OR -->|4.5–5 V| LDO -->|3.3 V| MCU
     BUCK -->|5 V| ANALOG
     BUCK --> REF -->|2.5 V| ANALOG
-    BUS --> GVDD -->|12 V| DRV
+    BUS --> GVDD -->|11 V| DRV
     BUS --> BRIDGE
     PD -.->|I2C| MCU
     MCU -.->|enable| EFUSE
     MCU -.->|enable| RPP
-    MCU -.->|force / sense| CHOP
+    CHOP -.->|status| MCU
     classDef power fill:#f8d7d3,stroke:#c0392b,stroke-width:2px,color:#111
     classDef bus fill:#f8d7d3,stroke:#c0392b,stroke-width:4px,color:#111
     classDef logic fill:#d6e4fa,stroke:#2c5aa0,stroke-width:2px,color:#111
     classDef protect fill:#fbeec2,stroke:#b8860b,stroke-width:2px,color:#111
     classDef sense fill:#d7efd4,stroke:#2e7d32,stroke-width:2px,color:#111
     classDef ext fill:#ffffff,stroke:#8a94a6,stroke-width:1px,stroke-dasharray:4 3,color:#555
-    class USB,EFUSE,XT60,RPP,BUCK,GVDD power
+    class USB,EFUSE,XT60,RPP,AUXLDO,BUCK,GVDD power
     class BUS bus
     class PD,OR,LDO,REF logic
     class TVS,CAPS,CHOP protect
@@ -197,7 +198,7 @@ flowchart TB
     subgraph SENSE["Current sensing"]
         SHUNT["Phase shunts ×3"]
         INA["Current-sense amps ×3"]
-        ADC["Dual ADCs ×2"]
+        ADC["Simultaneous ADCs ×3"]
     end
 
     subgraph OCP["Overcurrent protection"]

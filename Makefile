@@ -13,10 +13,13 @@ captures:
 	cd $(KITEST_DIR) && nix develop --command bash -c \
 		'PATH="/run/current-system/sw/bin:$$PATH" PYTHONPATH=crates/kitest-py/python pytest -v -p kitest.pytest_plugin --captures --captures-dir=$(REPO_DIR)/captures $(REPO_DIR)/pcb/tests'
 
-# Open a capture file in kitest-scope: `make scope FILE=captures/usb_pd_20v_startup.kitest.json`
+# Open captures in kitest-scope (pass FILE=... for one, or omit to open all in tabs).
 scope:
-	@test -n "$(FILE)" || { echo "usage: make scope FILE=captures/<name>.kitest.json" >&2; exit 2; }
-	cd $(KITEST_DIR) && nix develop --command ./target/debug/kitest-scope $(abspath $(FILE))
+	@if [ -n "$(FILE)" ]; then \
+		cd $(KITEST_DIR) && nix develop --command ./target/debug/kitest-scope $(abspath $(FILE)); \
+	else \
+		cd $(KITEST_DIR) && nix develop --command ./target/debug/kitest-scope $(REPO_DIR)/captures/*.kitest.json; \
+	fi
 
 clean-captures:
 	rm -rf captures

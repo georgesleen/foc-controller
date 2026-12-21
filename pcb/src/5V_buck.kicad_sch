@@ -1,0 +1,5676 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "68d89a2b-dc31-4db6-9903-b963ff2c9f21")
+	(paper "A5")
+	(title_block
+		(title "5V Externally Compensated Buck")
+		(date "2026-12-21")
+		(rev "v1.0.0")
+		(company "George Sleen")
+	)
+	(lib_symbols
+		(symbol "GS_Capacitor_0603:C_0603_100nF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CC0603KRX7R9BB104"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C14663"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0603_100nF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0603_100nF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Capacitor_0603:C_0603_10pF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10pF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL10C100JB8NNNC"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C1634"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0603_10pF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0603_10pF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Capacitor_0603:C_0603_3.3nF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "3.3nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1613"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL10B332KB8NNNC"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C1613"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0603_3.3nF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0603_3.3nF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Capacitor_1206:C_1206_10uF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_1206_3216Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C13585.pdf"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL31A106KBHNNNE"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C13585"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "1206"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_1206_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1206_10uF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1206_10uF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Diodes:D_Schottky_550mV_3A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "550mV, 3A"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Diodes:D_SMA"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C8678.pdf"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic"
+				(at 0 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+				(at 0 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SS34"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C8678"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "SMA"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SS34.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "SS34"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "SUBCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_550mV_3A_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_550mV_3A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Inductors:L_6x6mm_15uH"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "15uH"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Inductors:L_TDK_VLS6045EX_VLS6045AF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-VLS6045EX-150M_C404502.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TDK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "VLS6045EX-150M"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C404502"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "SMD,6x6mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic shielded power 15uH 6045 VLS6045EX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "L_TDK_VLS6045* L_6x6mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_6x6mm_15uH_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_6x6mm_15uH_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0603:R_0603_150k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "150k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22807"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF1503T5E"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C22807"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0603_150k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0603_150k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0603:R_0603_27k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "27k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF2702T5E"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C22967"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0603_27k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0603_27k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0603:R_0603_5.1k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "5.1k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF5101T5E"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C23186"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0603_5.1k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0603_5.1k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0603:R_0603_51k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "51k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23196"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF5102T5E"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C23196"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0603_51k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0603_51k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Switching_Regulators:TPS54160DGQR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS54160DGQR"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_SO:MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL-EP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54160.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS54160DGQR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C13530"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "MSOP-10-EP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/TPS54160DGQR.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "TPS54160DGQR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "SUBCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "buck converter step-down switching regulator 60V 1.5A current mode COMP TPS54160 MSOP-10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*MSOP-10*EP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS54160DGQR_0_1"
+				(rectangle
+					(start -15.24 15.24)
+					(end 15.24 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "Buck Converter\n3.5-60V 1.5A\nExternal COMP"
+					(at 0 2.54 0)
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(symbol "TPS54160DGQR_1_1"
+				(pin passive line
+					(at 17.78 7.62 180)
+					(length 2.54)
+					(name "BOOT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 12.7 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -5.08 0)
+					(length 2.54)
+					(name "SS/TR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "RT/CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 17.78 12.7 180)
+					(length 2.54)
+					(name "PWRGD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -7.62 180)
+					(length 2.54)
+					(name "VSENSE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 -10.16 0)
+					(length 2.54)
+					(name "COMP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 17.78 0 180)
+					(length 2.54)
+					(name "PH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 2.54)
+					(hide yes)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text_box "No specific soft start needed"
+		(exclude_from_sim no)
+		(at 60.96 63.3611 0)
+		(size 10.16 3.9489)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "372f7bcd-1101-4afa-86a1-bfc4225d608d")
+	)
+	(text_box "5.035V"
+		(exclude_from_sim no)
+		(at 158.75 73.2734 0)
+		(size 6.35 2.9266)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "5f8cb552-e167-4fdb-a834-af1d01a22a2b")
+	)
+	(text_box "dI_L = 340mA_pp\n3.3mV ripple\n> 70deg phase margin\n"
+		(exclude_from_sim no)
+		(at 129.54 47.0988 0)
+		(size 13.97 4.9712)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "72975d6b-ebaa-4da2-9d62-ebea2bd7b778")
+	)
+	(text_box "Always enable (internal pull up)"
+		(exclude_from_sim no)
+		(at 60.96 58.42 0)
+		(size 11.43 3.9489)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "baf25d26-1db4-401c-ba01-baec7e6f228f")
+	)
+	(text_box "f_sw = 762kHz\nt_on_min = 288ns > 130ns limit"
+		(exclude_from_sim no)
+		(at 40.64 95.25 0)
+		(size 15.24 5.08)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "c7e4e3e9-6c21-4a62-9ffe-c8d3935b51aa")
+	)
+	(text_box "Compensation:\n---\nLoad pole = f_{p, mod} = 1/(2 pi R_{load} C_{out}) = 212 Hz (200mA) - 1.06 kHz (1.0A)\nESR zero = f_{z, esr} = 1/(2 pi (3mR) (20uF)) = 1.77 MHz\nSampling double pole = f_{sw}/2 = 381 kHz\n\n---\nR_comp = 51k => f_crossover = 25.0kHz, f_{sw}/30\nC_comp = 3.3nF => zero at f_{z, comp} = 1/(2 pi R_comp C_comp) = 946Hz\nC_hf = 10pF => hf roll-off pole at f_{p, hf} = 195kHz\n\n---\nPredicted phase margin = 75-80deg"
+		(exclude_from_sim no)
+		(at 15.24 118.11 0)
+		(size 43.18 15.24)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left top)
+		)
+		(uuid "f021dfa2-69ff-48bf-a199-b69193c2a189")
+	)
+	(junction
+		(at 156.21 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03ae16ab-d4a0-4abe-8706-40987d6b5b32")
+	)
+	(junction
+		(at 57.15 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2165507f-7a59-4441-9ed6-f16f41669692")
+	)
+	(junction
+		(at 170.18 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b1de6db-300b-4b2c-9ef9-25719b1a721a")
+	)
+	(junction
+		(at 116.84 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38bdcd59-c038-4413-802e-5906d46a724c")
+	)
+	(junction
+		(at 170.18 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f289d82-7c58-469b-99d7-95b367e577fc")
+	)
+	(junction
+		(at 44.45 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab978f81-2bf3-48c5-999f-575113a25fdd")
+	)
+	(junction
+		(at 143.51 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd19be65-859e-4a8d-abc8-69cadc218918")
+	)
+	(junction
+		(at 143.51 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdc2f326-bc15-4998-b55b-e3da91041af3")
+	)
+	(junction
+		(at 130.81 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d520f35b-9fbe-45bd-b847-cee1360e383a")
+	)
+	(junction
+		(at 68.58 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5da9d7d-c0d1-44bb-b105-26f808deacff")
+	)
+	(no_connect
+		(at 73.66 66.04)
+		(uuid "1c8b451e-ca2b-43f4-a69a-41f6e75dc154")
+	)
+	(no_connect
+		(at 109.22 48.26)
+		(uuid "41c21f91-6002-4e5c-b8d6-bf07f61a6892")
+	)
+	(no_connect
+		(at 73.66 55.88)
+		(uuid "f86183dc-33ff-4aec-9314-e5fcd8f87160")
+	)
+	(wire
+		(pts
+			(xy 116.84 60.96) (xy 130.81 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0777985f-98f1-4c6d-8cbc-9dbbb420a232")
+	)
+	(wire
+		(pts
+			(xy 44.45 48.26) (xy 57.15 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10502cc1-0b57-4280-a7c4-00dc74647e9b")
+	)
+	(wire
+		(pts
+			(xy 68.58 71.12) (xy 73.66 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10a1a901-8570-474b-989f-48b336c36d7b")
+	)
+	(wire
+		(pts
+			(xy 143.51 60.96) (xy 156.21 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115b5037-51bb-4796-93f2-43dd0e3106ec")
+	)
+	(wire
+		(pts
+			(xy 44.45 57.15) (xy 44.45 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cbf1e07-05b4-4379-adde-fd19552830ee")
+	)
+	(wire
+		(pts
+			(xy 140.97 60.96) (xy 143.51 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400b8e30-b5ec-42ae-aa4e-10635e6235a1")
+	)
+	(wire
+		(pts
+			(xy 143.51 68.58) (xy 156.21 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c45313-786a-4601-ab37-bc47018649b8")
+	)
+	(wire
+		(pts
+			(xy 109.22 53.34) (xy 116.84 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db42fcb-632d-4f1d-9af0-e4a6a7f7a079")
+	)
+	(wire
+		(pts
+			(xy 143.51 68.58) (xy 143.51 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641d5908-ade8-4acb-824d-f83cc4fa976e")
+	)
+	(wire
+		(pts
+			(xy 156.21 60.96) (xy 170.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "665320b3-e5fa-4bea-bc99-722d40797526")
+	)
+	(wire
+		(pts
+			(xy 161.29 71.12) (xy 170.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67a179bf-ca7c-4de5-aae2-37b4039f80e0")
+	)
+	(wire
+		(pts
+			(xy 130.81 68.58) (xy 130.81 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f415c76-2994-4790-9861-161c2f474f94")
+	)
+	(wire
+		(pts
+			(xy 170.18 86.36) (xy 170.18 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70086402-3fc0-49ca-a036-59b5792bc899")
+	)
+	(wire
+		(pts
+			(xy 57.15 49.53) (xy 57.15 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77040b62-56c1-428e-918f-16d69e8fc80a")
+	)
+	(wire
+		(pts
+			(xy 57.15 57.15) (xy 57.15 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81e0db35-661e-41e7-8e06-61cd79e1b924")
+	)
+	(wire
+		(pts
+			(xy 109.22 60.96) (xy 116.84 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887126c2-d9f5-480c-b622-20217b843c83")
+	)
+	(wire
+		(pts
+			(xy 170.18 60.96) (xy 184.15 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d99ef8d-066f-484f-afaf-29f9be332904")
+	)
+	(wire
+		(pts
+			(xy 57.15 48.26) (xy 73.66 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0356c24-b14e-4989-bf83-f49a7b47c07c")
+	)
+	(wire
+		(pts
+			(xy 31.75 48.26) (xy 44.45 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2c58710-712a-4c7c-be88-dce7ef4070a5")
+	)
+	(wire
+		(pts
+			(xy 68.58 71.12) (xy 68.58 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b39ce642-b28f-44a8-b993-0b3f3782d56c")
+	)
+	(wire
+		(pts
+			(xy 60.96 71.12) (xy 68.58 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba584d2e-1d00-4aa6-91df-c43b942ea72e")
+	)
+	(wire
+		(pts
+			(xy 48.26 80.01) (xy 48.26 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb9fa1e-45a5-4663-82da-2e4003315f3e")
+	)
+	(wire
+		(pts
+			(xy 44.45 48.26) (xy 44.45 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb053e1-2d55-4d8c-aec8-9157e5396f9a")
+	)
+	(wire
+		(pts
+			(xy 48.26 68.58) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1c4fecc-2ee5-4811-a056-48e31579a687")
+	)
+	(wire
+		(pts
+			(xy 48.26 68.58) (xy 48.26 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c31f5d6b-7d4b-4dda-96f8-0e0300affb96")
+	)
+	(wire
+		(pts
+			(xy 109.22 68.58) (xy 116.84 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48fc7c2-bd4c-4423-883f-1f9f64d290e9")
+	)
+	(wire
+		(pts
+			(xy 68.58 82.55) (xy 68.58 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c688f4d2-117c-4d61-a571-78a982c75da3")
+	)
+	(wire
+		(pts
+			(xy 91.44 78.74) (xy 91.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8a470c8-24c9-4aa0-b7c7-8b74e64d1c93")
+	)
+	(wire
+		(pts
+			(xy 133.35 60.96) (xy 130.81 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfeed431-e06b-4610-8c3b-73ab3f3d27cd")
+	)
+	(wire
+		(pts
+			(xy 170.18 71.12) (xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d07e34b4-e80c-4926-9299-7db467ae81f2")
+	)
+	(wire
+		(pts
+			(xy 60.96 86.36) (xy 68.58 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e08e4fd6-2641-4051-ba9a-e21fd0bba619")
+	)
+	(wire
+		(pts
+			(xy 170.18 71.12) (xy 170.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe61a864-6c0d-4e3a-ae57-549aa326975a")
+	)
+	(image
+		(at 55.88 26.67)
+		(uuid "06e5d5fb-87b8-4aa1-9952-e71161bd056c")
+		(data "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"
+		)
+	)
+	(label "VSENSE"
+		(at 116.84 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52ef4889-fc59-418b-874e-ba162c6df79e")
+	)
+	(label "VSENSE"
+		(at 161.29 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "607b9118-3942-45d4-969d-183d477f918f")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 57.15 58.42 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1daac2a0-9341-4e47-b6db-208c71bc0392")
+	)
+	(hierarchical_label "5V"
+		(shape output)
+		(at 184.15 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33463c32-5843-4b0d-84a3-6a2bc6e89aa0")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 91.44 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "451cbd12-369e-4d27-9eb4-9df42858e030")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 48.26 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "560ddc44-afbd-434b-9ebe-e32855f61f5d")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 143.51 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cdc2e8b-cbc2-441e-82a1-f18377fa7de2")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 44.45 58.42 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c2e911d-880d-4e25-b88f-e9d996872b4d")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 170.18 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5c9fa9d-a404-4d8b-9bff-b448459b63ea")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 68.58 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b99c7968-3ab3-4c47-b54d-61fdfe4736bf")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 130.81 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d2e01559-a1da-4f31-8d38-c03b118271c4")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 31.75 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8281f9d-8ae2-4193-a7a4-2ddbf88df305")
+	)
+	(symbol
+		(lib_id "GS_Capacitor_1206:C_1206_10uF")
+		(at 44.45 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "063c79f0-bf23-42a1-989d-239ca6b98b56")
+		(property "Reference" "C79"
+			(at 48.26 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 48.26 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_1206_3216Metric"
+			(at 44.45 30.988 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C13585.pdf"
+			(at 44.45 39.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic"
+			(at 44.45 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 44.45 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 44.45 36.068 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C13585"
+			(at 44.45 41.402 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 44.45 32.766 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 44.45 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "695e7a49-2c3f-4d69-b5b6-c513021c6717")
+		)
+		(pin "2"
+			(uuid "dbdda576-0f37-4d1a-ab40-08baa777d873")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_3.3nF")
+		(at 60.96 82.55 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "195f34f0-feb2-45e4-a00e-ce9c98c65b6a")
+		(property "Reference" "C83"
+			(at 57.15 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3nF"
+			(at 57.15 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 60.96 60.198 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1613"
+			(at 60.96 68.834 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.3nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+			(at 60.96 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 60.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B332KB8NNNC"
+			(at 60.96 65.278 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C1613"
+			(at 60.96 70.612 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 60.96 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 60.96 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d56e38e0-5482-49d6-b11b-96723d7d813d")
+		)
+		(pin "2"
+			(uuid "0269f9b8-faf5-4234-b899-7f0427d8c2fa")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Resistor_0603:R_0603_27k")
+		(at 170.18 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a3bb80d-f233-44b4-8c4f-a01a75d21ddc")
+		(property "Reference" "R34"
+			(at 172.72 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27k"
+			(at 172.72 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(at 170.18 42.672 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
+			(at 170.18 45.212 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(at 170.434 37.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 170.18 32.004 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2702T5E"
+			(at 170.18 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C22967"
+			(at 170.18 35.814 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 170.18 33.782 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 170.18 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdb1a391-597e-451d-9c9b-b7244de1cbac")
+		)
+		(pin "2"
+			(uuid "b61df1f0-b992-4461-bef4-13ea73617afe")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Diodes:D_Schottky_550mV_3A")
+		(at 130.81 64.77 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "243d22fb-4f02-4532-9b0f-ed5d5bbf7414")
+		(property "Reference" "D7"
+			(at 128.27 63.1824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "550mV, 3A"
+			(at 128.27 65.7224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Diodes:D_SMA"
+			(at 123.19 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C8678.pdf"
+			(at 115.57 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky Diode, 550mV Forward Drop at 3A, 40V Max Voltage, 3A Max Current, 500uA Reverse Leakage at 40V, JLC Basic"
+			(at 113.03 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
+			(at 110.49 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 118.11 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C8678"
+			(at 107.95 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SMA"
+			(at 120.65 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SS34.lib"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "SS34"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 130.81 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9af7702e-2a3b-48ec-bc4c-f603d2c14fce")
+		)
+		(pin "2"
+			(uuid "446c8861-4779-48cc-86fc-625d294daa65")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Resistor_0603:R_0603_150k")
+		(at 48.26 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f3546ee-f830-4d6c-a979-345080415434")
+		(property "Reference" "R33"
+			(at 45.72 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "150k"
+			(at 45.72 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(at 48.26 54.102 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22807"
+			(at 48.26 56.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "150k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(at 48.514 49.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 48.26 43.434 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1503T5E"
+			(at 48.26 51.562 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C22807"
+			(at 48.26 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 48.26 45.212 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a39de895-00b8-4073-9d94-0a7c9be52d0b")
+		)
+		(pin "2"
+			(uuid "9ec0563a-6930-4555-8c54-2ac399e8f156")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_1206:C_1206_10uF")
+		(at 143.51 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60c959b0-5057-4028-9aad-a769913d75a7")
+		(property "Reference" "C81"
+			(at 147.32 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 147.32 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_1206_3216Metric"
+			(at 143.51 42.418 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C13585.pdf"
+			(at 143.51 51.054 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic"
+			(at 143.51 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 143.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 143.51 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C13585"
+			(at 143.51 52.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 143.51 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 143.51 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baad46e6-9e1c-4c04-81db-e61d1608ccf9")
+		)
+		(pin "2"
+			(uuid "ddb26d50-b0e1-4fca-b30c-60bc6c377d1c")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Resistor_0603:R_0603_5.1k")
+		(at 170.18 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7570389f-123b-4269-b46c-148b2a28a192")
+		(property "Reference" "R35"
+			(at 172.72 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 172.72 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(at 170.18 55.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
+			(at 170.18 57.912 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(at 170.434 50.546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 170.18 44.704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5101T5E"
+			(at 170.18 52.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C23186"
+			(at 170.18 48.514 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 170.18 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 170.18 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0db5f1e7-3faa-475e-8dc5-4e7583d41702")
+		)
+		(pin "1"
+			(uuid "e0d628fd-2f1c-4bde-89b3-6677ec9b78b8")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_1206:C_1206_10uF")
+		(at 156.21 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f743528-fb90-4a15-b9fc-48004501e276")
+		(property "Reference" "C82"
+			(at 160.02 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 160.02 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_1206_3216Metric"
+			(at 156.21 42.418 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C13585.pdf"
+			(at 156.21 51.054 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 10% Unpolarized Capacitor, 50V Max Voltage, X5R, JLC Basic"
+			(at 156.21 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 156.21 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 156.21 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C13585"
+			(at 156.21 52.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 156.21 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 156.21 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca2a1862-c354-45eb-a104-d3ce41cb202b")
+		)
+		(pin "2"
+			(uuid "f76ba803-69d3-488d-a26e-83cb33a86d2d")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Switching_Regulators:TPS54160DGQR")
+		(at 91.44 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9186b2da-deb9-4d46-a07e-f4c7e38fcf45")
+		(property "Reference" "U10"
+			(at 91.44 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS54160DGQR"
+			(at 91.44 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GS_SO:MSOP-10_L3.0-W3.0-P0.50-LS5.0-BL-EP"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54160.pdf"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Adjustable step-down buck converter, 3.5V-60V input, 1.5A output, 100kHz-2.5MHz, external COMP, MSOP-10-EP, JLC Extended"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS54160DGQR"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C13530"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "MSOP-10-EP"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/TPS54160DGQR.lib"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "TPS54160DGQR"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "1b3473bd-f6df-470b-af70-36efce7907ce")
+		)
+		(pin "10"
+			(uuid "cef7a975-e3d3-46b3-87c4-4aed86cafd81")
+		)
+		(pin "11"
+			(uuid "06ad45dd-296f-4450-84cb-7261a69f5b60")
+		)
+		(pin "7"
+			(uuid "e2dced83-bff8-4ea6-8fad-e96f9f67af0c")
+		)
+		(pin "5"
+			(uuid "0bddb1e1-710d-4e8c-a09b-2e6e04eaedf7")
+		)
+		(pin "4"
+			(uuid "29a800a6-f0f8-4a4a-b21a-a31a0b1ea8ab")
+		)
+		(pin "3"
+			(uuid "5cf6d003-c241-4ac6-97b4-1ee68bf172f1")
+		)
+		(pin "2"
+			(uuid "62f7264a-04d4-4514-9784-196d31245f9a")
+		)
+		(pin "8"
+			(uuid "f7e5d2a5-1eeb-4a8e-8c5e-b47328493541")
+		)
+		(pin "1"
+			(uuid "a28e86ea-336a-4f78-a75f-5465a1ad1fc5")
+		)
+		(pin "6"
+			(uuid "491258dd-a9ea-464c-b9e6-af4c35eac1fa")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_10pF")
+		(at 68.58 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96f2e4f8-5ebf-41b7-aed5-fc6aeda79bd9")
+		(property "Reference" "C84"
+			(at 72.39 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10pF"
+			(at 72.39 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 68.58 56.388 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
+			(at 68.58 65.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
+			(at 68.58 62.992 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 68.58 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10C100JB8NNNC"
+			(at 68.58 61.468 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C1634"
+			(at 68.58 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 68.58 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 68.58 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "11f1fc2f-5f1f-4e70-9177-23ac5573f25a")
+		)
+		(pin "1"
+			(uuid "2431fc0b-701a-4327-89b4-ecdded6a9808")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Inductors:L_6x6mm_15uH")
+		(at 137.16 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0f765f1-660d-442e-b1bb-a314e2a060c5")
+		(property "Reference" "L1"
+			(at 137.16 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15uH"
+			(at 137.16 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GS_Inductors:L_TDK_VLS6045EX_VLS6045AF"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TDK-VLS6045EX-150M_C404502.pdf"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor, 2.5A Rated Current, 15uH 20%, 3.1A Saturation Current, 75mR DC Resistance, Shielded, JLC Extended"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "VLS6045EX-150M"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C404502"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SMD,6x6mm"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Extended"
+			(at 137.16 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c4067e2-b82c-4b3f-973e-f877b5c9e4a8")
+		)
+		(pin "2"
+			(uuid "439a63ef-f156-4a32-bc4d-3fd22bad3c47")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(at 57.15 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca2a8bd0-1f78-4a20-a30f-de148cb92e29")
+		(property "Reference" "C80"
+			(at 60.96 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 60.96 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 57.15 30.988 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+			(at 57.15 39.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+			(at 57.15 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 57.15 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 57.15 36.068 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C14663"
+			(at 57.15 41.402 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 57.15 32.766 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 57.15 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "266334e3-6a2e-40cc-8aa7-7f9c66c55a98")
+		)
+		(pin "2"
+			(uuid "79ecb8c5-9851-4977-aa7d-95e08d609f07")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(at 116.84 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd54ef13-b5d1-4db1-bf0f-c8d9dec0e9a7")
+		(property "Reference" "C78"
+			(at 120.65 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 120.65 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 116.84 34.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+			(at 116.84 43.434 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+			(at 116.84 41.402 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 116.84 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 116.84 39.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C14663"
+			(at 116.84 45.212 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 116.84 36.576 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 116.84 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8e6a8f1a-546d-4a5e-bbdd-6c40250ec405")
+		)
+		(pin "1"
+			(uuid "8ea93a57-cef6-4977-a8c9-43f7f5212efb")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "C78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Resistor_0603:R_0603_51k")
+		(at 60.96 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4897d51-1945-465d-9e5d-b3a1ae72918b")
+		(property "Reference" "R36"
+			(at 58.42 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "51k"
+			(at 58.42 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(at 60.96 52.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23196"
+			(at 60.96 55.372 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "51k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(at 61.214 48.006 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 60.96 42.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5102T5E"
+			(at 60.96 50.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C23196"
+			(at 60.96 45.974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 60.96 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 60.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d21e3d9-2b79-4940-8e3e-17ddbd108606")
+		)
+		(pin "2"
+			(uuid "cc6af839-17aa-4c83-8026-4dbbed630c81")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

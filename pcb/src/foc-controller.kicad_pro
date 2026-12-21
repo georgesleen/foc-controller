@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v1.0.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -624,7 +624,12 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "I2C": [
+        "SCL",
+        "SDA"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -665,7 +670,7 @@
         "uuid": "141e357a-700a-49b1-b4b3-5b76fe842061"
       }
     ],
-    "used_designators": "#PWR1-15,C1-76,D1-6,J1-3,Q1-8,R1-30,U1,U3-5,USB1",
+    "used_designators": "#PWR1-23,C1-84,D1-7,J1-3,L1,Q1-8,R1-36,U1,U3-10,USB1",
     "variants": []
   },
   "sheets": [
@@ -688,6 +693,18 @@
     [
       "a183d893-edec-4b01-a528-e4660e0a54e0",
       "2.5V Reference"
+    ],
+    [
+      "ed6773bc-1202-4b37-b9a2-d78b38e3a8f7",
+      "PD Negotiation"
+    ],
+    [
+      "a18c56ce-f43f-4148-87cd-1fee592a9417",
+      "MCU Power Management"
+    ],
+    [
+      "76874d38-1bef-4b86-9e68-e418a520b394",
+      "5V Buck"
     ]
   ],
   "text_variables": {},
