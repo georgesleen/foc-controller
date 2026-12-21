@@ -5,7 +5,7 @@
 	(uuid "f4694ac8-743e-4b68-9fb3-69e5c3921350")
 	(paper "A4")
 	(title_block
-		(title "Power Protection")
+		(title "Power Muxing")
 		(date "2026-12-08")
 		(rev "v1.0.0")
 		(company "George Sleen")
@@ -5421,12 +5421,6 @@
 		(uuid "089b4830-7ee0-48ca-89e3-2c139feb52c9")
 	)
 	(junction
-		(at 224.79 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b5a5bf7-34e7-4d49-a0fa-f96248b84ecb")
-	)
-	(junction
 		(at 254 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5654,7 +5648,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 41.91) (xy 224.79 41.91)
+			(xy 208.28 41.91) (xy 262.89 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5904,16 +5898,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 71.12) (xy 262.89 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b7621d2-2138-42c7-8bb8-ff200aad9c09")
-	)
-	(wire
-		(pts
 			(xy 123.19 118.11) (xy 149.86 118.11)
 		)
 		(stroke
@@ -5971,16 +5955,6 @@
 			(type default)
 		)
 		(uuid "69d300ad-d01d-4bdf-a94a-183a4c1933e6")
-	)
-	(wire
-		(pts
-			(xy 224.79 52.07) (xy 224.79 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b55996d-45ef-4877-8063-6057b00767f2")
 	)
 	(wire
 		(pts
@@ -6324,16 +6298,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 52.07) (xy 224.79 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d96ee28b-533e-4287-999f-6241f2096177")
-	)
-	(wire
-		(pts
 			(xy 190.5 133.35) (xy 199.39 133.35)
 		)
 		(stroke
@@ -6401,16 +6365,6 @@
 			(type default)
 		)
 		(uuid "f84606b3-6f32-4fa8-8607-71e69a6b4182")
-	)
-	(wire
-		(pts
-			(xy 224.79 41.91) (xy 262.89 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f980e7a0-7a50-4ea1-acd1-ecdf72fbeefc")
 	)
 	(wire
 		(pts
@@ -7173,17 +7127,6 @@
 			(justify right)
 		)
 		(uuid "07ca956b-4761-49f1-ba57-4204551a5bfa")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 262.89 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "14103e2d-71d4-4494-b958-1bfb37adc2fa")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -12858,72 +12801,6 @@
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/790dc9f6-143f-4bc1-aac5-0af16e23104f"
 					(reference "R17")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 232.41 49.53)
-		(size 21.59 24.13)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 233 170 1)
-		)
-		(uuid "cccec8b7-cadd-4dab-8b82-191e473bb0c2")
-		(property "Sheetname" "Bus Capacitance"
-			(at 232.41 48.8184 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "cap-bank.kicad_sch"
-			(at 232.41 74.2446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "GND" input
-			(at 254 71.12 0)
-			(uuid "e648d846-73c2-46b3-bc2d-78c2f3e03a65")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VIN" input
-			(at 232.41 52.07 180)
-			(uuid "faf5c046-b42a-4c12-a278-a9ef05fea84d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/790dc9f6-143f-4bc1-aac5-0af16e23104f"
-					(page "4")
 				)
 			)
 		)
