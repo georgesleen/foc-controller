@@ -2063,6 +2063,27 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 87.63) (xy 193.04 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e21307d-e160-5924-8691-070e5a92e402")
+	)
+	(hierarchical_label "VLOGIC"
+		(shape output)
+		(at 193.04 80.01 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b99a4a85-532b-5027-9222-9ab3d8ff6dfd")
+	)
+	(wire
+		(pts
 			(xy 208.28 92.71) (xy 209.55 92.71)
 		)
 		(stroke
