@@ -10,8 +10,9 @@ Verifies the MCU IO sheet:
 - RGB status LED supplied inside its range from VLOGIC, with the 3.3 V GPIO
   crossing its data input thresholds
 - CAN transceiver loopback, and JP1 placing the 120 ohm termination
-- JP2 selecting 3.3 V or 5 V for the encoder connector
-- Qwiic pull-ups to 3.3 V
+- JP3 selecting 3.3 V or 5 V for the encoder connector
+- Qwiic pull-ups to 3.3 V, which cutting JP2 removes
+- RC header pin 2 isolated from 5 V unless JP4 is bridged
 """
 
 from __future__ import annotations
@@ -48,6 +49,13 @@ HOTTEST_C = 120.0
 # Divider voltages outside the working range, which firmware reads as a fault.
 NTC_SHORTED_BELOW = 0.1
 NTC_OPEN_ABOVE = 3.2
+QWIIC_PULL_UP_OHMS = 5.1e3
+# RC header pin 2.
+RC_POWER_PIN = "Net-_J11-Pin_2_"
+# A typical RC BEC output, set above the board's 5 V.
+EXTERNAL_BEC = 6.0
+# Highest current through an open jumper that still counts as no connection.
+OPEN_LEAKAGE_MAX = 1e-6
 
 
 @pytest.fixture(scope="module")
@@ -220,10 +228,10 @@ def test_jp1_places_the_120_ohm_termination_across_the_bus(
 
 
 @pytest.mark.parametrize(("position", "volts"), [(None, 3.3), ("2-3", 5.0)])
-def test_jp2_selects_the_encoder_supply(
+def test_jp3_selects_the_encoder_supply(
     ng: kitest.Ngspice, design: kitest.Design, position: str | None, volts: float
 ) -> None:
-    positions = {"JP2": position} if position else None
+    positions = {"JP3": position} if position else None
     point = op(ng, netlist(design, positions))
     assert point.node("Net-_J9-Pin_1_").near(volts, kitest.Tolerance.abs(0.01))
 
@@ -232,3 +240,26 @@ def test_jp2_selects_the_encoder_supply(
 def test_qwiic_lines_idle_at_3_3_v(ng: kitest.Ngspice, design: kitest.Design, node: str) -> None:
     point = op(ng, netlist(design))
     assert point.node(node).near(3.3, kitest.Tolerance.abs(0.01))
+
+
+@pytest.mark.parametrize(("position", "sunk"), [(None, 3.3 / QWIIC_PULL_UP_OHMS), ("open", 0.0)])
+def test_cutting_jp2_removes_the_qwiic_pull_ups(
+    ng: kitest.Ngspice, design: kitest.Design, position: str | None, sunk: float
+) -> None:
+    positions = {"JP2": position} if position else None
+    # A Qwiic device holds SDA low.
+    point = op(ng, netlist(design, positions), QWIIC_SDA=0.0)
+    assert point.supply("/QWIIC_SDA").near(-sunk, kitest.Tolerance.abs(OPEN_LEAKAGE_MAX))
+
+
+def test_rc_pin_2_does_not_meet_an_external_bec_by_default(
+    ng: kitest.Ngspice, design: kitest.Design
+) -> None:
+    supplies = [kitest.DcSupply(node, v) for node, v in DRIVEN.items()]
+    point = ng.run_op(netlist(design), [*supplies, kitest.DcSupply(RC_POWER_PIN, EXTERNAL_BEC)])
+    assert abs(point.supply(RC_POWER_PIN).amps()) < OPEN_LEAKAGE_MAX
+
+
+def test_bridging_jp4_puts_5_v_on_rc_pin_2(ng: kitest.Ngspice, design: kitest.Design) -> None:
+    point = op(ng, netlist(design, {"JP4": "closed"}))
+    assert point.node(RC_POWER_PIN).near(5.0, kitest.Tolerance.abs(0.01))

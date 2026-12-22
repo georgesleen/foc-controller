@@ -2263,6 +2263,206 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "GS_Virtual:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2-pole Solder Jumper, bridged"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SPICE Warning Override" "Virtual Part"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "GS_Connectors:ZX-SH1.0-6PWT"
 			(pin_names
 				(offset 1.016)
@@ -6960,7 +7160,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_5.1k")
-		(at 167.64 22.86 0)
+		(at 162.56 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6970,7 +7170,7 @@
 		(dnp no)
 		(uuid "c570fa64-04e9-552d-aaad-9a285f5fce87")
 		(property "Reference" "R89"
-			(at 170.18 21.59 0)
+			(at 165.1 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6981,7 +7181,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 170.18 24.13 0)
+			(at 165.1 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6992,7 +7192,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7003,7 +7203,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7014,7 +7214,7 @@
 			)
 		)
 		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7025,7 +7225,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7036,7 +7236,7 @@
 			)
 		)
 		(property "MPN" "0603WAF5101T5E"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7047,7 +7247,7 @@
 			)
 		)
 		(property "LCSC ID" "C23186"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7058,7 +7258,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7069,7 +7269,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 167.64 22.86 0)
+			(at 162.56 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7096,7 +7296,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 19.05) (xy 167.64 16.51)
+			(xy 162.56 26.67) (xy 162.56 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7104,36 +7304,15 @@
 		)
 		(uuid "62772980-23ee-5a4e-bfb1-0ce5b42a37b4")
 	)
-	(hierarchical_label "3.3V"
-		(shape input)
-		(at 167.64 16.51 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8aff601e-9a46-57f8-a5d6-a516c8079ad8")
-	)
-	(wire
-		(pts
-			(xy 167.64 26.67) (xy 167.64 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a652a2fb-2b89-5785-8423-9d7cb3013e31")
-	)
 	(junction
-		(at 167.64 33.02)
+		(at 162.56 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9045ba39-04d6-5d83-a2f6-845e517da06f")
+		(uuid "df1f24ec-c123-5f02-80a0-3c3f9698cf9a")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_5.1k")
-		(at 172.72 41.91 0)
+		(at 172.72 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7141,9 +7320,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bf1ec429-67df-5ef8-9407-902d3458d002")
+		(uuid "dfd234d3-6821-5daa-b7b9-18a7e45ac261")
 		(property "Reference" "R90"
-			(at 175.26 40.64 0)
+			(at 175.26 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7154,7 +7333,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 175.26 43.18 0)
+			(at 175.26 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7165,7 +7344,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7176,7 +7355,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7187,7 +7366,7 @@
 			)
 		)
 		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7198,7 +7377,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7209,7 +7388,7 @@
 			)
 		)
 		(property "MPN" "0603WAF5101T5E"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7220,7 +7399,7 @@
 			)
 		)
 		(property "LCSC ID" "C23186"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7231,7 +7410,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7242,7 +7421,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 172.72 41.91 0)
+			(at 172.72 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7253,10 +7432,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0bf50b08-f09f-574f-a046-c68ca1637ef7")
+			(uuid "d51d6244-73c7-5b92-bc90-650f912ad7e7")
 		)
 		(pin "2"
-			(uuid "bbfd055d-4e6e-52aa-a000-172737ba5d48")
+			(uuid "c110d18d-b069-5c04-8b05-5d80ab0623fb")
 		)
 		(instances
 			(project "foc-controller"
@@ -7269,45 +7448,161 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 38.1) (xy 172.72 35.56)
+			(xy 172.72 26.67) (xy 172.72 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "29d6fdd1-1642-58f4-b00b-dbe7d74600bb")
+		(uuid "67c39654-79cb-5ccd-b139-7456d40039a7")
 	)
 	(junction
 		(at 172.72 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "084a0570-9410-515e-9da2-732c6fd4baa6")
+		(uuid "ea75688f-610a-53d1-887e-0afba68dbba3")
+	)
+	(symbol
+		(lib_id "GS_Virtual:SolderJumper_2_Bridged")
+		(at 185.42 19.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e894190-7c88-5189-b4d2-8590fba52403")
+		(property "Reference" "JP2"
+			(at 185.42 13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Pull-ups"
+			(at 185.42 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+			(at 185.42 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2-pole Solder Jumper, bridged"
+			(at 185.42 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPICE Warning Override" "Virtual Part"
+			(at 185.42 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b16f5acd-a5fd-50fd-a167-25e281315581")
+		)
+		(pin "2"
+			(uuid "a0c4a370-5979-53e2-970a-6d732feb060e")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 172.72 45.72) (xy 172.72 48.26)
+			(xy 162.56 19.05) (xy 172.72 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f57efed-b634-5333-b5c7-87c2f9ae4907")
+		(uuid "89ab14ce-9a6e-5d26-b75b-f8621b6e1afe")
+	)
+	(wire
+		(pts
+			(xy 172.72 19.05) (xy 180.34 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74aa8a29-c3b5-5990-a12b-29699365e1c3")
+	)
+	(junction
+		(at 172.72 19.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f63b31c-c2f7-59b0-be20-1795966a14a7")
+	)
+	(wire
+		(pts
+			(xy 190.5 19.05) (xy 193.04 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d851daf1-1d44-5524-9e39-cbb25ae214a9")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 172.72 48.26 270)
+		(at 193.04 19.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "5fc2430b-dd61-502f-bd1f-f7d2f3392747")
+		(uuid "abb2b42d-d98e-5d36-9d58-d6380f0ae703")
 	)
-	(text_box "Qwiic (JST-SH 4P): 1 GND, 2 3.3V, 3 SDA, 4 SCL"
+	(text_box "Qwiic (JST-SH 4P): 1 GND, 2 3.3V, 3 SDA, 4 SCL. Cut the pull-up jumper to remove both 5.1k pull-ups."
 		(exclude_from_sim no)
 		(at 205.74 25.4 0)
-		(size 50.8 3.81)
+		(size 50.8 8.89)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -7322,7 +7617,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8ddf0f5e-85a8-5814-806d-53dec5d34ee6")
+		(uuid "39018144-0a7d-5e86-9957-6fe62b66395e")
 	)
 	(symbol
 		(lib_id "GS_Connectors:ZX-SH1.0-6PWT")
@@ -7334,7 +7629,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0dfdf35a-6541-5fc2-8a1a-8e9038d07259")
+		(uuid "f9c5140a-0189-54e1-bbe1-9b525df8ae8b")
 		(property "Reference" "J9"
 			(at 190.5 59.69 0)
 			(show_name no)
@@ -7455,25 +7750,25 @@
 			)
 		)
 		(pin "1"
-			(uuid "9706b228-f9ce-58ea-a1af-2b99f4a3d46e")
+			(uuid "7baef922-1e3e-5661-b259-6d228e3a45a3")
 		)
 		(pin "2"
-			(uuid "f3ca25c6-a344-50a5-a936-562edb18ed33")
+			(uuid "08114384-8cf3-5b0f-b9e1-2f638ad5e6db")
 		)
 		(pin "3"
-			(uuid "73798b16-edf3-5d7f-974c-402f309b5371")
+			(uuid "7cfa79dc-6fdc-5f86-b79c-845856d55e84")
 		)
 		(pin "4"
-			(uuid "b3f86c73-0bc4-5f4d-895c-1f5cd06921df")
+			(uuid "ac8de5f5-a468-5fd9-9de7-ab295a7c1c51")
 		)
 		(pin "5"
-			(uuid "7d8b2c7e-4e2c-5fb0-8cb5-e80a9e8aed6e")
+			(uuid "1a2a90e2-0f39-515e-8cee-e54fbb9a33bf")
 		)
 		(pin "6"
-			(uuid "39ea03b6-8696-573d-b408-2ac449a99a22")
+			(uuid "3987b7f3-98be-5b83-be4b-198a6b3cbc4d")
 		)
 		(pin "MP"
-			(uuid "afd7e159-eeba-5583-8540-54efe17b7196")
+			(uuid "a7f14f82-4c02-5647-abaf-9711e69e4b4d")
 		)
 		(instances
 			(project "foc-controller"
@@ -7494,8 +7789,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "106435a5-e0f9-5de3-965c-a22b9525a56f")
-		(property "Reference" "JP2"
+		(uuid "0297fb12-9054-57f9-b24a-3ddd75d7ab58")
+		(property "Reference" "JP3"
 			(at 175.26 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7560,18 +7855,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "b45fec2a-8b98-5890-bd94-a4935daf78b4")
+			(uuid "6d6cde01-8297-5459-8eed-7e641c5c1619")
 		)
 		(pin "2"
-			(uuid "09b4dc75-0213-512f-94df-a072c3661efb")
+			(uuid "ce6ecd8f-3e90-5b44-aa5c-50d66a15d814")
 		)
 		(pin "3"
-			(uuid "b1b9ddcd-acd3-5513-8c34-5f46c55e204e")
+			(uuid "92eac969-3633-5aec-b2e1-9bee87b5c189")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "JP2")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -7585,7 +7880,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4561bfa4-1a58-5e78-b740-1ece5c91629a")
+		(uuid "3f9c52d7-0d62-532c-a09e-583cef4335f8")
 	)
 	(wire
 		(pts
@@ -7595,7 +7890,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "75fff5d1-1bed-5445-81c0-cab18d100bd0")
+		(uuid "981e8344-d4ad-5143-a53b-7561bd6b88cf")
 	)
 	(wire
 		(pts
@@ -7605,7 +7900,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a315e5a0-3ee9-5b60-b6ad-80b720139e2c")
+		(uuid "91f3b403-3028-50d7-a608-b32684ebb674")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -7616,7 +7911,7 @@
 			)
 			(justify right)
 		)
-		(uuid "41f39b0e-b5d0-512e-bbde-d577102a44ff")
+		(uuid "531c66b4-fb85-5666-ba54-24a5272874a0")
 	)
 	(wire
 		(pts
@@ -7626,7 +7921,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f9c52d7-0d62-532c-a09e-583cef4335f8")
+		(uuid "04dc2ad1-efae-516f-8bc5-19c4ec3eef2f")
 	)
 	(wire
 		(pts
@@ -7636,7 +7931,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "981e8344-d4ad-5143-a53b-7561bd6b88cf")
+		(uuid "05311a2c-258d-5b6e-8d60-20b30f2d4ff2")
 	)
 	(hierarchical_label "5V"
 		(shape input)
@@ -7647,7 +7942,7 @@
 			)
 			(justify left)
 		)
-		(uuid "af6dce88-bb03-5d26-8a22-31d8fe3e550d")
+		(uuid "65bf6bf6-98f8-555b-af3a-404cfd01ac88")
 	)
 	(wire
 		(pts
@@ -7657,7 +7952,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b732388c-503d-5564-97fc-7a854da9fc5d")
+		(uuid "b77e3524-04e2-5ca5-9396-60180e1819fa")
 	)
 	(hierarchical_label "ENC_CS"
 		(shape input)
@@ -7668,7 +7963,7 @@
 			)
 			(justify right)
 		)
-		(uuid "746ecf9e-a419-560b-9e1e-812eb0ae381b")
+		(uuid "05dfab3d-5fe3-5825-b5f5-3cfb86b57475")
 	)
 	(wire
 		(pts
@@ -7678,7 +7973,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "05311a2c-258d-5b6e-8d60-20b30f2d4ff2")
+		(uuid "576a5710-64ca-5df2-ba0f-4fbf316c0b34")
 	)
 	(hierarchical_label "ENC_SCK"
 		(shape input)
@@ -7689,7 +7984,7 @@
 			)
 			(justify right)
 		)
-		(uuid "65bf6bf6-98f8-555b-af3a-404cfd01ac88")
+		(uuid "e32fef39-ea60-5140-bafa-226ee011df8e")
 	)
 	(wire
 		(pts
@@ -7699,7 +7994,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b77e3524-04e2-5ca5-9396-60180e1819fa")
+		(uuid "ab7b6f5f-0964-534d-bf15-0683605cdd5f")
 	)
 	(hierarchical_label "ENC_MISO"
 		(shape output)
@@ -7710,7 +8005,7 @@
 			)
 			(justify right)
 		)
-		(uuid "05dfab3d-5fe3-5825-b5f5-3cfb86b57475")
+		(uuid "4ef10e0d-c4eb-533a-baa6-9bce5c16bba5")
 	)
 	(wire
 		(pts
@@ -7720,7 +8015,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "576a5710-64ca-5df2-ba0f-4fbf316c0b34")
+		(uuid "027cc2fd-e15e-5925-b17c-51fe09915568")
 	)
 	(hierarchical_label "ENC_MOSI"
 		(shape input)
@@ -7731,7 +8026,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e32fef39-ea60-5140-bafa-226ee011df8e")
+		(uuid "cfc3ce6e-e5e7-5283-aca1-d88e34b193a6")
 	)
 	(wire
 		(pts
@@ -7741,7 +8036,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab7b6f5f-0964-534d-bf15-0683605cdd5f")
+		(uuid "1d0e1636-a63b-532f-b438-24b06fc066f6")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -7752,7 +8047,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4ef10e0d-c4eb-533a-baa6-9bce5c16bba5")
+		(uuid "6aaab8f3-8610-526a-9654-65867587cdf7")
 	)
 	(wire
 		(pts
@@ -7762,7 +8057,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "027cc2fd-e15e-5925-b17c-51fe09915568")
+		(uuid "8c93cfe7-c367-5708-ab02-abe8fd3aa201")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -7773,7 +8068,7 @@
 			)
 			(justify right)
 		)
-		(uuid "cfc3ce6e-e5e7-5283-aca1-d88e34b193a6")
+		(uuid "34007cd5-e616-574f-9b5f-47d0b701a6c0")
 	)
 	(text_box "Encoder (JST-SH 6P): 1 VCC (3.3 V, or 5 V by jumper), 2 CS, 3 SCK, 4 MISO, 5 MOSI, 6 GND. SPI1, or ABI/Hall in firmware."
 		(exclude_from_sim no)
@@ -7793,7 +8088,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "f957f5eb-d72e-509d-9055-e8cc405bf5ae")
+		(uuid "5bccd7cf-43a8-540c-9ff4-f3a7406780ee")
 	)
 	(symbol
 		(lib_id "GS_Connectors:ZX-SH1.0-6PWT")
@@ -7805,7 +8100,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ebe6fa27-3fa2-545d-8d83-4810a079f33b")
+		(uuid "2afecfdd-468e-5332-8a2c-b036b06fa839")
 		(property "Reference" "J10"
 			(at 190.5 100.33 0)
 			(show_name no)
@@ -7926,25 +8221,25 @@
 			)
 		)
 		(pin "1"
-			(uuid "592054cc-b72f-5974-9db2-a2d0df1b4808")
+			(uuid "4b38d30c-cc36-5623-af5e-3b6452c94024")
 		)
 		(pin "2"
-			(uuid "f24f5290-6fef-5493-91fe-67a503320c67")
+			(uuid "3a5f0d8d-7cfb-5b0c-b236-5bd419b1d308")
 		)
 		(pin "3"
-			(uuid "40b1b3b1-3d30-53c8-ad7e-0397cd4c7515")
+			(uuid "53247ee4-403d-51bf-9102-950070b9b0d6")
 		)
 		(pin "4"
-			(uuid "8ce7e74b-b51e-5a16-8720-4d146fc157d7")
+			(uuid "badc8c04-88ff-53ec-845f-e8903e957a44")
 		)
 		(pin "5"
-			(uuid "d39961c9-cb19-5ba7-91d3-afd115a19d6b")
+			(uuid "f2e30ad9-1b66-5565-b042-d803abb8dd7d")
 		)
 		(pin "6"
-			(uuid "c5d9d547-236c-55b5-bd65-7aceade65915")
+			(uuid "81e2f970-0e2f-5b69-a58c-320745a4be8f")
 		)
 		(pin "MP"
-			(uuid "59ab2ec0-cd41-5062-a794-4e3de5eb26a2")
+			(uuid "307680e7-100e-58c5-8e64-07d0c2917ac5")
 		)
 		(instances
 			(project "foc-controller"
@@ -7963,7 +8258,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "edb0fada-66fe-57fb-afa2-1225f0e7d36c")
+		(uuid "b4a0aacc-a893-5b94-9029-02db178d5e83")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -7974,7 +8269,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ed86fc56-cfb6-50d2-9197-878fad940d4e")
+		(uuid "c56ad233-2a08-55ef-98df-63782ace6978")
 	)
 	(wire
 		(pts
@@ -7984,7 +8279,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b290755b-6ea3-5905-8cdf-6591d310d522")
+		(uuid "f8fe1a68-2012-5b5f-98cb-795f17f0dcda")
 	)
 	(hierarchical_label "COMMS_CS"
 		(shape bidirectional)
@@ -7995,7 +8290,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c2918765-3421-5c3b-a386-82e0db8fda81")
+		(uuid "dcd42bcd-a89d-5cfe-9996-2bf227296a88")
 	)
 	(wire
 		(pts
@@ -8005,7 +8300,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b4a0aacc-a893-5b94-9029-02db178d5e83")
+		(uuid "1df09ded-84b2-57bf-af7b-ecd63a54c168")
 	)
 	(hierarchical_label "COMMS_SCK"
 		(shape bidirectional)
@@ -8016,7 +8311,7 @@
 			)
 			(justify right)
 		)
-		(uuid "c56ad233-2a08-55ef-98df-63782ace6978")
+		(uuid "2a02e177-1bba-523c-a6e2-e280a60ec52b")
 	)
 	(wire
 		(pts
@@ -8026,7 +8321,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f8fe1a68-2012-5b5f-98cb-795f17f0dcda")
+		(uuid "97c6aac3-9874-5b6e-8c64-5c866ffe6104")
 	)
 	(hierarchical_label "COMMS_MISO"
 		(shape bidirectional)
@@ -8037,7 +8332,7 @@
 			)
 			(justify right)
 		)
-		(uuid "dcd42bcd-a89d-5cfe-9996-2bf227296a88")
+		(uuid "face21ea-618e-5813-9a9c-e5a0f47964ec")
 	)
 	(wire
 		(pts
@@ -8047,7 +8342,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1df09ded-84b2-57bf-af7b-ecd63a54c168")
+		(uuid "2fa7d501-616a-57a5-b693-7e1f1b7317b5")
 	)
 	(hierarchical_label "COMMS_MOSI"
 		(shape bidirectional)
@@ -8058,7 +8353,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2a02e177-1bba-523c-a6e2-e280a60ec52b")
+		(uuid "ba2893a9-2fdd-5e60-a313-905702f6e10c")
 	)
 	(wire
 		(pts
@@ -8068,7 +8363,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "97c6aac3-9874-5b6e-8c64-5c866ffe6104")
+		(uuid "f1687fa0-e545-597a-8ba8-509fa8c4b953")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -8079,7 +8374,7 @@
 			)
 			(justify right)
 		)
-		(uuid "face21ea-618e-5813-9a9c-e5a0f47964ec")
+		(uuid "3a9d8369-8649-5cf5-afc8-9224c98d4598")
 	)
 	(wire
 		(pts
@@ -8089,7 +8384,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2fa7d501-616a-57a5-b693-7e1f1b7317b5")
+		(uuid "35962bf3-44f5-53c7-b072-0742127883d0")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -8100,7 +8395,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ba2893a9-2fdd-5e60-a313-905702f6e10c")
+		(uuid "0cf4f61f-cc8b-5832-8ae1-b9267325fdd3")
 	)
 	(text_box "Host comms (JST-SH 6P): 1 3.3V, 2 CS, 3 SCK, 4 MISO, 5 MOSI, 6 GND. SPI0, UART1 or I2C, chosen in firmware."
 		(exclude_from_sim no)
@@ -8120,7 +8415,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "c21648e9-4f95-57c4-b75c-be4962b95ebf")
+		(uuid "fc0def94-4776-5e18-99e8-c9112501178d")
 	)
 	(symbol
 		(lib_id "GS_Connectors:PinHeader_1x03_P2.54mm_Vertical")
@@ -8132,7 +8427,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "49328bee-c1d3-5a76-9005-21daffddd789")
+		(uuid "7baf59b3-a550-5257-818b-56fc7f75f8b7")
 		(property "Reference" "J11"
 			(at 241.3 138.43 0)
 			(show_name no)
@@ -8264,13 +8559,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "42c797a4-1b0b-5752-81b9-62e10e20e430")
+			(uuid "b6d7ba2d-558a-5370-a772-132f8bccf4a8")
 		)
 		(pin "2"
-			(uuid "4b3c3b11-16f5-534e-a182-ef2b8c8c31b0")
+			(uuid "cd5e73ae-7030-55b1-a3b9-6c326129ec9c")
 		)
 		(pin "3"
-			(uuid "0a3662c0-13f7-52ee-8b19-a14e36396292")
+			(uuid "a21487d1-bff0-5e58-82f4-774e2236aa2d")
 		)
 		(instances
 			(project "foc-controller"
@@ -8289,7 +8584,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "342c8965-6309-5b0f-868a-f2e98d3226c3")
+		(uuid "d60482d3-9446-591a-80d7-78825e6108f1")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_1k")
@@ -8301,7 +8596,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "90f9a148-d770-5fbd-93b6-cb85b2c281f7")
+		(uuid "b868dde5-4b0e-5b48-8e68-5e68724606ae")
 		(property "Reference" "R91"
 			(at 255.27 139.7 90)
 			(show_name no)
@@ -8411,10 +8706,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6e1d221-e05d-5ca8-a4a3-416640976282")
+			(uuid "fc8b846c-c5b0-583d-aea5-a4e6316eb8e6")
 		)
 		(pin "2"
-			(uuid "fcc329b1-8b30-5f57-bda1-5500fb725fb3")
+			(uuid "0284324d-bc10-50de-8bbb-4a2d6786b0f7")
 		)
 		(instances
 			(project "foc-controller"
@@ -8433,7 +8728,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d60482d3-9446-591a-80d7-78825e6108f1")
+		(uuid "27866bf1-e10b-54d4-990e-144a70d42f9a")
 	)
 	(hierarchical_label "RC_PWM"
 		(shape output)
@@ -8444,34 +8739,173 @@
 			)
 			(justify left)
 		)
-		(uuid "dc542bb6-3fef-5f29-8996-af22410fcc31")
+		(uuid "089cd801-13bc-55e8-97fe-3f5ec40f172d")
 	)
-	(no_connect
-		(at 246.38 147.32)
-		(uuid "3a364ff6-32d2-5ce2-83a7-61a5045b54cf")
+	(symbol
+		(lib_id "GS_Virtual:SolderJumper_2_Open")
+		(at 254.0 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4551a72a-2c1d-5243-ad1f-37862a6a5045")
+		(property "Reference" "JP4"
+			(at 256.54 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5V out"
+			(at 256.54 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 254.0 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.0 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2-pole Solder Jumper, open"
+			(at 254.0 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPICE Warning Override" "Virtual Part"
+			(at 254.0 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c36d6a7-363b-57a4-a7dc-7abc03b860f3")
+		)
+		(pin "2"
+			(uuid "bde24ce8-a3bf-5714-a8b9-fe1a5e9a62b9")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 246.38 149.86) (xy 251.46 149.86)
+			(xy 246.38 147.32) (xy 254.0 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ae6908a6-8b5e-57d3-a4e4-7bc1dfa816fb")
+		(uuid "9de55d7d-204a-5123-8685-dffea5ae3794")
 	)
-	(hierarchical_label "GND"
+	(wire
+		(pts
+			(xy 254.0 147.32) (xy 254.0 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf73f15-b8b0-5521-a0e6-5f154e9f5a05")
+	)
+	(wire
+		(pts
+			(xy 254.0 157.48) (xy 254.0 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c855b459-48ba-59a7-b4e0-53bdd2dd9a5f")
+	)
+	(hierarchical_label "5V"
 		(shape input)
-		(at 251.46 149.86 0)
+		(at 254.0 160.02 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "c752669f-23eb-5771-b811-cba10f9aa6ea")
+		(uuid "0b035ed3-aa84-5a03-8a2c-d5b6daa854e9")
 	)
-	(text_box "RC PWM / DShot: 1 signal, 2 not connected, 3 GND"
+	(wire
+		(pts
+			(xy 246.38 149.86) (xy 246.38 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae88a52d-5a22-5bc0-82ac-c6a2d64f617a")
+	)
+	(wire
+		(pts
+			(xy 246.38 149.86) (xy 246.38 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae72ce3-fc25-56bc-9d3f-d6eeaaabd047")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 246.38 154.94 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ffd2db3-56ab-5c49-aa96-2b9119ddf954")
+	)
+	(text_box "RC PWM / DShot: 1 signal, 2 5 V out when the jumper is bridged (open by default), 3 GND"
 		(exclude_from_sim no)
 		(at 231.14 127.0 0)
 		(size 50.8 6.35)
@@ -8489,7 +8923,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "66b3c92d-55a8-5f9c-b6db-993407736fba")
+		(uuid "4e474bd2-5ba7-597f-944a-f991242d40e7")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_33R")
@@ -8501,7 +8935,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "eab846cb-51f7-5073-b8f0-2d496d39805c")
+		(uuid "341e4406-a825-5dec-9c92-035043be61e9")
 		(property "Reference" "R92"
 			(at 33.02 96.52 90)
 			(show_name no)
@@ -8611,10 +9045,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "49ee4eb0-9315-51b9-8520-35508cc14706")
+			(uuid "b93a2740-f58c-569d-abcc-a512af49806b")
 		)
 		(pin "2"
-			(uuid "b9ec01de-bc97-5287-8d38-c2ab7a74828f")
+			(uuid "7d324c55-9441-5d24-afaa-9a104b7bc070")
 		)
 		(instances
 			(project "foc-controller"
@@ -8633,7 +9067,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9de55d7d-204a-5123-8685-dffea5ae3794")
+		(uuid "84a144ac-719e-5d39-8206-d0e6b40e1ebf")
 	)
 	(hierarchical_label "RGB_LED"
 		(shape input)
@@ -8644,7 +9078,7 @@
 			)
 			(justify right)
 		)
-		(uuid "17e00779-5b22-5891-a91e-bf5633ca14a5")
+		(uuid "29f31d7b-1d62-5702-8065-c2b1ac4c5d0c")
 	)
 	(symbol
 		(lib_id "GS_Optoelectronic:XL-2020RGBC-WS2812B")
@@ -8656,7 +9090,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "be7f658c-9046-58d5-abb7-d1f096f72f91")
+		(uuid "044d0782-c41b-590b-8f2f-04360622593d")
 		(property "Reference" "D16"
 			(at 52.07 107.95 0)
 			(show_name no)
@@ -8812,16 +9246,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a11ffac-1519-560d-a08c-2816e7fd469d")
+			(uuid "d540e552-0fbd-5830-a74d-44fc6970a81b")
 		)
 		(pin "2"
-			(uuid "873e705c-f086-5745-8a14-7a6b7c335b6a")
+			(uuid "244686d0-6455-5808-b3e1-575bbca01512")
 		)
 		(pin "3"
-			(uuid "f8d489fb-968d-5fc5-8c8b-731d7b147600")
+			(uuid "5b6d37e8-1fdd-5a6b-8a93-5d79603029d4")
 		)
 		(pin "4"
-			(uuid "4db1c67e-5cfe-507f-81e6-f9deb7cf97b5")
+			(uuid "98a9c2a3-a6a9-5c60-b651-3ad5af4f6d24")
 		)
 		(instances
 			(project "foc-controller"
@@ -8840,7 +9274,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "016b88da-6bd1-5bcd-a36b-988491142412")
+		(uuid "4701a0e5-ee88-5a90-ab99-0b6a5741e616")
 	)
 	(wire
 		(pts
@@ -8850,7 +9284,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2fae08c7-c5fb-59b7-a5b8-49f3315421d9")
+		(uuid "9152f08d-beae-5275-927d-f72bcde1fb20")
 	)
 	(hierarchical_label "VLOGIC"
 		(shape input)
@@ -8861,7 +9295,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f0e2b3d2-d360-5746-8aca-79a266d5505a")
+		(uuid "bffd1226-20d6-5c90-b928-181a820cf6a0")
 	)
 	(wire
 		(pts
@@ -8871,7 +9305,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a3bebaa0-f782-568f-a929-9cc7a6df5ef5")
+		(uuid "ee80e65b-6fe9-5ded-8670-595349f1effd")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -8882,11 +9316,11 @@
 			)
 			(justify right)
 		)
-		(uuid "4dc2a24f-a8d6-55ca-be70-6b83204e3aea")
+		(uuid "4dcd835c-1068-5c13-908a-3da8559da997")
 	)
 	(no_connect
 		(at 63.5 101.6)
-		(uuid "a00627dc-9159-53d5-8ba4-27a376407642")
+		(uuid "e702ab75-3713-5cc2-821d-a881566363c7")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -8898,7 +9332,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0a185741-d1e2-5a76-ac71-a5508fbeafdb")
+		(uuid "b0e2a76a-696b-5680-a151-faa8b6953318")
 		(property "Reference" "C132"
 			(at 83.82 100.33 0)
 			(show_name no)
@@ -9010,10 +9444,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f129c459-5c91-5a08-baf2-371767ce7ded")
+			(uuid "2fb2dcf8-ee1b-5b84-8cd0-b7a4d5a4f4e4")
 		)
 		(pin "2"
-			(uuid "413632f2-4178-590c-95e9-e6485116ad32")
+			(uuid "176b3cb5-2346-553e-8ff7-22e7e774f2bf")
 		)
 		(instances
 			(project "foc-controller"
@@ -9032,7 +9466,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "49edf86b-0bad-53dd-9828-29de292c1876")
+		(uuid "1dff111b-a6ec-5a0e-81ac-b48fd1d46f9d")
 	)
 	(wire
 		(pts
@@ -9042,7 +9476,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5c413f65-9883-5788-8072-cdd0343b75d7")
+		(uuid "6bfea871-37c0-5ae0-9d84-062716ec83dc")
 	)
 	(wire
 		(pts
@@ -9052,7 +9486,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4701a0e5-ee88-5a90-ab99-0b6a5741e616")
+		(uuid "d3e2a568-a3d2-596d-93e5-0eede36d1acc")
 	)
 	(hierarchical_label "VLOGIC"
 		(shape input)
@@ -9063,7 +9497,7 @@
 			)
 			(justify right)
 		)
-		(uuid "9d11ea95-727a-59e9-bfe2-23fb107e180f")
+		(uuid "4e96acc9-cd03-575a-b5bb-74361ead7d11")
 	)
 	(wire
 		(pts
@@ -9073,7 +9507,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac4b7c91-7963-5a88-9bb2-dcb3c9e16229")
+		(uuid "5db03393-e3fe-543a-9511-1a00642c2823")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -9084,7 +9518,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f5e5ea36-aa08-54de-b0b9-2ffe7d90c076")
+		(uuid "8124558f-ee5d-56dc-8282-0564701c7b10")
 	)
 	(text_box "RGB status LED: WS2812B protocol on GPIO31 (PIO), 0.5 VDD input threshold. VLOGIC is 4.41 V on USB alone and 5.0 V from the buck."
 		(exclude_from_sim no)
@@ -9104,7 +9538,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "c94b700b-b965-56db-8245-c64accca5e22")
+		(uuid "5dba584c-35ab-57ec-a1a4-b9569bfafd65")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_100k")
@@ -9116,7 +9550,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ffa9626e-7c78-5e98-b3bf-81d679067e42")
+		(uuid "5e29f5f1-7deb-51eb-b0a3-ebfe7ab376a2")
 		(property "Reference" "R93"
 			(at 27.94 140.97 0)
 			(show_name no)
@@ -9228,10 +9662,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d1a56a6-94f2-59ae-9f35-c3690677902b")
+			(uuid "3cfce077-be88-50a2-adfc-1007d6908274")
 		)
 		(pin "2"
-			(uuid "cc8c0ca6-ccc4-5c46-9a25-29d5c5245057")
+			(uuid "c2a3ff36-415b-5ca4-b435-7db0629cbdf8")
 		)
 		(instances
 			(project "foc-controller"
@@ -9250,7 +9684,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "06b24f6b-1574-57d6-8edd-69b1f6ce045b")
+		(uuid "0b458c43-eca5-5574-9dfb-be8635a73782")
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
@@ -9261,7 +9695,7 @@
 			)
 			(justify left)
 		)
-		(uuid "09d71d48-493f-5175-a869-9e5070b013d5")
+		(uuid "889d6d48-f804-5acc-9e12-351fd24c484f")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -9273,7 +9707,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b7300a60-f3b4-56d1-8cdd-30db386092b1")
+		(uuid "2ec0d267-1912-537a-b515-15cdc7841000")
 		(property "Reference" "R94"
 			(at 27.94 156.21 0)
 			(show_name no)
@@ -9385,10 +9819,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "97e1da55-7c0a-5361-b8a9-a84285c7b51d")
+			(uuid "40f4632e-2cd5-5ecc-851e-1c2c1df6621c")
 		)
 		(pin "2"
-			(uuid "37714661-e8f3-5c9d-a295-97b855cf3b9f")
+			(uuid "73d7ea27-0a27-5fc5-87eb-d65d5c5c2672")
 		)
 		(instances
 			(project "foc-controller"
@@ -9407,7 +9841,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5db03393-e3fe-543a-9511-1a00642c2823")
+		(uuid "fcf84638-17be-5ad2-9c6f-a9c729fa2a4d")
 	)
 	(wire
 		(pts
@@ -9417,7 +9851,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bb83d8ba-93dc-5b42-841d-dfae081e6d3c")
+		(uuid "b4e4c107-3f9f-5953-9edb-7824815108c6")
 	)
 	(wire
 		(pts
@@ -9427,7 +9861,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f1760ae-2a60-5568-95cc-dca3ffbdd064")
+		(uuid "cfee347b-061f-5911-9daf-1cfcea9fe34f")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -9438,7 +9872,7 @@
 			)
 			(justify right)
 		)
-		(uuid "0afbeae3-6e5a-54f5-ab9c-de88cd3bf7ec")
+		(uuid "815eaac9-ff29-55f9-a0dc-aa8bf10e2d3b")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_10nF")
@@ -9450,7 +9884,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f32b4e60-2ac6-59f1-a947-839bf85e0837")
+		(uuid "ce15db38-6f0a-54d6-b6bb-1c11743b0d89")
 		(property "Reference" "C133"
 			(at 38.1 156.21 0)
 			(show_name no)
@@ -9562,10 +9996,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3fef6c45-4fbd-591f-938d-79fa2f7d02c7")
+			(uuid "799ef5aa-167f-5278-86d1-1d6e285fd51a")
 		)
 		(pin "2"
-			(uuid "c2710b19-920d-5e43-b01f-7344621e5287")
+			(uuid "e5f86237-8a77-5e2f-b9ef-beab6dbaca43")
 		)
 		(instances
 			(project "foc-controller"
@@ -9584,7 +10018,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "047b7f8b-39c2-5999-8b53-45b099a84ac5")
+		(uuid "4901c36d-5884-5e83-946a-0077064a4574")
 	)
 	(wire
 		(pts
@@ -9594,7 +10028,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9f706a54-6fba-50eb-b79d-45ed9d8a3dd3")
+		(uuid "22da3266-364d-5fa3-a0fb-1ccf5c07394c")
 	)
 	(wire
 		(pts
@@ -9604,7 +10038,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab2ee5c8-8014-57c1-814b-398f7ff0b20f")
+		(uuid "b7ae48be-3fdb-52f6-93b6-580e3bf0948e")
 	)
 	(wire
 		(pts
@@ -9614,7 +10048,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c45d277b-ba27-588f-9db1-b7896956b5ae")
+		(uuid "9eef69e3-61fa-57da-8149-471fe1ed51d6")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -9625,19 +10059,19 @@
 			)
 			(justify right)
 		)
-		(uuid "5181d844-33ae-57a2-9269-3cd72f8b8237")
+		(uuid "e9a75706-d348-564b-b53a-d90ee527c024")
 	)
 	(junction
 		(at 25.4 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "407ded33-6bbe-5de0-bf12-938daa6dc592")
+		(uuid "d5fcc024-66f0-501b-ab7a-b3d490ad2226")
 	)
 	(junction
 		(at 35.56 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "46840729-a0b5-5bcb-b767-d2902f4beb77")
+		(uuid "391fcfda-d6e0-510f-b5e8-3ce647d39c23")
 	)
 	(hierarchical_label "VBUS_SENSE"
 		(shape output)
@@ -9648,7 +10082,7 @@
 			)
 			(justify left)
 		)
-		(uuid "815eaac9-ff29-55f9-a0dc-aa8bf10e2d3b")
+		(uuid "17500d75-cd7c-5284-a402-2c5744849bbd")
 	)
 	(symbol
 		(lib_id "GS_Diodes:D_Switching_100V_150mA")
@@ -9660,7 +10094,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e74a07ca-3d9c-5d21-8074-a566f7045661")
+		(uuid "b095ce65-1f8f-5b47-b972-977e6ea9d68b")
 		(property "Reference" "D17"
 			(at 68.58 128.27 0)
 			(show_name no)
@@ -9814,10 +10248,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "19b45730-283e-5d03-8e1b-68032e0da551")
+			(uuid "438094e1-f02f-56a1-9b90-46b364d40b31")
 		)
 		(pin "2"
-			(uuid "b5ae1271-07e7-5f90-9e62-fe1c44746bcd")
+			(uuid "c0c194ed-8cd6-5c6f-af21-7a4eb4bc44ab")
 		)
 		(instances
 			(project "foc-controller"
@@ -9836,7 +10270,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4901c36d-5884-5e83-946a-0077064a4574")
+		(uuid "6c2f183c-8f96-5736-8844-1f4e38289d0c")
 	)
 	(hierarchical_label "VBAT"
 		(shape input)
@@ -9847,7 +10281,7 @@
 			)
 			(justify right)
 		)
-		(uuid "be2a562f-bae5-5309-98c5-0245c05094f9")
+		(uuid "55a395fb-9024-59f6-a9d0-dec15e686aa1")
 	)
 	(wire
 		(pts
@@ -9857,7 +10291,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b7ae48be-3fdb-52f6-93b6-580e3bf0948e")
+		(uuid "65fc26fc-4d07-529c-9bce-c06c645070f4")
 	)
 	(wire
 		(pts
@@ -9867,7 +10301,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9eef69e3-61fa-57da-8149-471fe1ed51d6")
+		(uuid "29c8f981-4127-53cd-8278-4db7c7cdee0d")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_100k")
@@ -9879,7 +10313,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "12111022-1bb0-5b14-a929-e392a79aa09d")
+		(uuid "cd73a29c-07fe-5d03-a5c9-7d4bc9af3657")
 		(property "Reference" "R95"
 			(at 78.74 140.97 0)
 			(show_name no)
@@ -9991,10 +10425,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "000ae077-8339-5df1-83c8-4d5f4bd60bb5")
+			(uuid "94608378-cb8b-576c-96ba-b514550824a1")
 		)
 		(pin "2"
-			(uuid "4afaf564-82ed-5848-be0f-17887836fe87")
+			(uuid "9b463107-94cd-5988-9824-037591fc9eaf")
 		)
 		(instances
 			(project "foc-controller"
@@ -10015,7 +10449,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "736d44bf-6abd-5400-a7e8-8ad3c14bc670")
+		(uuid "03b6e858-ff93-511e-8c03-c839f7df0408")
 		(property "Reference" "R96"
 			(at 78.74 156.21 0)
 			(show_name no)
@@ -10127,10 +10561,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0063e99-551e-5913-a854-0122e48c041b")
+			(uuid "50a93c7c-22b5-5ae6-b936-a6f503de341c")
 		)
 		(pin "2"
-			(uuid "c139f128-0bfa-548e-a6b3-bc5bb2a0103d")
+			(uuid "5280bd4a-0502-5d90-a308-9470f45bab6e")
 		)
 		(instances
 			(project "foc-controller"
@@ -10149,7 +10583,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "71fdfe8e-d418-57b5-8ba0-f4f0d5b4a722")
+		(uuid "215e6eda-0619-5925-ade9-d9c98e845970")
 	)
 	(wire
 		(pts
@@ -10159,7 +10593,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6c2f183c-8f96-5736-8844-1f4e38289d0c")
+		(uuid "abc8d05b-ecbe-5e98-a4b9-fb5dc73b88fb")
 	)
 	(wire
 		(pts
@@ -10169,7 +10603,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1b62d0fb-8d05-5155-8e4c-b5713e5a2666")
+		(uuid "3e37c32f-d8b0-5784-b862-f63c3e6e0a4d")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10180,7 +10614,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1bdf5cc6-44ab-5314-95cb-f7235f6c97e7")
+		(uuid "8c1284da-5895-5f36-8188-dba5c6293a3f")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -10192,7 +10626,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8a440be8-32f5-5fe0-a459-06022ea79195")
+		(uuid "dff38b9a-d062-510c-8a49-2f5cc8cae27c")
 		(property "Reference" "C134"
 			(at 88.9 156.21 0)
 			(show_name no)
@@ -10304,10 +10738,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b1d58e7-007f-57d6-819e-bebf77304508")
+			(uuid "d7d1a6db-1b8a-5c41-b608-78c9e8f03065")
 		)
 		(pin "2"
-			(uuid "1b2f755b-2f1d-532a-acd0-06daeed4b9f8")
+			(uuid "8a381b44-fa62-5d24-95b9-bd3cc21f166e")
 		)
 		(instances
 			(project "foc-controller"
@@ -10326,7 +10760,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3706f845-e9c3-5e10-83f5-48ef2aa5bbd3")
+		(uuid "a393a5a6-eb1b-51af-ae05-3800ba9fa295")
 	)
 	(wire
 		(pts
@@ -10336,7 +10770,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4a18b3b-8161-5961-a2ce-b9a99d710872")
+		(uuid "1433b6c1-6b10-57ed-8280-77655f53ac15")
 	)
 	(wire
 		(pts
@@ -10346,7 +10780,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b3bdc016-26b3-5fb6-921d-bd7b93f0a82b")
+		(uuid "96dfacbd-0793-5677-824b-985844b20047")
 	)
 	(wire
 		(pts
@@ -10356,7 +10790,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7e71974a-49f3-5657-bae2-18c11c662ca2")
+		(uuid "02778feb-79a2-556b-a458-93fcfa7e1a1f")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10367,19 +10801,19 @@
 			)
 			(justify right)
 		)
-		(uuid "40e27690-bc7e-53b6-a60e-f9fbb984fc27")
+		(uuid "f58e3d59-b514-52a7-b3bc-c5132a39f17e")
 	)
 	(junction
 		(at 76.2 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "107935a8-9947-5aaf-8453-5200ced30e83")
+		(uuid "b5cc62db-6967-54ab-82b8-38897d1f81a4")
 	)
 	(junction
 		(at 86.36 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2b1bff04-1c34-51d0-b2ed-b373d0aa175c")
+		(uuid "70701b37-3a23-530b-9080-6d7d421cc262")
 	)
 	(hierarchical_label "VBAT_SENSE"
 		(shape output)
@@ -10390,7 +10824,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8c1284da-5895-5f36-8188-dba5c6293a3f")
+		(uuid "13dc6993-9803-52a0-8ac8-4b9933dc086e")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -10402,7 +10836,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c36d0dc9-e6c6-5762-bb8b-d586cb41222d")
+		(uuid "1f7c9f71-29ba-5982-9cdb-1c8e2e79f044")
 		(property "Reference" "R97"
 			(at 124.46 140.97 0)
 			(show_name no)
@@ -10514,10 +10948,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d3ff005-31b6-5a88-ab09-07141d31ffd7")
+			(uuid "6ad96e2e-41e5-5a8c-b809-77d8451a569b")
 		)
 		(pin "2"
-			(uuid "03a4ad3a-f060-5ec0-84fc-a39b7932f6e4")
+			(uuid "42f180a5-503a-52e2-8701-18045b209ce3")
 		)
 		(instances
 			(project "foc-controller"
@@ -10536,7 +10970,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a393a5a6-eb1b-51af-ae05-3800ba9fa295")
+		(uuid "da42d2e6-64cb-5486-86ba-c113f37c44a0")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -10547,7 +10981,7 @@
 			)
 			(justify left)
 		)
-		(uuid "60a270be-0907-5563-aa04-5ad249e94e7e")
+		(uuid "26fb4e0d-2e93-5467-a269-eecdf7184b49")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
@@ -10559,7 +10993,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "12aaabfb-815e-5d95-bf62-5632f37a90a5")
+		(uuid "6023cbd6-9141-5e36-9b28-1fd639a42a23")
 		(property "Reference" "TH1"
 			(at 124.46 156.21 0)
 			(show_name no)
@@ -10693,10 +11127,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a966271-92d7-5e5d-8ce4-9c1b3fd29816")
+			(uuid "9cadacd5-ce81-58e9-a41f-e87ea4479626")
 		)
 		(pin "2"
-			(uuid "ea107651-deca-532d-8d92-88be3f9111c4")
+			(uuid "92fb2ca3-c823-5e4c-8e64-fc2817959479")
 		)
 		(instances
 			(project "foc-controller"
@@ -10715,7 +11149,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ece234fd-928e-5793-becb-47b5571c852c")
+		(uuid "f02dd764-e40a-56c6-b866-4295f181e3a0")
 	)
 	(wire
 		(pts
@@ -10725,7 +11159,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8b506060-5e44-505f-ada6-2dca71dfad7c")
+		(uuid "0913ece2-03d5-5f85-8e55-11476f3553ae")
 	)
 	(wire
 		(pts
@@ -10735,7 +11169,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "72e48cde-460c-5ad6-a37c-1c6aa1a7ca2d")
+		(uuid "0b82f820-1fa3-592c-80d9-ce26d8bdef5c")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10746,7 +11180,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2b061794-234d-551d-8b48-5d30e7f13f7e")
+		(uuid "651b066b-5c2c-5f0c-8684-a6102f4017d2")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -10758,7 +11192,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "06250946-7880-547a-8962-b6047eaea073")
+		(uuid "2132099f-230f-5d05-933c-6617465a825e")
 		(property "Reference" "C135"
 			(at 134.62 156.21 0)
 			(show_name no)
@@ -10870,10 +11304,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "254a0ad5-8255-55a4-9ded-1b1f9a6e389f")
+			(uuid "6eb15941-1c28-5ba5-919a-87c846e83a8a")
 		)
 		(pin "2"
-			(uuid "91b3ad4a-56db-56e2-84c3-c15c7761f801")
+			(uuid "33982e22-b6dc-565b-8abf-3dfdb208a6d0")
 		)
 		(instances
 			(project "foc-controller"
@@ -10892,7 +11326,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93ecc6dd-3804-52ec-bde8-79c2224000e3")
+		(uuid "f1ba4081-ff4d-5da9-a16a-d0a358ae0713")
 	)
 	(wire
 		(pts
@@ -10902,7 +11336,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d59b672-05ef-5aea-aa77-c284401b12d1")
+		(uuid "7c864c02-0f56-5b12-9a44-ea6d186abae5")
 	)
 	(wire
 		(pts
@@ -10912,7 +11346,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e696ead6-13e7-5d2b-84d4-77deaa2226d1")
+		(uuid "2a785142-3078-5536-a974-829e62d5f408")
 	)
 	(wire
 		(pts
@@ -10922,7 +11356,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "af350cff-5023-58a5-834c-4eb3bf5b4ceb")
+		(uuid "350c5461-0668-559b-bc34-f0ff8eb060b1")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10933,19 +11367,19 @@
 			)
 			(justify right)
 		)
-		(uuid "c490875d-96ce-5eb5-b78f-b30f3d76587b")
+		(uuid "6a05aa15-bbe6-5a69-b1d4-b756c89039c1")
 	)
 	(junction
 		(at 121.92 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2bdb1094-a357-56f1-bd66-70cbe5b7a621")
+		(uuid "62128d9d-ff8b-517b-bbb5-72bf0cce6799")
 	)
 	(junction
 		(at 132.08 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "664c8b1f-837e-5181-90e7-ac314e37e58b")
+		(uuid "40dacfb2-5fe4-58f1-b5a8-02fc9f48bbfa")
 	)
 	(hierarchical_label "TEMP_FET"
 		(shape output)
@@ -10956,7 +11390,7 @@
 			)
 			(justify left)
 		)
-		(uuid "651b066b-5c2c-5f0c-8684-a6102f4017d2")
+		(uuid "e49a6325-61d2-5a04-8fd2-40dd918723f2")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -10968,7 +11402,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "18d62e59-751a-58b6-9e3c-f4ad253a0866")
+		(uuid "9faf05af-bb82-5d35-b299-40e3dab6fb50")
 		(property "Reference" "R98"
 			(at 167.64 140.97 0)
 			(show_name no)
@@ -11080,10 +11514,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "75c1579d-94f8-50ec-bdd0-2b70c4d1b62f")
+			(uuid "9cba98b1-7730-5c0b-9b2e-f9a0677f085c")
 		)
 		(pin "2"
-			(uuid "fe76a9dd-8b28-5c59-8ac8-176e98325500")
+			(uuid "fcb2f344-3dc2-5ba0-904c-7c0a2b1f6c84")
 		)
 		(instances
 			(project "foc-controller"
@@ -11102,7 +11536,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1ba4081-ff4d-5da9-a16a-d0a358ae0713")
+		(uuid "de9d7de9-fd65-5a11-b269-4895afa2e6d6")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -11113,7 +11547,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f084db11-ae00-5ebd-a2ea-b43a4a5ff97c")
+		(uuid "51cd85ff-2321-51f7-94d5-2bca6ace78e3")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
@@ -11125,7 +11559,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "197c24cb-95f6-580f-a051-59b3a9e292cd")
+		(uuid "38f63d2b-1347-5659-b977-dc2bd8fbff64")
 		(property "Reference" "TH2"
 			(at 167.64 156.21 0)
 			(show_name no)
@@ -11259,10 +11693,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3b6c584-14ae-5a0a-9a71-d83e16c487de")
+			(uuid "91dca8aa-78f2-5bcd-a954-2a3a35a79684")
 		)
 		(pin "2"
-			(uuid "57623550-e3b5-5baa-8fc0-0acc6ddff8cc")
+			(uuid "f9da87c6-8dd1-5c32-843b-17c37830860a")
 		)
 		(instances
 			(project "foc-controller"
@@ -11281,7 +11715,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "115c8f4a-c515-5360-9a8e-f33eb5410cc0")
+		(uuid "77546822-1d07-5013-80e0-cc70d65bb552")
 	)
 	(wire
 		(pts
@@ -11291,7 +11725,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0a440c53-403d-5761-8d57-b616199cdcfc")
+		(uuid "49be7db7-0fb0-5423-bd25-0e379583bf52")
 	)
 	(wire
 		(pts
@@ -11301,7 +11735,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "370ff159-888e-5bce-9c40-744b17843523")
+		(uuid "4e680441-6b35-5991-89d0-b6f249b60890")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11312,7 +11746,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b20bb46f-cd7c-5115-8347-559aec178566")
+		(uuid "e1c00fd1-171a-500f-a01c-1834e2256eee")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -11324,7 +11758,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b13667a3-1ede-5d75-b7f2-fca23557d731")
+		(uuid "1121f3b1-b9f6-5d43-8c5f-3a6417b038f8")
 		(property "Reference" "C136"
 			(at 177.8 156.21 0)
 			(show_name no)
@@ -11436,10 +11870,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "becd8649-2cc3-5f34-93de-fcf88bd9ed7b")
+			(uuid "ca10f68a-1242-5a1b-ab40-8c61ce7e27dc")
 		)
 		(pin "2"
-			(uuid "72a7fb4e-fdac-5bc5-8882-1e6f76317119")
+			(uuid "d21b11f0-6fc4-5825-876c-4a090eb2aa33")
 		)
 		(instances
 			(project "foc-controller"
@@ -11458,7 +11892,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d25d47ba-bfb5-531e-bd52-3d44d732a62e")
+		(uuid "2e53117c-d960-5929-b6d1-5af9093a7bfa")
 	)
 	(wire
 		(pts
@@ -11468,7 +11902,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a97acd1b-beea-57ea-8af5-95a61971989e")
+		(uuid "7e628654-8c18-5832-aac0-807a213c57ae")
 	)
 	(wire
 		(pts
@@ -11478,7 +11912,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e12079e2-2db4-5f6c-9989-c17785bc11fe")
+		(uuid "2082c296-4a79-5af8-9d18-16da7745a7ff")
 	)
 	(wire
 		(pts
@@ -11488,7 +11922,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85bb9c3f-2334-5e8f-8bcf-7c8c92e8370c")
+		(uuid "e894b4ba-d4a2-589d-9117-49059223385b")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11499,19 +11933,19 @@
 			)
 			(justify right)
 		)
-		(uuid "512c7b2e-1694-5bb0-a830-da055c458e82")
+		(uuid "a3942594-0289-5f4f-9f0e-541ba671664d")
 	)
 	(junction
 		(at 165.1 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6f53afa0-999b-5a5d-ad0d-965cc6f40a31")
+		(uuid "5a66f231-b405-5ca2-b68a-34a03fdadc12")
 	)
 	(junction
 		(at 175.26 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c432a92-2ee5-5fda-ad6b-f5e993cfc60f")
+		(uuid "a2f4e1be-e436-52fe-99f1-297aeae400e4")
 	)
 	(hierarchical_label "TEMP_BRAKE"
 		(shape output)
@@ -11522,7 +11956,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e1c00fd1-171a-500f-a01c-1834e2256eee")
+		(uuid "47757fb1-7d93-5400-a575-4cb9f75635ab")
 	)
 	(text_box "Dividers 100k/10k: 1.91 V at 21 V, 3.29 V at the 35.5 V TVS clamp. Place the NTCs at the Phase B half-bridge (TEMP_FET) and at the brake resistors (TEMP_BRAKE)."
 		(exclude_from_sim no)
@@ -11542,7 +11976,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "fc2c621a-4ac6-558f-a7cd-503c7e0cdd02")
+		(uuid "67541ac0-d863-57bd-b83e-5b32016f0fd7")
 	)
 	(embedded_fonts no)
 )
