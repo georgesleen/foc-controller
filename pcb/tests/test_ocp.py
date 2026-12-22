@@ -6,6 +6,7 @@ Verifies the < 1 us 3-phase bidirectional Hardware Overcurrent Protection block:
 - 3x 1k / 10 pF comparator branch spike filters (tau ~ 18 ns)
 - 74LVC1G74DP hardware fault latch (async ~RD strictly overrides CP / OCP_RESET)
 - Red fault indicator LED on ~Q (~0.28 mA when tripped, 0 mA when armed)
+- Self-test injection: OCP_TEST_HI (AO3400A + 1k) pulls V_HI low, OCP_TEST_LO (470R) pulls V_LO high
 """
 
 from __future__ import annotations
@@ -69,6 +70,8 @@ def test_threshold_ladder_and_idle_wired_or(
     assert op.node("/OCP_RESET").near(0.0, kitest.Tolerance.abs(0.05))
     # All 6 open-drain comparators Hi-Z -> ~COMP_TRIP pulled to 3.3 V by R71 (1k).
     assert op.node("/~_COMP_TRIP_").near(3.3, kitest.Tolerance.abs(0.05))
+    # Floating OCP_TEST_HI must be held LOW by R75 (100k pull-down).
+    assert op.node("/OCP_TEST_HI").near(0.0, kitest.Tolerance.abs(0.05))
 
 
 @pytest.mark.parametrize(
@@ -178,3 +181,88 @@ V_RST /OCP_RESET /GND PWL(
     assert latched_a, str(latched_a)
     assert fault_wins, str(fault_wins)
     assert reset_ok, str(reset_ok)
+
+
+@pytest.mark.parametrize(
+    ("test_pin", "drive_v", "node", "expect_v"),
+    [
+        ("/OCP_TEST_HI", 3.3, "/V_HI", 0.80),
+        ("/OCP_TEST_LO", 3.3, "/V_LO", 3.05),
+        ("/OCP_TEST_LO", 3.0, "/V_LO", 2.78),
+    ],
+)
+def test_self_test_injection_trips_at_zero_current(
+    ng: kitest.Ngspice,
+    netlist: str,
+    test_pin: str,
+    drive_v: float,
+    node: str,
+    expect_v: float,
+) -> None:
+    op = ng.run_op(
+        netlist,
+        [
+            kitest.DcSupply("/GND", 0.0),
+            kitest.DcSupply("/5V", 5.035),
+            kitest.DcSupply("/3.3V", 3.3),
+            kitest.DcSupply("/OCP_RESET", 0.0),
+            kitest.DcSupply("/ISNS_A", 2.5),
+            kitest.DcSupply("/ISNS_B", 2.5),
+            kitest.DcSupply("/ISNS_C", 2.5),
+            kitest.DcSupply(test_pin, drive_v),
+        ],
+    )
+    assert op.node(node).near(expect_v, kitest.Tolerance.abs(0.1))
+    assert op.node("/~_COMP_TRIP_").near(0.10, kitest.Tolerance.abs(0.15))
+    assert op.node("/~_OCP_FAULT_").near(0.0, kitest.Tolerance.abs(0.1))
+
+
+def test_self_test_sequence_trips_and_rearms(
+    ng: kitest.Ngspice,
+    netlist: str,
+    save_capture: Callable[[kitest.Capture, str], None],
+) -> None:
+    """Firmware BIST sequence at 0 A through both injection pins.
+
+    Timeline (0 .. 14 ms):
+      0.05 ms: OCP_RESET pulse arms the latch
+      0.10 ms: OCP_TEST_HI high for 1 ms; the latch trips within 200 us
+      6.00 ms: OCP_RESET pulse after V_HI settles; the latch re-arms
+      7.00 ms: OCP_TEST_LO high for 1 ms; the latch trips within 200 us
+      13.0 ms: OCP_RESET pulse after V_LO settles; the latch re-arms
+    """
+    drives = """
+V_THI /OCP_TEST_HI /GND PWL(0 0  0.10m 0  0.101m 3.3  1.10m 3.3  1.101m 0  14m 0)
+V_TLO /OCP_TEST_LO /GND PWL(0 0  7.00m 0  7.001m 3.3  8.00m 3.3  8.001m 0  14m 0)
+V_RST /OCP_RESET /GND PWL(
++ 0 0  0.05m 0  0.0501m 3.3  0.06m 3.3  0.0601m 0
++      6.00m 0  6.0001m 3.3  6.01m 3.3  6.0101m 0
++      13.0m 0  13.0001m 3.3  13.01m 3.3  13.0101m 0
++      14m 0)
+"""
+    tr = ng.run_tran(
+        netlist + drives,
+        [
+            kitest.TranSource.dc("/GND", 0.0),
+            kitest.TranSource.dc("/5V", 5.035),
+            kitest.TranSource.dc("/3.3V", 3.3),
+            kitest.TranSource.dc("/ISNS_A", 2.5),
+            kitest.TranSource.dc("/ISNS_B", 2.5),
+            kitest.TranSource.dc("/ISNS_C", 2.5),
+        ],
+        kitest.Tran(step=1e-6, stop=14e-3),
+    )
+    fault = tr.node("/~_OCP_FAULT_")
+    armed_1 = fault.stays_above(3.0, start=0.07e-3, end=0.10e-3)
+    tripped_hi = fault.stays_below(0.2, start=0.30e-3, end=5.9e-3)
+    armed_2 = fault.stays_above(3.0, start=6.05e-3, end=7.0e-3)
+    tripped_lo = fault.stays_below(0.2, start=7.20e-3, end=12.9e-3)
+    armed_3 = fault.stays_above(3.0, start=13.05e-3, end=14e-3)
+
+    cap = tr.capture("ocp_self_test")
+    for check in (armed_1, tripped_hi, armed_2, tripped_lo, armed_3):
+        cap.expect("/~_OCP_FAULT_", check)
+    save_capture(cap, "ocp_self_test")
+
+    for check in (armed_1, tripped_hi, armed_2, tripped_lo, armed_3):
+        assert check, str(check)
