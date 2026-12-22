@@ -950,1246 +950,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Resistor_0603:R_0603_5.1k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "5.1k"
-				(at -2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-				(at 0 22.098 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
-				(at 0 19.558 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-				(at 0.254 26.924 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 32.766 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "0603WAF5101T5E"
-				(at 0 24.638 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C23186"
-				(at 0 28.956 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 30.988 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0603_5.1k_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_0603_5.1k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Resistor_0603:R_0603_27k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "27k"
-				(at -2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-				(at 0 22.098 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
-				(at 0 19.558 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-				(at 0.254 26.924 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 32.766 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "0603WAF2702T5E"
-				(at 0 24.638 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C22967"
-				(at 0 28.956 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 30.988 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0603_27k_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_0603_27k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Resistor_0603:R_0603_1k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1k"
-				(at -2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-				(at 0 22.098 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
-				(at 0 19.558 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-				(at 0.254 26.924 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 32.766 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "0603WAF1001T5E"
-				(at 0 24.638 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C21190"
-				(at 0 28.956 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 30.988 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0603_1k_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_0603_1k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Resistor_0603:R_0603_10k"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10k"
-				(at -2.54 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-				(at 0 22.098 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25804"
-				(at 0 19.558 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-				(at 0.254 26.924 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 32.766 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "0603WAF1002T5E"
-				(at 0 24.638 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C25804"
-				(at 0 28.956 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 30.988 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0603_10k_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_0603_10k_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Capacitor_0603:C_0603_100nF"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-				(at 0 22.352 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
-				(at 0 13.716 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-				(at 0 15.748 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "CC0603KRX7R9BB104"
-				(at 0 17.272 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C14663"
-				(at 0 11.938 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 20.574 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_0603_100nF_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_0603_100nF_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Capacitor_0603:C_0603_10pF"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "10pF"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-				(at 0 22.352 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
-				(at 0 13.716 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
-				(at 0 15.748 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Samsung Electro-Mechanics"
-				(at 0 19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "CL10C100JB8NNNC"
-				(at 0 17.272 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC ID" "C1634"
-				(at 0 11.938 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 20.574 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_0603_10pF_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_0603_10pF_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "GS_Transistors:MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth"
 			(pin_numbers
 				(hide yes)
@@ -2569,7 +1329,423 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Resistor_0603:R_0603_100k"
+		(symbol "GS_Capacitor_0402:C_0402_100nF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL05B104KB54PNC"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C307331"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0402_100nF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0402_100nF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Capacitor_0402:C_0402_10pF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10pF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C32949"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10pF 5% Unpolarized Capacitor, 50V Max Voltage, C0G, JLC Basic"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL05C100JB5NNNC"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C32949"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0402_10pF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0402_10pF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0402:R_0402_100k"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2579,8 +1755,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2589,103 +1769,123 @@
 			)
 			(property "Value" "100k"
 				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25803"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" "100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(property "Description" "100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Manufacturer" "UNI-ROYAL"
 				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "MPN" "0603WAF1003T5E"
+			(property "MPN" "0402WGF1003TCE"
 				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "LCSC ID" "C25803"
+			(property "LCSC ID" "C25741"
 				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Package" "0603"
+			(property "Package" "0402"
 				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
 				)
 			)
 			(property "JLCPCB Part Class" "Basic"
 				(at 0 0 0)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(symbol "R_0603_100k_0_1"
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_100k_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -2747,7 +1947,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_100k_1_1"
+			(symbol "R_0402_100k_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2787,7 +1987,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Resistor_0603:R_0603_470R"
+		(symbol "GS_Resistor_0402:R_0402_10k"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2797,113 +1997,137 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "470R"
+			(property "Value" "10k"
 				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23179"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" "470R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+			(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Manufacturer" "UNI-ROYAL"
 				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "MPN" "0603WAF4700T5E"
+			(property "MPN" "0402WGF1002TCE"
 				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "LCSC ID" "C23179"
+			(property "LCSC ID" "C25744"
 				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Package" "0603"
+			(property "Package" "0402"
 				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_0603_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
 				)
 			)
 			(property "JLCPCB Part Class" "Basic"
 				(at 0 0 0)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(symbol "R_0603_470R_0_1"
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_10k_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -2965,7 +2189,975 @@
 					)
 				)
 			)
-			(symbol "R_0603_470R_1_1"
+			(symbol "R_0402_10k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0402:R_0402_1k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF1001TCE"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C11702"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_1k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0402_1k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0402:R_0402_27k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "27k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25771"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF2702TCE"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C25771"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Extended"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_27k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0402_27k_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0402:R_0402_470R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "470R"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25117"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "470R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF4700TCE"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C25117"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_470R_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0402_470R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Resistor_0402:R_0402_5.1k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "5.1k"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+				(at 0 22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
+				(at 0 19.558 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+				(at 0.254 26.924 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 32.766 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF5101TCE"
+				(at 0 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C25905"
+				(at 0 28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0402"
+				(at 0 30.988 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_0402*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0402_5.1k_0_1"
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.286) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_0402_5.1k_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3187,7 +3379,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 33.02 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -3219,7 +3411,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3230,7 +3422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3252,7 +3444,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3263,7 +3455,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3274,7 +3466,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3285,7 +3477,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3587,7 +3779,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 33.02 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -3619,7 +3811,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3630,7 +3822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3652,7 +3844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3663,7 +3855,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3674,7 +3866,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3685,7 +3877,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 33.02 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3987,7 +4179,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 33.02 88.90 0)
 		(unit 1)
 		(body_style 1)
@@ -4019,7 +4211,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4030,7 +4222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4052,7 +4244,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4063,7 +4255,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4074,7 +4266,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4085,7 +4277,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 33.02 88.90 0)
 			(hide yes)
 			(show_name no)
@@ -4228,7 +4420,7 @@
 		(uuid "1f186c21-9442-5a77-a498-12122bbcc1d7")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_5.1k")
+		(lib_id "GS_Resistor_0402:R_0402_5.1k")
 		(at 35.56 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -4260,7 +4452,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4463,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4282,7 +4474,7 @@
 				)
 			)
 		)
-		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4304,7 +4496,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
+		(property "MPN" "0402WGF5101TCE"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4315,7 +4507,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C23186"
+		(property "LCSC ID" "C25905"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4326,7 +4518,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 35.56 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4406,7 +4598,7 @@
 		(uuid "3c7c9793-7cdb-586c-8d1b-1f1d9f09504a")
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 48.26 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -4438,7 +4630,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4449,7 +4641,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4471,7 +4663,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4482,7 +4674,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4493,7 +4685,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4504,7 +4696,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 48.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4563,7 +4755,7 @@
 		(uuid "33196c9f-3a58-5b15-9555-b93601186d37")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_27k")
+		(lib_id "GS_Resistor_0402:R_0402_27k")
 		(at 35.56 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -4595,7 +4787,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4606,7 +4798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25771"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4617,7 +4809,7 @@
 				)
 			)
 		)
-		(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4639,7 +4831,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2702T5E"
+		(property "MPN" "0402WGF2702TCE"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4650,7 +4842,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C22967"
+		(property "LCSC ID" "C25771"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4661,7 +4853,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4672,7 +4864,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Class" "Basic"
+		(property "JLCPCB Part Class" "Extended"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4751,7 +4943,7 @@
 		(uuid "021d7303-3e1b-5324-a194-659c56c3d2b6")
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 48.26 158.75 0)
 		(unit 1)
 		(body_style 1)
@@ -4783,7 +4975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4794,7 +4986,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4816,7 +5008,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4827,7 +5019,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4838,7 +5030,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4849,7 +5041,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 48.26 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4908,7 +5100,7 @@
 		(uuid "6e6af237-6cce-550f-af0f-d963881c4876")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_5.1k")
+		(lib_id "GS_Resistor_0402:R_0402_5.1k")
 		(at 35.56 161.29 0)
 		(unit 1)
 		(body_style 1)
@@ -4940,7 +5132,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4951,7 +5143,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4962,7 +5154,7 @@
 				)
 			)
 		)
-		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4984,7 +5176,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
+		(property "MPN" "0402WGF5101TCE"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4995,7 +5187,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C23186"
+		(property "LCSC ID" "C25905"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5006,7 +5198,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 35.56 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5106,7 +5298,7 @@
 		(uuid "23b3dccb-e9f2-5e6d-9668-94791ab79a0d")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_1k")
+		(lib_id "GS_Resistor_0402:R_0402_1k")
 		(at 107.95 43.18 90)
 		(unit 1)
 		(body_style 1)
@@ -5136,7 +5328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5147,7 +5339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5158,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5180,7 +5372,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5191,7 +5383,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C21190"
+		(property "LCSC ID" "C11702"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5202,7 +5394,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 107.95 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5240,7 +5432,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_10pF")
+		(lib_id "GS_Capacitor_0402:C_0402_10pF")
 		(at 119.38 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -5272,7 +5464,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5283,7 +5475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C32949"
 			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5316,7 +5508,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C100JB8NNNC"
+		(property "MPN" "CL05C100JB5NNNC"
 			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5327,7 +5519,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C1634"
+		(property "LCSC ID" "C32949"
 			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5338,7 +5530,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5906,7 +6098,7 @@
 		(uuid "12066fed-25ad-5f54-b130-d3ae4d15d76c")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_1k")
+		(lib_id "GS_Resistor_0402:R_0402_1k")
 		(at 107.95 96.52 90)
 		(unit 1)
 		(body_style 1)
@@ -5936,7 +6128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5947,7 +6139,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5958,7 +6150,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5980,7 +6172,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5991,7 +6183,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C21190"
+		(property "LCSC ID" "C11702"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6002,7 +6194,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 107.95 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6040,7 +6232,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_10pF")
+		(lib_id "GS_Capacitor_0402:C_0402_10pF")
 		(at 119.38 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -6072,7 +6264,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 119.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6083,7 +6275,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C32949"
 			(at 119.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6116,7 +6308,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C100JB8NNNC"
+		(property "MPN" "CL05C100JB5NNNC"
 			(at 119.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6127,7 +6319,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C1634"
+		(property "LCSC ID" "C32949"
 			(at 119.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6138,7 +6330,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 119.38 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6706,7 +6898,7 @@
 		(uuid "34f13cdb-c99a-572b-9d68-c4101a8f5f14")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_1k")
+		(lib_id "GS_Resistor_0402:R_0402_1k")
 		(at 107.95 149.86 90)
 		(unit 1)
 		(body_style 1)
@@ -6736,7 +6928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6747,7 +6939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6758,7 +6950,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6780,7 +6972,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6791,7 +6983,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C21190"
+		(property "LCSC ID" "C11702"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6802,7 +6994,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 107.95 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6840,7 +7032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_10pF")
+		(lib_id "GS_Capacitor_0402:C_0402_10pF")
 		(at 119.38 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -6872,7 +7064,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6883,7 +7075,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1634"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C32949"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6916,7 +7108,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C100JB8NNNC"
+		(property "MPN" "CL05C100JB5NNNC"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6927,7 +7119,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C1634"
+		(property "LCSC ID" "C32949"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6938,7 +7130,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 119.38 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -7754,7 +7946,7 @@
 		(uuid "a6bf4fe3-9f77-5ac5-9d95-80a1be1a889f")
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 205.74 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -7786,7 +7978,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7797,7 +7989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7819,7 +8011,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7830,7 +8022,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7841,7 +8033,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C14663"
+		(property "LCSC ID" "C307331"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7852,7 +8044,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 205.74 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7994,7 +8186,7 @@
 		(uuid "9380d9fd-ae44-5ef5-8b83-ef18fb734b22")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_1k")
+		(lib_id "GS_Resistor_0402:R_0402_1k")
 		(at 172.72 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -8026,7 +8218,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8037,7 +8229,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8048,7 +8240,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8262,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8273,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C21190"
+		(property "LCSC ID" "C11702"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8092,7 +8284,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 172.72 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8229,7 +8421,7 @@
 		(uuid "2664e4fa-8065-5541-9822-125f12b7f656")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_10k")
+		(lib_id "GS_Resistor_0402:R_0402_10k")
 		(at 200.66 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -8261,7 +8453,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8272,7 +8464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25804"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8283,7 +8475,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8305,7 +8497,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8316,7 +8508,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C25804"
+		(property "LCSC ID" "C25744"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8327,7 +8519,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 200.66 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8438,7 +8630,7 @@
 		(uuid "a52d5767-eb73-50fe-b954-ec242d730ead")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_5.1k")
+		(lib_id "GS_Resistor_0402:R_0402_5.1k")
 		(at 242.57 86.36 90)
 		(unit 1)
 		(body_style 1)
@@ -8468,7 +8660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8479,7 +8671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8490,7 +8682,7 @@
 				)
 			)
 		)
-		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "5.1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8512,7 +8704,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
+		(property "MPN" "0402WGF5101TCE"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8523,7 +8715,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C23186"
+		(property "LCSC ID" "C25905"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8534,7 +8726,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 242.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8830,7 +9022,7 @@
 		(uuid "21c35a86-db9a-5b27-b6f6-24856f44a643")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_100k")
+		(lib_id "GS_Resistor_0402:R_0402_100k")
 		(at 88.90 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -8862,7 +9054,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8873,7 +9065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25803"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8884,7 +9076,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8906,7 +9098,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1003T5E"
+		(property "MPN" "0402WGF1003TCE"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8917,7 +9109,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C25803"
+		(property "LCSC ID" "C25741"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +9120,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 88.90 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9191,7 +9383,7 @@
 		(uuid "fe71acc0-5d66-561a-ac3c-6e4ff8871808")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_1k")
+		(lib_id "GS_Resistor_0402:R_0402_1k")
 		(at 101.60 114.30 0)
 		(unit 1)
 		(body_style 1)
@@ -9223,7 +9415,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9234,7 +9426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C21190"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C11702"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9245,7 +9437,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "1k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9267,7 +9459,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9278,7 +9470,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C21190"
+		(property "LCSC ID" "C11702"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9289,7 +9481,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 101.60 114.30 0)
 			(hide yes)
 			(show_name no)
@@ -9388,7 +9580,7 @@
 		(uuid "4e277e24-ff4e-50eb-9f18-5c4fe25d33a3")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_470R")
+		(lib_id "GS_Resistor_0402:R_0402_470R")
 		(at 85.09 160.02 90)
 		(unit 1)
 		(body_style 1)
@@ -9418,7 +9610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9429,7 +9621,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23179"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25117"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9440,7 +9632,7 @@
 				)
 			)
 		)
-		(property "Description" "470R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+		(property "Description" "470R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9462,7 +9654,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF4700T5E"
+		(property "MPN" "0402WGF4700TCE"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9473,7 +9665,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C23179"
+		(property "LCSC ID" "C25117"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9484,7 +9676,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 85.09 160.02 0)
 			(hide yes)
 			(show_name no)

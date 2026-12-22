@@ -1446,7 +1446,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Resistor_0603:R_0603_10k"
+		(symbol "GS_Resistor_0402:R_0402_10k"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1478,7 +1478,7 @@
 					)
 				)
 			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 				(at 0 22.098 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1489,7 +1489,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25804"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 				(at 0 19.558 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1500,7 +1500,7 @@
 					)
 				)
 			)
-			(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 				(at 0.254 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1522,7 +1522,7 @@
 					)
 				)
 			)
-			(property "MPN" "0603WAF1002T5E"
+			(property "MPN" "0402WGF1002TCE"
 				(at 0 24.638 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1533,7 +1533,7 @@
 					)
 				)
 			)
-			(property "LCSC ID" "C25804"
+			(property "LCSC ID" "C25744"
 				(at 0 28.956 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1544,7 +1544,7 @@
 					)
 				)
 			)
-			(property "Package" "0603"
+			(property "Package" "0402"
 				(at 0 30.988 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1557,8 +1557,6 @@
 			)
 			(property "JLCPCB Part Class" "Basic"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
@@ -1577,7 +1575,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_0603_*"
+			(property "ki_fp_filters" "R_0402*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1588,7 +1586,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_10k_0_1"
+			(symbol "R_0402_10k_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -1650,7 +1648,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_10k_1_1"
+			(symbol "R_0402_10k_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1690,7 +1688,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Resistor_0603:R_0603_27k"
+		(symbol "GS_Resistor_0402:R_0402_27k"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1722,7 +1720,7 @@
 					)
 				)
 			)
-			(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+			(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 				(at 0 22.098 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1733,7 +1731,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25771"
 				(at 0 19.558 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1744,7 +1742,7 @@
 					)
 				)
 			)
-			(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(property "Description" "27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended"
 				(at 0.254 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1766,7 +1764,7 @@
 					)
 				)
 			)
-			(property "MPN" "0603WAF2702T5E"
+			(property "MPN" "0402WGF2702TCE"
 				(at 0 24.638 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1777,7 +1775,7 @@
 					)
 				)
 			)
-			(property "LCSC ID" "C22967"
+			(property "LCSC ID" "C25771"
 				(at 0 28.956 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1788,7 +1786,7 @@
 					)
 				)
 			)
-			(property "Package" "0603"
+			(property "Package" "0402"
 				(at 0 30.988 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1799,10 +1797,8 @@
 					)
 				)
 			)
-			(property "JLCPCB Part Class" "Basic"
+			(property "JLCPCB Part Class" "Extended"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
@@ -1821,7 +1817,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_0603_*"
+			(property "ki_fp_filters" "R_0402*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1832,7 +1828,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_27k_0_1"
+			(symbol "R_0402_27k_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -1894,7 +1890,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_27k_1_1"
+			(symbol "R_0402_27k_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3079,7 +3075,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_27k")
+		(lib_id "GS_Resistor_0402:R_0402_27k")
 		(at 106.68 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -3112,7 +3108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 106.68 80.772 0)
 			(hide yes)
 			(show_name no)
@@ -3123,7 +3119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22967"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25771"
 			(at 106.68 83.312 0)
 			(hide yes)
 			(show_name no)
@@ -3134,7 +3130,7 @@
 				)
 			)
 		)
-		(property "Description" "27k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "27k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Extended"
 			(at 106.934 75.946 0)
 			(hide yes)
 			(show_name no)
@@ -3156,7 +3152,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2702T5E"
+		(property "MPN" "0402WGF2702TCE"
 			(at 106.68 78.232 0)
 			(hide yes)
 			(show_name no)
@@ -3167,7 +3163,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C22967"
+		(property "LCSC ID" "C25771"
 			(at 106.68 73.914 0)
 			(hide yes)
 			(show_name no)
@@ -3178,7 +3174,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 106.68 71.882 0)
 			(hide yes)
 			(show_name no)
@@ -3189,7 +3185,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part Class" "Basic"
+		(property "JLCPCB Part Class" "Extended"
 			(at 106.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3750,7 +3746,7 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_10k")
+		(lib_id "GS_Resistor_0402:R_0402_10k")
 		(at 106.68 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -3783,7 +3779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
 			(at 106.68 88.392 0)
 			(hide yes)
 			(show_name no)
@@ -3794,7 +3790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25804"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 			(at 106.68 90.932 0)
 			(hide yes)
 			(show_name no)
@@ -3805,7 +3801,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
 			(at 106.934 83.566 0)
 			(hide yes)
 			(show_name no)
@@ -3827,7 +3823,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 106.68 85.852 0)
 			(hide yes)
 			(show_name no)
@@ -3838,7 +3834,7 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C25804"
+		(property "LCSC ID" "C25744"
 			(at 106.68 81.534 0)
 			(hide yes)
 			(show_name no)
@@ -3849,7 +3845,7 @@
 				)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "0402"
 			(at 106.68 79.502 0)
 			(hide yes)
 			(show_name no)
