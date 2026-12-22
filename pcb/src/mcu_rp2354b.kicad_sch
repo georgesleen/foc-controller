@@ -1,0 +1,12 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "595ae34f-be5f-4eda-b88c-52e71c614fc7")
+	(paper "A4")
+	(title_block
+		(rev "v1.0.0")
+		(company "George Sleen")
+	)
+	(lib_symbols)
+)
