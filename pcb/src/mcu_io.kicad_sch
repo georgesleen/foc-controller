@@ -3460,296 +3460,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Optoelectronic:LED_0805_Yellow"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Yellow"
-				(at 0 -3.302 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "GS_Optoelectronics:LED_0805_2012Metric"
-				(at 0 11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151129_Hubei-KENTO-Elec-KT-0805Y_C2296.pdf"
-				(at 0 7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Yellow 0805 SMD LED, 590nm, 1.8-2.4V Vf, 175mcd, JLC Basic"
-				(at 0 13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Hubei KENTO Elec"
-				(at 0 9.652 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "KT-0805Y"
-				(at 0 17.018 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC ID" "C2296"
-				(at 0 18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "0805"
-				(at 0 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/LED_Basic.lib"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Name" "LED_Yellow"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "SUBCKT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=1 2=2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode yellow amber 0805 indicator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_0805_Yellow_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_0805_Yellow_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_Resistor_0603:R_0603_2k"
+		(symbol "GS_Resistor_0603:R_0603_33R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3771,7 +3482,7 @@
 					)
 				)
 			)
-			(property "Value" "2k"
+			(property "Value" "33R"
 				(at -2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3792,7 +3503,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22975"
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23140"
 				(at 0 19.558 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3803,7 +3514,7 @@
 					)
 				)
 			)
-			(property "Description" "2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
+			(property "Description" "33R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
 				(at 0.254 26.924 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3825,7 +3536,7 @@
 					)
 				)
 			)
-			(property "MPN" "0603WAF2001T5E"
+			(property "MPN" "0603WAF330JT5E"
 				(at 0 24.638 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3836,7 +3547,7 @@
 					)
 				)
 			)
-			(property "LCSC ID" "C22975"
+			(property "LCSC ID" "C23140"
 				(at 0 28.956 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3891,7 +3602,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_2k_0_1"
+			(symbol "R_0603_33R_0_1"
 				(polyline
 					(pts
 						(xy 0 2.286) (xy 0 2.54)
@@ -3953,7 +3664,7 @@
 					)
 				)
 			)
-			(symbol "R_0603_2k_1_1"
+			(symbol "R_0603_33R_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3993,13 +3704,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GS_Optoelectronic:LED_0805_White"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "GS_Optoelectronic:XL-2020RGBC-WS2812B"
 			(pin_names
-				(offset 1.016)
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4007,103 +3714,28 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 5.08 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right bottom)
 				)
 			)
-			(property "Value" "White"
-				(at 0 -3.302 0)
+			(property "Value" "XL-2020RGBC-WS2812B"
+				(at 1.27 -5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "GS_Optoelectronics:LED_0805_2012Metric"
-				(at 0 11.684 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2305091500_Hubei-KENTO-Elec-KT-0805W_C34499.pdf"
-				(at 0 7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "White 0805 SMD LED, cool white, 2.6-3.2V Vf, 350mcd, JLC Basic"
-				(at 0 13.462 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Hubei KENTO Elec"
-				(at 0 9.652 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "KT-0805W"
-				(at 0 17.018 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC ID" "C34499"
-				(at 0 18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "0805"
-				(at 0 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/LED_Basic.lib"
+			(property "Footprint" "GS_Optoelectronics:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4114,7 +3746,95 @@
 					)
 				)
 			)
-			(property "Sim.Name" "LED_White"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5349955.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Addressable RGB LED, WS2812B protocol, 5 mA per channel, 3.5-5.5 V, VIH 0.5 VDD, 2.0x2.0 mm, JLC Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "XINGLIGHT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "XL-2020RGBC-WS2812B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C5349955"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "2020"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/XL-2020RGBC-WS2812B.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "XL-2020RGBC-WS2812B"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4136,7 +3856,7 @@
 					)
 				)
 			)
-			(property "Sim.Pins" "1=1 2=2"
+			(property "Sim.Pins" "1=1 2=2 3=3 4=4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4147,7 +3867,7 @@
 					)
 				)
 			)
-			(property "JLCPCB Part Class" "Basic"
+			(property "ki_keywords" "RGB LED NeoPixel addressable WS2812B 2020 XINGLIGHT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4158,7 +3878,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LED diode white 0805 indicator"
+			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4169,21 +3889,20 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "XL-2020RGBC-WS2812B_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
 					)
 				)
 			)
-			(symbol "LED_0805_White_0_1"
+			(symbol "XL-2020RGBC-WS2812B_0_1"
 				(polyline
 					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -4195,7 +3914,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
 					)
 					(stroke
 						(width 0)
@@ -4207,7 +3926,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 0) (xy 1.27 0)
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -4219,34 +3938,69 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
 					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
+						(type background)
 					)
 				)
 			)
-			(symbol "LED_0805_White_1_1"
-				(pin passive line
-					(at -3.81 0 0)
+			(symbol "XL-2020RGBC-WS2812B_1_1"
+				(pin output line
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "K"
+					(name "DOUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4261,10 +4015,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 3.81 0 180)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "A"
+					(name "VSS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4272,6 +4026,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8702,8 +8492,8 @@
 		(uuid "66b3c92d-55a8-5f9c-b6db-993407736fba")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_5.1k")
-		(at 33.02 96.52 90)
+		(lib_id "GS_Resistor_0603:R_0603_33R")
+		(at 33.02 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8713,7 +8503,7 @@
 		(dnp no)
 		(uuid "eab846cb-51f7-5073-b8f0-2d496d39805c")
 		(property "Reference" "R92"
-			(at 33.02 91.44 90)
+			(at 33.02 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8722,8 +8512,8 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
-			(at 33.02 93.98 90)
+		(property "Value" "33R"
+			(at 33.02 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8733,7 +8523,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 33.02 96.52 0)
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8743,8 +8533,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C23186.pdf"
-			(at 33.02 96.52 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23140"
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8754,8 +8544,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "5.1k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-			(at 33.02 96.52 0)
+		(property "Description" "33R 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm"
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8766,7 +8556,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 33.02 96.52 0)
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8776,8 +8566,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
-			(at 33.02 96.52 0)
+		(property "MPN" "0603WAF330JT5E"
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8787,8 +8577,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C23186"
-			(at 33.02 96.52 0)
+		(property "LCSC ID" "C23140"
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8799,7 +8589,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 33.02 96.52 0)
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8810,7 +8600,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 33.02 96.52 0)
+			(at 33.02 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8837,7 +8627,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 96.52) (xy 26.67 96.52)
+			(xy 29.21 101.6) (xy 26.67 101.6)
 		)
 		(stroke
 			(width 0)
@@ -8845,9 +8635,9 @@
 		)
 		(uuid "9de55d7d-204a-5123-8685-dffea5ae3794")
 	)
-	(hierarchical_label "LED_REGEN"
+	(hierarchical_label "RGB_LED"
 		(shape input)
-		(at 26.67 96.52 180)
+		(at 26.67 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8857,8 +8647,8 @@
 		(uuid "17e00779-5b22-5891-a91e-bf5633ca14a5")
 	)
 	(symbol
-		(lib_id "GS_Optoelectronic:LED_0805_Yellow")
-		(at 45.72 96.52 180)
+		(lib_id "GS_Optoelectronic:XL-2020RGBC-WS2812B")
+		(at 55.88 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8868,38 +8658,29 @@
 		(dnp no)
 		(uuid "be7f658c-9046-58d5-abb7-d1f096f72f91")
 		(property "Reference" "D16"
-			(at 45.72 91.44 0)
+			(at 52.07 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Yellow"
-			(at 45.72 93.98 0)
+		(property "Value" "XL-2020RGBC-WS2812B"
+			(at 52.07 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "GS_Optoelectronics:LED_0805_2012Metric"
-			(at 45.72 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151129_Hubei-KENTO-Elec-KT-0805Y_C2296.pdf"
-			(at 45.72 96.52 0)
+		(property "Footprint" "GS_Optoelectronics:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8909,8 +8690,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Yellow 0805 SMD LED, 590nm, 1.8-2.4V Vf, 175mcd, JLC Basic"
-			(at 45.72 96.52 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349955.pdf"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8920,8 +8701,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 45.72 96.52 0)
+		(property "Description" "Addressable RGB LED, WS2812B protocol, 5 mA per channel, 3.5-5.5 V, VIH 0.5 VDD, 2.0x2.0 mm, JLC Extended"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8931,8 +8712,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "KT-0805Y"
-			(at 45.72 96.52 0)
+		(property "JLCPCB Part Class" "Extended"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8942,8 +8723,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2296"
-			(at 45.72 96.52 0)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8953,8 +8734,8 @@
 				(hide yes)
 			)
 		)
-		(property "Package" "0805"
-			(at 45.72 96.52 0)
+		(property "MPN" "XL-2020RGBC-WS2812B"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8964,8 +8745,8 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/LED_Basic.lib"
-			(at 45.72 96.52 0)
+		(property "LCSC ID" "C5349955"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8975,8 +8756,30 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Name" "LED_Yellow"
-			(at 45.72 96.52 0)
+		(property "Package" "2020"
+			(at 55.88 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/XL-2020RGBC-WS2812B.lib"
+			(at 55.88 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "XL-2020RGBC-WS2812B"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8987,7 +8790,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 45.72 96.52 0)
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8997,19 +8800,8 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Pins" "1=1 2=2"
-			(at 45.72 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 45.72 96.52 0)
+		(property "Sim.Pins" "1=1 2=2 3=3 4=4"
+			(at 55.88 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9025,6 +8817,12 @@
 		(pin "2"
 			(uuid "873e705c-f086-5745-8a14-7a6b7c335b6a")
 		)
+		(pin "3"
+			(uuid "f8d489fb-968d-5fc5-8c8b-731d7b147600")
+		)
+		(pin "4"
+			(uuid "4db1c67e-5cfe-507f-81e6-f9deb7cf97b5")
+		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
@@ -9036,27 +8834,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 96.52) (xy 41.91 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ae72ce3-fc25-56bc-9d3f-d6eeaaabd047")
-	)
-	(wire
-		(pts
-			(xy 49.53 96.52) (xy 54.61 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bae6c85-8fcb-5b36-bab3-54b7d15270bb")
-	)
-	(wire
-		(pts
-			(xy 54.61 96.52) (xy 54.61 99.06)
+			(xy 36.83 101.6) (xy 48.26 101.6)
 		)
 		(stroke
 			(width 0)
@@ -9064,20 +8842,55 @@
 		)
 		(uuid "016b88da-6bd1-5bcd-a36b-988491142412")
 	)
+	(wire
+		(pts
+			(xy 55.88 93.98) (xy 55.88 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fae08c7-c5fb-59b7-a5b8-49f3315421d9")
+	)
+	(hierarchical_label "VLOGIC"
+		(shape input)
+		(at 55.88 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0e2b3d2-d360-5746-8aca-79a266d5505a")
+	)
+	(wire
+		(pts
+			(xy 55.88 109.22) (xy 55.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3bebaa0-f782-568f-a929-9cc7a6df5ef5")
+	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 54.61 99.06 270)
+		(at 55.88 114.3 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "c6e8ffeb-a4ca-57d9-ad8f-45a0ed3552e4")
+		(uuid "4dc2a24f-a8d6-55ca-be70-6b83204e3aea")
+	)
+	(no_connect
+		(at 63.5 101.6)
+		(uuid "a00627dc-9159-53d5-8ba4-27a376407642")
 	)
 	(symbol
-		(lib_id "GS_Resistor_0603:R_0603_2k")
-		(at 33.02 109.22 90)
+		(lib_id "GS_Capacitor_0603:C_0603_100nF")
+		(at 81.28 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9085,40 +8898,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "01bb3ae1-529c-5557-b475-7013f595474f")
-		(property "Reference" "R93"
-			(at 33.02 104.14 90)
+		(uuid "0a185741-d1e2-5a76-ac71-a5508fbeafdb")
+		(property "Reference" "C132"
+			(at 83.82 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "2k"
-			(at 33.02 106.68 90)
+		(property "Value" "100nF"
+			(at 83.82 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 33.02 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22975"
-			(at 33.02 109.22 0)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9128,8 +8932,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2k 1% Resistor, 100mW Max Power, 75V Max Voltage, 100ppm, JLC Basic"
-			(at 33.02 109.22 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C14663.pdf"
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9139,8 +8943,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 33.02 109.22 0)
+		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9150,8 +8954,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF2001T5E"
-			(at 33.02 109.22 0)
+		(property "Manufacturer" "YAGEO"
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9161,8 +8965,19 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C22975"
-			(at 33.02 109.22 0)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 81.28 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C14663"
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9173,7 +8988,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 33.02 109.22 0)
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9184,7 +8999,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 33.02 109.22 0)
+			(at 81.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9195,15 +9010,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "8872d633-0f0b-583a-a3c1-bb3069000729")
+			(uuid "f129c459-5c91-5a08-baf2-371767ce7ded")
 		)
 		(pin "2"
-			(uuid "9d575dc1-e783-5984-b233-9ae15510013f")
+			(uuid "413632f2-4178-590c-95e9-e6485116ad32")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R93")
+					(reference "C132")
 					(unit 1)
 				)
 			)
@@ -9211,206 +9026,17 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 109.22) (xy 26.67 109.22)
+			(xy 81.28 97.79) (xy 81.28 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a4aea49-41c9-591f-9e68-ccb12021b443")
-	)
-	(hierarchical_label "LED_STATUS"
-		(shape input)
-		(at 26.67 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "32fbb1b7-f333-558b-a317-43affdf93623")
-	)
-	(symbol
-		(lib_id "GS_Optoelectronic:LED_0805_White")
-		(at 45.72 109.22 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f8283e3-be5d-5c64-b51a-a2d3507b7410")
-		(property "Reference" "D17"
-			(at 45.72 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "White"
-			(at 45.72 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "GS_Optoelectronics:LED_0805_2012Metric"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2305091500_Hubei-KENTO-Elec-KT-0805W_C34499.pdf"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "White 0805 SMD LED, cool white, 2.6-3.2V Vf, 350mcd, JLC Basic"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "KT-0805W"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC ID" "C34499"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "0805"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/LED_Basic.lib"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Name" "LED_White"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 45.72 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1a0624f3-35b9-5498-99fc-965477305531")
-		)
-		(pin "2"
-			(uuid "afa8924a-93ee-562d-9ab7-ef34b6d132f4")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "49edf86b-0bad-53dd-9828-29de292c1876")
 	)
 	(wire
 		(pts
-			(xy 36.83 109.22) (xy 41.91 109.22)
+			(xy 81.28 105.41) (xy 81.28 107.95)
 		)
 		(stroke
 			(width 0)
@@ -9420,7 +9046,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 109.22) (xy 54.61 109.22)
+			(xy 76.2 95.25) (xy 81.28 95.25)
 		)
 		(stroke
 			(width 0)
@@ -9428,26 +9054,57 @@
 		)
 		(uuid "4701a0e5-ee88-5a90-ab99-0b6a5741e616")
 	)
-	(wire
-		(pts
-			(xy 54.61 109.22) (xy 54.61 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9152f08d-beae-5275-927d-f72bcde1fb20")
-	)
-	(hierarchical_label "GND"
+	(hierarchical_label "VLOGIC"
 		(shape input)
-		(at 54.61 111.76 270)
+		(at 76.2 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "bffd1226-20d6-5c90-b928-181a820cf6a0")
+		(uuid "9d11ea95-727a-59e9-bfe2-23fb107e180f")
+	)
+	(wire
+		(pts
+			(xy 76.2 107.95) (xy 81.28 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac4b7c91-7963-5a88-9bb2-dcb3c9e16229")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 76.2 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5e5ea36-aa08-54de-b0b9-2ffe7d90c076")
+	)
+	(text_box "RGB status LED: WS2812B protocol on GPIO31 (PIO), 0.5 VDD input threshold. VLOGIC is 4.41 V on USB alone and 5.0 V from the buck."
+		(exclude_from_sim no)
+		(at 93.98 96.52 0)
+		(size 45.72 11.43)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c94b700b-b965-56db-8245-c64accca5e22")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_100k")
@@ -9459,8 +9116,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f3eb6a1d-fbfc-59bc-baaf-f7ec2129a001")
-		(property "Reference" "R94"
+		(uuid "ffa9626e-7c78-5e98-b3bf-81d679067e42")
+		(property "Reference" "R93"
 			(at 27.94 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9571,15 +9228,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "49d28e81-aeeb-500f-a122-8f623f68b98f")
+			(uuid "5d1a56a6-94f2-59ae-9f35-c3690677902b")
 		)
 		(pin "2"
-			(uuid "3780c918-3e02-5018-9a8b-83f18c9f4148")
+			(uuid "cc8c0ca6-ccc4-5c46-9a25-29d5c5245057")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R94")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -9593,7 +9250,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "69e71dfb-e9f0-5755-938e-8b34f7cb0f91")
+		(uuid "06b24f6b-1574-57d6-8edd-69b1f6ce045b")
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
@@ -9604,7 +9261,7 @@
 			)
 			(justify left)
 		)
-		(uuid "32e84645-c695-5b78-97ee-66f88b4dc18c")
+		(uuid "09d71d48-493f-5175-a869-9e5070b013d5")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -9616,8 +9273,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "34966bc2-423e-5a58-83d5-7977e80f343b")
-		(property "Reference" "R95"
+		(uuid "b7300a60-f3b4-56d1-8cdd-30db386092b1")
+		(property "Reference" "R94"
 			(at 27.94 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9728,15 +9385,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "466a4d46-fa8b-5b4a-8e8e-ece3a9d8db50")
+			(uuid "97e1da55-7c0a-5361-b8a9-a84285c7b51d")
 		)
 		(pin "2"
-			(uuid "c3a05429-9132-56ac-a72f-56014a382722")
+			(uuid "37714661-e8f3-5c9d-a295-97b855cf3b9f")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R95")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -9750,7 +9407,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d3e2a568-a3d2-596d-93e5-0eede36d1acc")
+		(uuid "5db03393-e3fe-543a-9511-1a00642c2823")
 	)
 	(wire
 		(pts
@@ -9760,7 +9417,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "34fed03b-e5a7-50ba-9e4e-8cf917be7b2a")
+		(uuid "bb83d8ba-93dc-5b42-841d-dfae081e6d3c")
 	)
 	(wire
 		(pts
@@ -9770,7 +9427,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5db03393-e3fe-543a-9511-1a00642c2823")
+		(uuid "3f1760ae-2a60-5568-95cc-dca3ffbdd064")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -9781,7 +9438,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8124558f-ee5d-56dc-8282-0564701c7b10")
+		(uuid "0afbeae3-6e5a-54f5-ab9c-de88cd3bf7ec")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_10nF")
@@ -9793,8 +9450,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "55c345e3-96b6-56d1-8757-57f86231d68e")
-		(property "Reference" "C132"
+		(uuid "f32b4e60-2ac6-59f1-a947-839bf85e0837")
+		(property "Reference" "C133"
 			(at 38.1 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9905,15 +9562,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "56545f4d-9e43-57b8-8ccd-a7635c7e1525")
+			(uuid "3fef6c45-4fbd-591f-938d-79fa2f7d02c7")
 		)
 		(pin "2"
-			(uuid "8f778c43-d2b0-5434-b407-813cfe81e960")
+			(uuid "c2710b19-920d-5e43-b01f-7344621e5287")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "C132")
+					(reference "C133")
 					(unit 1)
 				)
 			)
@@ -9927,7 +9584,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "924d519b-211a-5216-b551-7c983953c402")
+		(uuid "047b7f8b-39c2-5999-8b53-45b099a84ac5")
 	)
 	(wire
 		(pts
@@ -9937,7 +9594,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0b458c43-eca5-5574-9dfb-be8635a73782")
+		(uuid "9f706a54-6fba-50eb-b79d-45ed9d8a3dd3")
 	)
 	(wire
 		(pts
@@ -9947,7 +9604,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "047b7f8b-39c2-5999-8b53-45b099a84ac5")
+		(uuid "ab2ee5c8-8014-57c1-814b-398f7ff0b20f")
 	)
 	(wire
 		(pts
@@ -9957,7 +9614,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9f706a54-6fba-50eb-b79d-45ed9d8a3dd3")
+		(uuid "c45d277b-ba27-588f-9db1-b7896956b5ae")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -9968,19 +9625,19 @@
 			)
 			(justify right)
 		)
-		(uuid "a4287f31-d922-55ec-97c9-00d41d19789c")
+		(uuid "5181d844-33ae-57a2-9269-3cd72f8b8237")
 	)
 	(junction
 		(at 25.4 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e85bf5f2-81d5-5285-9198-e7d718ed10df")
+		(uuid "407ded33-6bbe-5de0-bf12-938daa6dc592")
 	)
 	(junction
 		(at 35.56 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9cebd24a-e33c-5f60-a65d-a2e4d2442173")
+		(uuid "46840729-a0b5-5bcb-b767-d2902f4beb77")
 	)
 	(hierarchical_label "VBUS_SENSE"
 		(shape output)
@@ -9991,7 +9648,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6cd8a89a-e5e5-5e38-892d-933879df4dd7")
+		(uuid "815eaac9-ff29-55f9-a0dc-aa8bf10e2d3b")
 	)
 	(symbol
 		(lib_id "GS_Diodes:D_Switching_100V_150mA")
@@ -10003,8 +9660,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8018ac14-dea3-5d02-ba8a-9b757b65ff98")
-		(property "Reference" "D18"
+		(uuid "e74a07ca-3d9c-5d21-8074-a566f7045661")
+		(property "Reference" "D17"
 			(at 68.58 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10157,15 +9814,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "da25be0f-60e2-5e3c-b380-09e968c13db9")
+			(uuid "19b45730-283e-5d03-8e1b-68032e0da551")
 		)
 		(pin "2"
-			(uuid "d0857917-55e9-5cd5-91d8-94d6201f5190")
+			(uuid "b5ae1271-07e7-5f90-9e62-fe1c44746bcd")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "D18")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -10179,7 +9836,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4fcc73cf-5d83-5901-a127-99c2b70b387e")
+		(uuid "4901c36d-5884-5e83-946a-0077064a4574")
 	)
 	(hierarchical_label "VBAT"
 		(shape input)
@@ -10190,7 +9847,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a5e89f31-a9d4-5c5a-bc55-06b882a62222")
+		(uuid "be2a562f-bae5-5309-98c5-0245c05094f9")
 	)
 	(wire
 		(pts
@@ -10200,7 +9857,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4901c36d-5884-5e83-946a-0077064a4574")
+		(uuid "b7ae48be-3fdb-52f6-93b6-580e3bf0948e")
 	)
 	(wire
 		(pts
@@ -10210,7 +9867,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "22da3266-364d-5fa3-a0fb-1ccf5c07394c")
+		(uuid "9eef69e3-61fa-57da-8149-471fe1ed51d6")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_100k")
@@ -10222,8 +9879,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0d60cceb-69f3-5832-aa83-cc5c11c9790a")
-		(property "Reference" "R96"
+		(uuid "12111022-1bb0-5b14-a929-e392a79aa09d")
+		(property "Reference" "R95"
 			(at 78.74 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10334,15 +9991,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f3926234-445c-5656-a0b6-d535e49836bf")
+			(uuid "000ae077-8339-5df1-83c8-4d5f4bd60bb5")
 		)
 		(pin "2"
-			(uuid "21a8a89b-e0c1-5da3-abcb-2ee3338a2ac3")
+			(uuid "4afaf564-82ed-5848-be0f-17887836fe87")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R96")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -10358,8 +10015,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "83c807cd-f5c3-5806-bbf5-790cd65f9009")
-		(property "Reference" "R97"
+		(uuid "736d44bf-6abd-5400-a7e8-8ad3c14bc670")
+		(property "Reference" "R96"
 			(at 78.74 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10470,15 +10127,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "13209c09-fe4f-5ff1-a45d-07477ee43bdb")
+			(uuid "a0063e99-551e-5913-a854-0122e48c041b")
 		)
 		(pin "2"
-			(uuid "9c6812e6-b0d4-5d57-b0bc-0138f279b906")
+			(uuid "c139f128-0bfa-548e-a6b3-bc5bb2a0103d")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R97")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -10492,7 +10149,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "91244d67-8982-58e5-b9ca-112a5243da4f")
+		(uuid "71fdfe8e-d418-57b5-8ba0-f4f0d5b4a722")
 	)
 	(wire
 		(pts
@@ -10502,7 +10159,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "88561a4e-8886-546f-978d-794b5d40adfc")
+		(uuid "6c2f183c-8f96-5736-8844-1f4e38289d0c")
 	)
 	(wire
 		(pts
@@ -10512,7 +10169,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "71fdfe8e-d418-57b5-8ba0-f4f0d5b4a722")
+		(uuid "1b62d0fb-8d05-5155-8e4c-b5713e5a2666")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10523,7 +10180,7 @@
 			)
 			(justify right)
 		)
-		(uuid "8d51dd21-e697-5a94-8828-9b97ecc4cd85")
+		(uuid "1bdf5cc6-44ab-5314-95cb-f7235f6c97e7")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -10535,8 +10192,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b9b42809-bbb2-5a26-bf93-e5291161df39")
-		(property "Reference" "C133"
+		(uuid "8a440be8-32f5-5fe0-a459-06022ea79195")
+		(property "Reference" "C134"
 			(at 88.9 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10647,15 +10304,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "93ff30bb-5d7f-562d-aeea-8c6d8e9b43c3")
+			(uuid "4b1d58e7-007f-57d6-819e-bebf77304508")
 		)
 		(pin "2"
-			(uuid "0d7175ab-e43e-58d2-afc1-00886c2ae9a3")
+			(uuid "1b2f755b-2f1d-532a-acd0-06daeed4b9f8")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "C133")
+					(reference "C134")
 					(unit 1)
 				)
 			)
@@ -10669,7 +10326,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "56ee1940-fa0a-54f8-a958-29081c2b1780")
+		(uuid "3706f845-e9c3-5e10-83f5-48ef2aa5bbd3")
 	)
 	(wire
 		(pts
@@ -10679,7 +10336,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "844e4f0f-e1fd-53da-ae58-06f9263f1915")
+		(uuid "d4a18b3b-8161-5961-a2ce-b9a99d710872")
 	)
 	(wire
 		(pts
@@ -10689,7 +10346,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3706f845-e9c3-5e10-83f5-48ef2aa5bbd3")
+		(uuid "b3bdc016-26b3-5fb6-921d-bd7b93f0a82b")
 	)
 	(wire
 		(pts
@@ -10699,7 +10356,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4a18b3b-8161-5961-a2ce-b9a99d710872")
+		(uuid "7e71974a-49f3-5657-bae2-18c11c662ca2")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -10710,19 +10367,19 @@
 			)
 			(justify right)
 		)
-		(uuid "a9b4add2-76b7-5767-9eae-b43b15017b86")
+		(uuid "40e27690-bc7e-53b6-a60e-f9fbb984fc27")
 	)
 	(junction
 		(at 76.2 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0d9003ef-8e27-5ed8-bede-74d361407fba")
+		(uuid "107935a8-9947-5aaf-8453-5200ced30e83")
 	)
 	(junction
 		(at 86.36 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e7b306d-c34a-5842-9d54-22b8b6fb5e20")
+		(uuid "2b1bff04-1c34-51d0-b2ed-b373d0aa175c")
 	)
 	(hierarchical_label "VBAT_SENSE"
 		(shape output)
@@ -10733,7 +10390,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cc738ce1-2901-5da2-9c5e-77059d8fdbb2")
+		(uuid "8c1284da-5895-5f36-8188-dba5c6293a3f")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -10745,8 +10402,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c1960246-f4f5-5a9f-8c12-e82ecde0352f")
-		(property "Reference" "R98"
+		(uuid "c36d0dc9-e6c6-5762-bb8b-d586cb41222d")
+		(property "Reference" "R97"
 			(at 124.46 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10857,15 +10514,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "bfa27263-be98-5d6e-a9ce-13ce5f60233b")
+			(uuid "4d3ff005-31b6-5a88-ab09-07141d31ffd7")
 		)
 		(pin "2"
-			(uuid "d5359ea6-e1c3-57ff-acac-9317c8ff4831")
+			(uuid "03a4ad3a-f060-5ec0-84fc-a39b7932f6e4")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R98")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -10879,7 +10536,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "805f20f3-6cfe-513e-a481-891c778a9090")
+		(uuid "a393a5a6-eb1b-51af-ae05-3800ba9fa295")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -10890,7 +10547,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ba5baa54-a361-5efe-b341-fcfac0f08cd8")
+		(uuid "60a270be-0907-5563-aa04-5ad249e94e7e")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
@@ -10902,7 +10559,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3114d299-67d2-50f3-80b0-8d9fa1428b3c")
+		(uuid "12aaabfb-815e-5d95-bf62-5632f37a90a5")
 		(property "Reference" "TH1"
 			(at 124.46 156.21 0)
 			(show_name no)
@@ -11036,10 +10693,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1168e3de-8fc1-5845-a960-85071321ce01")
+			(uuid "2a966271-92d7-5e5d-8ce4-9c1b3fd29816")
 		)
 		(pin "2"
-			(uuid "99732f5a-f9ec-5d6f-883d-70acbc0a45cf")
+			(uuid "ea107651-deca-532d-8d92-88be3f9111c4")
 		)
 		(instances
 			(project "foc-controller"
@@ -11058,7 +10715,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "02778feb-79a2-556b-a458-93fcfa7e1a1f")
+		(uuid "ece234fd-928e-5793-becb-47b5571c852c")
 	)
 	(wire
 		(pts
@@ -11068,7 +10725,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c2534a17-98c7-5301-a6c5-6a1209ac001c")
+		(uuid "8b506060-5e44-505f-ada6-2dca71dfad7c")
 	)
 	(wire
 		(pts
@@ -11078,7 +10735,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ece234fd-928e-5793-becb-47b5571c852c")
+		(uuid "72e48cde-460c-5ad6-a37c-1c6aa1a7ca2d")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11089,7 +10746,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3d2ffd8c-5e48-5b5a-9a5a-1012ab71c792")
+		(uuid "2b061794-234d-551d-8b48-5d30e7f13f7e")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -11101,8 +10758,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7e8efc89-e52b-52d9-b63f-650b5ee7ef14")
-		(property "Reference" "C134"
+		(uuid "06250946-7880-547a-8962-b6047eaea073")
+		(property "Reference" "C135"
 			(at 134.62 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11213,15 +10870,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "61dfde63-67fc-52d4-a06f-f6bdbe0539f1")
+			(uuid "254a0ad5-8255-55a4-9ded-1b1f9a6e389f")
 		)
 		(pin "2"
-			(uuid "57383b79-7289-5ee4-8f81-364ca0290b19")
+			(uuid "91b3ad4a-56db-56e2-84c3-c15c7761f801")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "C134")
+					(reference "C135")
 					(unit 1)
 				)
 			)
@@ -11235,7 +10892,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9a9a2a25-e515-55fd-8d59-93bdafe8f299")
+		(uuid "93ecc6dd-3804-52ec-bde8-79c2224000e3")
 	)
 	(wire
 		(pts
@@ -11245,7 +10902,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "da42d2e6-64cb-5486-86ba-c113f37c44a0")
+		(uuid "9d59b672-05ef-5aea-aa77-c284401b12d1")
 	)
 	(wire
 		(pts
@@ -11255,7 +10912,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93ecc6dd-3804-52ec-bde8-79c2224000e3")
+		(uuid "e696ead6-13e7-5d2b-84d4-77deaa2226d1")
 	)
 	(wire
 		(pts
@@ -11265,7 +10922,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d59b672-05ef-5aea-aa77-c284401b12d1")
+		(uuid "af350cff-5023-58a5-834c-4eb3bf5b4ceb")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11276,19 +10933,19 @@
 			)
 			(justify right)
 		)
-		(uuid "99b744ce-9eb3-55bf-a473-3dc3a8c945bf")
+		(uuid "c490875d-96ce-5eb5-b78f-b30f3d76587b")
 	)
 	(junction
 		(at 121.92 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b6af8f2b-4df4-5517-89ac-189d5db940e8")
+		(uuid "2bdb1094-a357-56f1-bd66-70cbe5b7a621")
 	)
 	(junction
 		(at 132.08 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f595ee63-ae43-5d6f-9f69-e88823000d1e")
+		(uuid "664c8b1f-837e-5181-90e7-ac314e37e58b")
 	)
 	(hierarchical_label "TEMP_FET"
 		(shape output)
@@ -11299,7 +10956,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d787a3c6-2ca1-5c19-b52a-d2341e150bf2")
+		(uuid "651b066b-5c2c-5f0c-8684-a6102f4017d2")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:R_0603_10k")
@@ -11311,8 +10968,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "078e6b94-d97f-5896-aac9-de17f72950ab")
-		(property "Reference" "R99"
+		(uuid "18d62e59-751a-58b6-9e3c-f4ad253a0866")
+		(property "Reference" "R98"
 			(at 167.64 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11423,15 +11080,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3a2286cb-d7ba-5d38-8cbf-fbf004d4379a")
+			(uuid "75c1579d-94f8-50ec-bdd0-2b70c4d1b62f")
 		)
 		(pin "2"
-			(uuid "19342024-9935-56df-8a26-3dbdfdb481d0")
+			(uuid "fe76a9dd-8b28-5c59-8ac8-176e98325500")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R99")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -11445,7 +11102,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ffa304b2-6167-5ba9-8ed2-c31877426992")
+		(uuid "f1ba4081-ff4d-5da9-a16a-d0a358ae0713")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -11456,7 +11113,7 @@
 			)
 			(justify left)
 		)
-		(uuid "49be5d33-1612-5d61-a1e2-5f5084a64805")
+		(uuid "f084db11-ae00-5ebd-a2ea-b43a4a5ff97c")
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
@@ -11468,7 +11125,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8e0aca84-fe2c-56a6-96c0-6e76f6ee6bd4")
+		(uuid "197c24cb-95f6-580f-a051-59b3a9e292cd")
 		(property "Reference" "TH2"
 			(at 167.64 156.21 0)
 			(show_name no)
@@ -11602,10 +11259,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8fdc85d4-45d2-5a4b-a8c0-5dccdd80c3a4")
+			(uuid "d3b6c584-14ae-5a0a-9a71-d83e16c487de")
 		)
 		(pin "2"
-			(uuid "73b81d27-6438-5eb8-9fc2-3a95ab76e9dc")
+			(uuid "57623550-e3b5-5baa-8fc0-0acc6ddff8cc")
 		)
 		(instances
 			(project "foc-controller"
@@ -11624,7 +11281,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "350c5461-0668-559b-bc34-f0ff8eb060b1")
+		(uuid "115c8f4a-c515-5360-9a8e-f33eb5410cc0")
 	)
 	(wire
 		(pts
@@ -11634,7 +11291,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ecb4b337-4cf5-5985-a56e-8c8a341db4ac")
+		(uuid "0a440c53-403d-5761-8d57-b616199cdcfc")
 	)
 	(wire
 		(pts
@@ -11644,7 +11301,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "115c8f4a-c515-5360-9a8e-f33eb5410cc0")
+		(uuid "370ff159-888e-5bce-9c40-744b17843523")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11655,7 +11312,7 @@
 			)
 			(justify right)
 		)
-		(uuid "bd058de6-45cb-5eff-b1ee-7602916e6fc1")
+		(uuid "b20bb46f-cd7c-5115-8347-559aec178566")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_100nF")
@@ -11667,8 +11324,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "36968c67-d62a-51c6-a3b3-d10822c47442")
-		(property "Reference" "C135"
+		(uuid "b13667a3-1ede-5d75-b7f2-fca23557d731")
+		(property "Reference" "C136"
 			(at 177.8 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11779,15 +11436,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "483bc9a6-e7e0-53b4-a902-bad4c8eef390")
+			(uuid "becd8649-2cc3-5f34-93de-fcf88bd9ed7b")
 		)
 		(pin "2"
-			(uuid "6735c788-798f-558c-b374-e13a0200f816")
+			(uuid "72a7fb4e-fdac-5bc5-8882-1e6f76317119")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "C135")
+					(reference "C136")
 					(unit 1)
 				)
 			)
@@ -11801,7 +11458,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5b40d856-a1c9-5c40-bfca-f5226787ce72")
+		(uuid "d25d47ba-bfb5-531e-bd52-3d44d732a62e")
 	)
 	(wire
 		(pts
@@ -11811,7 +11468,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "de9d7de9-fd65-5a11-b269-4895afa2e6d6")
+		(uuid "a97acd1b-beea-57ea-8af5-95a61971989e")
 	)
 	(wire
 		(pts
@@ -11821,7 +11478,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d25d47ba-bfb5-531e-bd52-3d44d732a62e")
+		(uuid "e12079e2-2db4-5f6c-9989-c17785bc11fe")
 	)
 	(wire
 		(pts
@@ -11831,7 +11488,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a97acd1b-beea-57ea-8af5-95a61971989e")
+		(uuid "85bb9c3f-2334-5e8f-8bcf-7c8c92e8370c")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11842,19 +11499,19 @@
 			)
 			(justify right)
 		)
-		(uuid "aa0b1329-cd79-5dfb-a56e-1972169214e6")
+		(uuid "512c7b2e-1694-5bb0-a830-da055c458e82")
 	)
 	(junction
 		(at 165.1 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cea35126-c4ef-5853-a822-556791b4668b")
+		(uuid "6f53afa0-999b-5a5d-ad0d-965cc6f40a31")
 	)
 	(junction
 		(at 175.26 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c92cd39-eee7-5f32-b9b2-fe0f07572c5a")
+		(uuid "5c432a92-2ee5-5fda-ad6b-f5e993cfc60f")
 	)
 	(hierarchical_label "TEMP_BRAKE"
 		(shape output)
@@ -11865,7 +11522,7 @@
 			)
 			(justify left)
 		)
-		(uuid "49eead7d-961f-5d39-a5da-8edcc7da0b41")
+		(uuid "e1c00fd1-171a-500f-a01c-1834e2256eee")
 	)
 	(text_box "Dividers 100k/10k: 1.91 V at 21 V, 3.29 V at the 35.5 V TVS clamp. Place the NTCs at the Phase B half-bridge (TEMP_FET) and at the brake resistors (TEMP_BRAKE)."
 		(exclude_from_sim no)
@@ -11885,7 +11542,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "4d107381-6641-5c61-888f-af71ad060313")
+		(uuid "fc2c621a-4ac6-558f-a7cd-503c7e0cdd02")
 	)
 	(embedded_fonts no)
 )

@@ -2,12 +2,13 @@
 
 Verifies the MCU IO sheet:
 - VBUS and VBAT sense dividers (100k / 10k) stay inside the 3.3 V ADC range,
-  with D18 blocking a reversed battery
+  with D17 blocking a reversed battery
 - VBUS_SENSE anti-alias filter (100k || 10k with 10 nF, corner 1.75 kHz)
 - FET and brake NTC dividers readable from -20 C to 120 C, with at least one
   ADC step per degree at the hot end, and an open or shorted thermistor
   reading outside that range
-- Status LED currents from a 3.3 V GPIO
+- RGB status LED supplied inside its range from VLOGIC, with the 3.3 V GPIO
+  crossing its data input thresholds
 - CAN transceiver loopback, and JP1 placing the 120 ohm termination
 - JP2 selecting 3.3 V or 5 V for the encoder connector
 - Qwiic pull-ups to 3.3 V
@@ -24,9 +25,9 @@ import pytest
 
 SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "mcu_io.kicad_sch"
 
-RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/5V": 5.0, "/VBUS": 20.0, "/VBAT": 16.8}
-# MCU outputs into this sheet, at rest: CAN recessive, RC output and LEDs low.
-MCU_OUTPUTS = {"/CAN_TX": 3.3, "/RC_PWM": 0.0, "/LED_REGEN": 0.0, "/LED_STATUS": 0.0}
+RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/5V": 5.0, "/VLOGIC": 5.0, "/VBUS": 20.0, "/VBAT": 16.8}
+# MCU outputs into this sheet, at rest: CAN recessive, RC output and LED data low.
+MCU_OUTPUTS = {"/CAN_TX": 3.3, "/RC_PWM": 0.0, "/RGB_LED": 0.0}
 DRIVEN = {**RAILS, **MCU_OUTPUTS}
 ADC_FULL_SCALE = 3.3
 # Highest VBUS the HUSB238 can negotiate, plus the PD tolerance.
@@ -165,19 +166,26 @@ def test_a_shorted_thermistor_reads_below_the_working_range(
     assert op(ng, deck).node(node).volts() < NTC_SHORTED_BELOW
 
 
-@pytest.mark.parametrize(
-    ("gpio", "anode", "ohms"),
-    [("LED_REGEN", "Net-_D16-A_", 5.1e3), ("LED_STATUS", "Net-_D17-A_", 2e3)],
-)
-def test_status_leds_draw_a_safe_gpio_current(
-    ng: kitest.Ngspice, design: kitest.Design, gpio: str, anode: str, ohms: float
+# VLOGIC from the USB aux LDO at its worst-case low, and from the 5 V buck.
+VLOGIC_LIMITS = [4.41, 5.0]
+# XL-2020RGBC-WS2812B supply range and data input thresholds as fractions of VDD.
+RGB_LED_VDD_MIN = 3.5
+RGB_LED_VDD_MAX = 5.5
+RGB_LED_VIH = 0.5
+RGB_LED_VIL = 0.25
+RGB_LED_DIN = "Net-_D16-DIN_"
+
+
+@pytest.mark.parametrize("vlogic", VLOGIC_LIMITS)
+def test_the_rgb_led_is_supplied_and_driven_inside_its_limits(
+    ng: kitest.Ngspice, design: kitest.Design, vlogic: float
 ) -> None:
-    lit = op(ng, netlist(design), **{gpio: 3.3})
-    current = (3.3 - lit.node(anode).volts()) / ohms
-    # Visible on an indicator LED, and far below the GPIO's 12 mA drive setting.
-    assert 0.1e-3 < current < 1e-3
-    dark = op(ng, netlist(design), **{gpio: 0.0})
-    assert dark.node(anode).near(0.0, kitest.Tolerance.abs(0.01))
+    high = op(ng, netlist(design), VLOGIC=vlogic, RGB_LED=3.3)
+    vdd = high.node("/VLOGIC").volts()
+    assert RGB_LED_VDD_MIN <= vdd <= RGB_LED_VDD_MAX
+    assert high.node(RGB_LED_DIN).volts() > RGB_LED_VIH * vdd
+    low = op(ng, netlist(design), VLOGIC=vlogic, RGB_LED=0.0)
+    assert low.node(RGB_LED_DIN).volts() < RGB_LED_VIL * vdd
 
 
 def can_bus(
