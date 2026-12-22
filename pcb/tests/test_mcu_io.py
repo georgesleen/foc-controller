@@ -5,7 +5,8 @@ Verifies the MCU IO sheet:
   with D18 blocking a reversed battery
 - VBUS_SENSE anti-alias filter (100k || 10k with 10 nF, corner 1.75 kHz)
 - FET and brake NTC dividers readable from -20 C to 120 C, with at least one
-  ADC step per degree at the hot end
+  ADC step per degree at the hot end, and an open or shorted thermistor
+  reading outside that range
 - Status LED currents from a 3.3 V GPIO
 - CAN transceiver loopback, and JP1 placing the 120 ohm termination
 - JP2 selecting 3.3 V or 5 V for the encoder connector
@@ -43,6 +44,9 @@ ADC_STEP = 3.3 / 4096
 THERMISTORS = {"/TEMP_FET": "TH1", "/TEMP_BRAKE": "TH2"}
 COLDEST_C = -20.0
 HOTTEST_C = 120.0
+# Divider voltages outside the working range, which firmware reads as a fault.
+NTC_SHORTED_BELOW = 0.1
+NTC_OPEN_ABOVE = 3.2
 
 
 @pytest.fixture(scope="module")
@@ -54,8 +58,9 @@ def netlist(
     design: kitest.Design,
     positions: Mapping[str, str | kitest.Actuation] | None = None,
     temperatures: Mapping[str, float] | None = None,
+    faults: Mapping[str, str] | None = None,
 ) -> str:
-    nl = design.netlist(positions=positions, temperatures=temperatures)
+    nl = design.netlist(positions=positions, temperatures=temperatures, faults=faults)
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
 
@@ -133,8 +138,7 @@ def test_ntc_dividers_stay_inside_the_adc_range_and_fall_with_heat(
     temperatures = [COLDEST_C, 0.0, 25.0, 60.0, 90.0, HOTTEST_C]
     volts = [ntc_sense(ng, design, node, celsius) for celsius in temperatures]
     assert all(hot < cold for cold, hot in zip(volts, volts[1:])), volts
-    # Clear of both rails, so an open or shorted thermistor reads as a fault.
-    assert 0.1 < volts[-1] and volts[0] < 3.2, volts
+    assert NTC_SHORTED_BELOW < volts[-1] and volts[0] < NTC_OPEN_ABOVE, volts
 
 
 @pytest.mark.parametrize("node", THERMISTORS)
@@ -143,6 +147,22 @@ def test_ntc_dividers_resolve_a_degree_at_the_hot_end(
 ) -> None:
     slope = ntc_sense(ng, design, node, HOTTEST_C - 1) - ntc_sense(ng, design, node, HOTTEST_C)
     assert slope > ADC_STEP, f"{slope * 1e3:.2f} mV per degree at {HOTTEST_C} C"
+
+
+@pytest.mark.parametrize("node", THERMISTORS)
+def test_an_open_thermistor_reads_above_the_working_range(
+    ng: kitest.Ngspice, design: kitest.Design, node: str
+) -> None:
+    deck = netlist(design, faults={THERMISTORS[node]: "open"})
+    assert op(ng, deck).node(node).volts() > NTC_OPEN_ABOVE
+
+
+@pytest.mark.parametrize("node", THERMISTORS)
+def test_a_shorted_thermistor_reads_below_the_working_range(
+    ng: kitest.Ngspice, design: kitest.Design, node: str
+) -> None:
+    deck = netlist(design, faults={THERMISTORS[node]: "short"})
+    assert op(ng, deck).node(node).volts() < NTC_SHORTED_BELOW
 
 
 @pytest.mark.parametrize(
