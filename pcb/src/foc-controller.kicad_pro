@@ -643,6 +643,10 @@
         "LOW_A",
         "LOW_B",
         "LOW_C"
+      ],
+      "USB": [
+        "D+",
+        "D-"
       ]
     },
     "connection_grid_size": 50.0,
