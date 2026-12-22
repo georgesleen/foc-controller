@@ -629,6 +629,13 @@
         "SCL",
         "SDA"
       ],
+      "PHASE_ADC": [
+        "SCLK",
+        "SDO_A",
+        "SDO_B",
+        "SDO_C",
+        "~{CS}"
+      ],
       "PHASE_PWM": [
         "HIGH_A",
         "HIGH_B",
@@ -717,6 +724,14 @@
     [
       "15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5",
       "Phase Drives"
+    ],
+    [
+      "5d7f7aa2-5d7f-4038-861e-30b7681de938",
+      "Current Sense"
+    ],
+    [
+      "0c9470f0-cd4d-462d-94d0-fa2778745dd8",
+      "MCU RP2354B"
     ]
   ],
   "text_variables": {},

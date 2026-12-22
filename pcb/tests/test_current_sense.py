@@ -34,8 +34,8 @@ def _base_dc_supplies(v_cm: float = 10.0) -> list[kitest.DcSupply]:
         kitest.DcSupply("/GND", 0.0),
         kitest.DcSupply("/5V", 5.0),
         kitest.DcSupply("/2.5V_REF", 2.5),
-        kitest.DcSupply("/ADC_SCLK", 0.0),
-        kitest.DcSupply("/~_ADC_CS_", 3.3),
+        kitest.DcSupply("/PHASE_ADC.SCLK", 0.0),
+        kitest.DcSupply("/PHASE_ADC.~_CS_", 3.3),
         kitest.DcSupply("/PHASE_A", v_cm),
         kitest.DcSupply("/PHASE_B", v_cm),
         kitest.DcSupply("/PHASE_C", v_cm),
@@ -102,7 +102,7 @@ def test_sdata_level_shifter_scales_5v_to_3v33(
     op = ng.run_op(netlist + "\n" + "\n".join(sdata_drives) + "\n", _base_dc_supplies())
     for ch in CHANNELS:
         # 5.0 V * 2k / (1k + 2k) = 3.333 V (safe for RP2354B 3.3 V GPIO)
-        assert op.node(f"/ADC_SDO_{ch}").near(3.333, kitest.Tolerance.abs(0.02))
+        assert op.node(f"/PHASE_ADC.SDO_{ch}").near(3.333, kitest.Tolerance.abs(0.02))
 
 
 def test_step_response_bandwidth_and_sar_filter_settling(
@@ -126,8 +126,8 @@ def test_step_response_bandwidth_and_sar_filter_settling(
             kitest.TranSource.dc("/GND", 0.0),
             kitest.TranSource.dc("/5V", 5.0),
             kitest.TranSource.dc("/2.5V_REF", 2.5),
-            kitest.TranSource.dc("/ADC_SCLK", 0.0),
-            kitest.TranSource.dc("/~_ADC_CS_", 3.3),
+            kitest.TranSource.dc("/PHASE_ADC.SCLK", 0.0),
+            kitest.TranSource.dc("/PHASE_ADC.~_CS_", 3.3),
             kitest.TranSource.dc("/PHASE_A", 16.8),
             kitest.TranSource.dc("/PHASE_B", 16.8),
             kitest.TranSource.dc("/PHASE_C", 16.8),
