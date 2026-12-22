@@ -1,0 +1,3 @@
+{
+  "extraPaths": ["../kitest/crates/kitest-py/python"]
+}
