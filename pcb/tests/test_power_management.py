@@ -86,7 +86,7 @@ def test_usb_5v_laptop_locked_out(ng: kitest.Ngspice, netlist: str) -> None:
     op = _run_op(ng, netlist, usb_vbus=5.0, pd_dis=0.0)
     assert op.node("/VBUS").near(0.0, kitest.Tolerance.abs(0.1))
     assert op.node("/PD_PG").near(0.0, kitest.Tolerance.abs(0.2))
-    assert op.node("/~_PD_FLT_").near(3.3, kitest.Tolerance.abs(0.2))
+    assert op.node("/~_PD_FAULT_").near(3.3, kitest.Tolerance.abs(0.2))
 
 
 def test_usb_20v_pd_defaults_off_at_boot(ng: kitest.Ngspice, netlist: str) -> None:
@@ -100,13 +100,13 @@ def test_usb_20v_pd_enabled(ng: kitest.Ngspice, netlist: str) -> None:
     op = _run_op(ng, netlist, usb_vbus=20.0, pd_dis=0.0)
     assert op.node("/VBUS").near(20.0, kitest.Tolerance.abs(0.2))
     assert op.node("/PD_PG").near(3.3, kitest.Tolerance.abs(0.2))
-    assert op.node("/~_PD_FLT_").near(3.3, kitest.Tolerance.abs(0.2))
+    assert op.node("/~_PD_FAULT_").near(3.3, kitest.Tolerance.abs(0.2))
 
 
 def test_usb_24v_ovlo_cutoff(ng: kitest.Ngspice, netlist: str) -> None:
     op = _run_op(ng, netlist, usb_vbus=24.0, pd_dis=0.0)
     assert op.node("/VBUS").near(0.0, kitest.Tolerance.abs(0.1))
-    assert op.node("/~_PD_FLT_").near(0.0, kitest.Tolerance.abs(0.2))
+    assert op.node("/~_PD_FAULT_").near(0.0, kitest.Tolerance.abs(0.2))
 
 
 def test_hardware_interlock_battery_priority(ng: kitest.Ngspice, netlist: str) -> None:

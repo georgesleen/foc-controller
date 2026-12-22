@@ -2729,6 +2729,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "GS_Virtual:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Field Validation Override" "Virtual Part"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SPICE Model Override" "Virtual Part"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text_box "No specific soft start needed"
 		(exclude_from_sim no)
@@ -2984,6 +3148,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 101.6) (xy 72.39 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "426710a5-ede4-4fac-948e-0e5d9e66ba3a")
+	)
+	(wire
+		(pts
 			(xy 143.51 68.58) (xy 156.21 68.58)
 		)
 		(stroke
@@ -3031,6 +3205,16 @@
 			(type default)
 		)
 		(uuid "67a179bf-ca7c-4de5-aae2-37b4039f80e0")
+	)
+	(wire
+		(pts
+			(xy 72.39 99.06) (xy 74.93 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc7a747-ebf4-4048-9a99-4fd518f18199")
 	)
 	(wire
 		(pts
@@ -3134,6 +3318,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 99.06) (xy 80.01 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb8ef59a-2c78-4fd1-a9f3-0a4174f16043")
+	)
+	(wire
+		(pts
 			(xy 48.26 80.01) (xy 48.26 86.36)
 		)
 		(stroke
@@ -3231,6 +3425,16 @@
 			(type default)
 		)
 		(uuid "e08e4fd6-2641-4051-ba9a-e21fd0bba619")
+	)
+	(wire
+		(pts
+			(xy 82.55 101.6) (xy 82.55 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f70bf77a-f350-429a-ab6a-92cef71fcfbd")
 	)
 	(wire
 		(pts
@@ -3516,6 +3720,26 @@
 			"qkMEoR6qQwShHqpDBKEeqkMEoR6qQwShHqpDBKHe/wP0W7LZoERZjAAAAABJRU5ErkJggg=="
 		)
 	)
+	(label "PGND"
+		(at 82.55 101.6 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12baed53-f202-4686-a292-f8997e4c0608")
+	)
+	(label "PGND"
+		(at 91.44 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "278fdd46-52b4-4061-bf86-7782a07cc1b0")
+	)
 	(label "VSENSE"
 		(at 116.84 68.58 180)
 		(effects
@@ -3535,6 +3759,16 @@
 			(justify left bottom)
 		)
 		(uuid "607b9118-3942-45d4-969d-183d477f918f")
+	)
+	(label "PGND"
+		(at 130.81 86.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd116a64-b76e-460c-a788-9010617d600c")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -3560,14 +3794,14 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 91.44 86.36 270)
+		(at 72.39 101.6 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "451cbd12-369e-4d27-9eb4-9df42858e030")
+		(uuid "36b4323c-d1c7-4cf9-ad0e-2d2c21ecbb4b")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -3623,17 +3857,6 @@
 			(justify right)
 		)
 		(uuid "b99c7968-3ab3-4c47-b54d-61fdfe4736bf")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 130.81 86.36 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d2e01559-a1da-4f31-8d38-c03b118271c4")
 	)
 	(hierarchical_label "VIN"
 		(shape input)
@@ -5668,6 +5891,108 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
 					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Virtual:NetTie_2")
+		(at 77.47 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d83896ed-1948-44f9-87ba-e526ff967a8d")
+		(property "Reference" "NT1"
+			(at 77.47 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 77.47 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 77.47 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 77.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field Validation Override" "Virtual Part"
+			(at 77.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SPICE Model Override" "Virtual Part"
+			(at 77.47 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60b0c2e2-eb01-42cd-aa9b-5e7459a7d858")
+		)
+		(pin "2"
+			(uuid "c8e48e08-77bb-4426-8c39-b1ad5ac279e8")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "NT1")
 					(unit 1)
 				)
 			)

@@ -3620,6 +3620,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 128.27) (xy 290.83 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "067e2217-1a5a-482e-a349-460e39f7e712")
+	)
+	(wire
+		(pts
 			(xy 204.47 74.93) (xy 204.47 71.12)
 		)
 		(stroke
@@ -3757,6 +3767,16 @@
 			(type default)
 		)
 		(uuid "2a234156-2b60-44f4-be50-7b0622c3503e")
+	)
+	(wire
+		(pts
+			(xy 280.67 133.35) (xy 290.83 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b900098-8323-4708-b086-7518a27159d9")
 	)
 	(wire
 		(pts
@@ -3910,6 +3930,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 129.54) (xy 280.67 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56b85105-8809-4bb7-93ab-0de3c9a95f3d")
+	)
+	(wire
+		(pts
 			(xy 109.22 152.4) (xy 101.6 152.4)
 		)
 		(stroke
@@ -3937,6 +3967,16 @@
 			(type default)
 		)
 		(uuid "5cf2feeb-2606-4eea-9f4b-4410db711a1f")
+	)
+	(wire
+		(pts
+			(xy 334.01 172.72) (xy 330.2 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d8c7b66-2c80-4ec3-b9e5-be47d8de480e")
 	)
 	(wire
 		(pts
@@ -4057,6 +4097,16 @@
 			(type default)
 		)
 		(uuid "7e4993e3-97eb-4633-80d6-32f45ee1467d")
+	)
+	(wire
+		(pts
+			(xy 287.02 125.73) (xy 287.02 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8604277d-1dd2-40e2-849b-27725e4246d2")
 	)
 	(wire
 		(pts
@@ -4197,6 +4247,16 @@
 			(type default)
 		)
 		(uuid "b728e503-821c-4da1-be9d-f2dcef4dcd0a")
+	)
+	(wire
+		(pts
+			(xy 334.01 176.53) (xy 334.01 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfa00cd3-18aa-410c-8e1c-bf776e761cdb")
 	)
 	(wire
 		(pts
@@ -4648,6 +4708,84 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
 					(reference "C68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Power_Symbols:+3.3V")
+		(at 280.67 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20ddf73b-7c88-4b92-bd46-f40792fa68ba")
+		(property "Reference" "#PWR025"
+			(at 280.67 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 280.67 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 280.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"+3.3V\""
+			(at 280.67 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8b19d86-9cf9-4d68-b9ec-7fb88a94ec29")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -5245,6 +5383,84 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Power_Symbols:GND")
+		(at 334.01 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b133f80-e089-4fca-a8db-d11b92e5e005")
+		(property "Reference" "#PWR026"
+			(at 334.01 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 334.01 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 334.01 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"GND\" , ground"
+			(at 334.01 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "517ee348-d1cf-49d4-b19d-367805447cce")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6534,6 +6750,84 @@
 		)
 	)
 	(symbol
+		(lib_id "GS_Power_Symbols:VBUS")
+		(at 287.02 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9a856c3-4fd9-4d95-9452-e71bee66740e")
+		(property "Reference" "#PWR024"
+			(at 287.02 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 287.02 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 287.02 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a local label with name \"VBUS\""
+			(at 287.02 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3826787-efb9-435a-9332-7c7a065d56e8")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GS_Diodes:D_TVS_22V_600W")
 		(at 204.47 57.15 270)
 		(unit 1)
@@ -7452,6 +7746,142 @@
 		)
 	)
 	(sheet
+		(at 290.83 124.46)
+		(size 39.37 52.07)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 149 137 191 1)
+		)
+		(uuid "15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5")
+		(property "Sheetname" "Phase Drives"
+			(at 290.83 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "phase_drive.kicad_sch"
+			(at 290.83 177.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3.3V" input
+			(at 290.83 133.35 180)
+			(uuid "9ba2f0bc-4f39-49e9-8ee0-43e775209b89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 330.2 172.72 0)
+			(uuid "89d3ea99-b61e-4a26-bfd8-6e0dc15f3fe3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_PHASE_PWM{PHASE_PWM}" input
+			(at 290.83 149.86 180)
+			(uuid "d9a8c684-cf81-4a6c-af55-e9c4809045c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU_PWM_EN" input
+			(at 290.83 153.67 180)
+			(uuid "3b28bb51-365e-4d32-bb19-5c84876093de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_A" output
+			(at 330.2 128.27 0)
+			(uuid "55674fbb-c3fd-4f9a-aea2-835daa195f77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_B" output
+			(at 330.2 133.35 0)
+			(uuid "2973fa52-61ee-4168-9650-3e8fd4cbb545")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_C" output
+			(at 330.2 138.43 0)
+			(uuid "31a75d8e-51a7-451a-bbe9-974608b2564c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS" input
+			(at 290.83 128.27 180)
+			(uuid "b7e69a17-3b32-409d-af2f-440b61bcd90e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{OCP_FAULT}" input
+			(at 330.2 153.67 0)
+			(uuid "15598584-b82b-4ddc-a625-9bb98e5f4542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 106.68 40.64)
 		(size 39.37 43.18)
 		(exclude_from_sim no)
@@ -7579,9 +8009,9 @@
 				(justify right)
 			)
 		)
-		(pin "~{PD_FLT}" output
+		(pin "~{PD_FAULT}" output
 			(at 146.05 68.58 0)
-			(uuid "6911fb74-706e-4008-9050-e691593591f9")
+			(uuid "8298adaa-da19-45e8-8d2b-510bf097b794")
 			(effects
 				(font
 					(size 1.27 1.27)

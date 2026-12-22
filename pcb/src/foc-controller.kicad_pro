@@ -628,6 +628,14 @@
       "I2C": [
         "SCL",
         "SDA"
+      ],
+      "PHASE_PWM": [
+        "HIGH_A",
+        "HIGH_B",
+        "HIGH_C",
+        "LOW_A",
+        "LOW_B",
+        "LOW_C"
       ]
     },
     "connection_grid_size": 50.0,
@@ -670,7 +678,7 @@
         "uuid": "141e357a-700a-49b1-b4b3-5b76fe842061"
       }
     ],
-    "used_designators": "#PWR1-23,C1-84,D1-7,J1-3,L1,Q1-8,R1-36,U1,U3-10,USB1",
+    "used_designators": "#PWR1-26,C1-92,D1-13,J1-3,L1,NT1,Q1-14,R1-52,U1,U3-14,USB1",
     "variants": []
   },
   "sheets": [
@@ -705,6 +713,10 @@
     [
       "76874d38-1bef-4b86-9e68-e418a520b394",
       "5V Buck"
+    ],
+    [
+      "15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5",
+      "Phase Drives"
     ]
   ],
   "text_variables": {},
