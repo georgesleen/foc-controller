@@ -4,7 +4,8 @@ Verifies the MCU IO sheet:
 - VBUS and VBAT sense dividers (100k / 10k) stay inside the 3.3 V ADC range,
   with D18 blocking a reversed battery
 - VBUS_SENSE anti-alias filter (100k || 10k with 10 nF, corner 1.75 kHz)
-- FET and brake NTC dividers at 25 C
+- FET and brake NTC dividers readable from -20 C to 120 C, with at least one
+  ADC step per degree at the hot end
 - Status LED currents from a 3.3 V GPIO
 - CAN transceiver loopback, and JP1 placing the 120 ohm termination
 - JP2 selecting 3.3 V or 5 V for the encoder connector
@@ -36,6 +37,12 @@ SENSE_RATIO = 10e3 / (100e3 + 10e3)
 CAN_VOD_MIN = 1.5
 # Highest recessive differential a receiver must read as recessive.
 CAN_RECESSIVE_MAX = 0.5
+# One step of the RP2350's 12-bit ADC on a 3.3 V reference.
+ADC_STEP = 3.3 / 4096
+# The NTC dividers: thermistor by sense net.
+THERMISTORS = {"/TEMP_FET": "TH1", "/TEMP_BRAKE": "TH2"}
+COLDEST_C = -20.0
+HOTTEST_C = 120.0
 
 
 @pytest.fixture(scope="module")
@@ -43,8 +50,12 @@ def design() -> kitest.Design:
     return kitest.export_design(str(SCHEMATIC))
 
 
-def netlist(design: kitest.Design, positions: Mapping[str, str | kitest.Actuation] | None = None) -> str:
-    nl = design.netlist(positions=positions)
+def netlist(
+    design: kitest.Design,
+    positions: Mapping[str, str | kitest.Actuation] | None = None,
+    temperatures: Mapping[str, float] | None = None,
+) -> str:
+    nl = design.netlist(positions=positions, temperatures=temperatures)
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
 
@@ -102,12 +113,36 @@ def test_a_reversed_battery_never_drives_the_adc_negative(
     assert point.node("/VBAT_SENSE").near(0.0, kitest.Tolerance.abs(0.01))
 
 
-@pytest.mark.parametrize("node", ["/TEMP_FET", "/TEMP_BRAKE"])
+def ntc_sense(ng: kitest.Ngspice, design: kitest.Design, node: str, celsius: float) -> float:
+    """The `node` divider voltage with its thermistor at `celsius`."""
+    deck = netlist(design, temperatures={THERMISTORS[node]: celsius})
+    return op(ng, deck).node(node).volts()
+
+
+@pytest.mark.parametrize("node", THERMISTORS)
 def test_ntc_dividers_sit_at_mid_rail_at_25_c(
     ng: kitest.Ngspice, design: kitest.Design, node: str
 ) -> None:
-    point = op(ng, netlist(design))
-    assert point.node(node).near(3.3 / 2, kitest.Tolerance.abs(0.01))
+    assert ntc_sense(ng, design, node, 25.0) == pytest.approx(3.3 / 2, abs=0.01)
+
+
+@pytest.mark.parametrize("node", THERMISTORS)
+def test_ntc_dividers_stay_inside_the_adc_range_and_fall_with_heat(
+    ng: kitest.Ngspice, design: kitest.Design, node: str
+) -> None:
+    temperatures = [COLDEST_C, 0.0, 25.0, 60.0, 90.0, HOTTEST_C]
+    volts = [ntc_sense(ng, design, node, celsius) for celsius in temperatures]
+    assert all(hot < cold for cold, hot in zip(volts, volts[1:])), volts
+    # Clear of both rails, so an open or shorted thermistor reads as a fault.
+    assert 0.1 < volts[-1] and volts[0] < 3.2, volts
+
+
+@pytest.mark.parametrize("node", THERMISTORS)
+def test_ntc_dividers_resolve_a_degree_at_the_hot_end(
+    ng: kitest.Ngspice, design: kitest.Design, node: str
+) -> None:
+    slope = ntc_sense(ng, design, node, HOTTEST_C - 1) - ntc_sense(ng, design, node, HOTTEST_C)
+    assert slope > ADC_STEP, f"{slope * 1e3:.2f} mV per degree at {HOTTEST_C} C"
 
 
 @pytest.mark.parametrize(

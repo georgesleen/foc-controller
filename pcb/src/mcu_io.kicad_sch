@@ -5376,6 +5376,17 @@
 					)
 				)
 			)
+			(property "B" "3380"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "thermistor NTC temperature sensor 10k 3380K 0603"
 				(at 0 0 0)
 				(show_name no)
@@ -11013,6 +11024,17 @@
 				(hide yes)
 			)
 		)
+		(property "B" "3380"
+			(at 121.92 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1168e3de-8fc1-5845-a960-85071321ce01")
 		)
@@ -11558,6 +11580,17 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Extended"
+			(at 165.1 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "B" "3380"
 			(at 165.1 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
