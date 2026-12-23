@@ -7,12 +7,7 @@ Verifies the MCU IO sheet:
 - FET and brake NTC dividers readable from -20 C to 120 C, with at least one
   ADC step per degree at the hot end, and an open or shorted thermistor
   reading outside that range
-- RGB status LED supplied inside its range from VLOGIC, with the 3.3 V GPIO
-  crossing its data input thresholds
-- CAN transceiver loopback, and JP1 placing the 120 ohm termination
-- JP3 selecting 3.3 V or 5 V for the encoder connector
-- Qwiic pull-ups to 3.3 V, which cutting JP2 removes
-- RC header pin 2 isolated from 5 V unless JP4 is bridged
+- CAN transceiver loopback
 """
 
 from __future__ import annotations
@@ -26,9 +21,9 @@ import pytest
 
 SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "mcu_io.kicad_sch"
 
-RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/5V": 5.0, "/VLOGIC": 5.0, "/VBUS": 20.0, "/VBAT": 16.8}
-# MCU outputs into this sheet, at rest: CAN recessive, RC output and LED data low.
-MCU_OUTPUTS = {"/CAN_TX": 3.3, "/RC_PWM": 0.0, "/RGB_LED": 0.0}
+RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/VBUS": 20.0, "/VBAT": 16.8}
+# MCU outputs into this sheet, at rest: CAN recessive.
+MCU_OUTPUTS = {"/CAN_TX": 3.3}
 DRIVEN = {**RAILS, **MCU_OUTPUTS}
 ADC_FULL_SCALE = 3.3
 # Highest VBUS the HUSB238 can negotiate, plus the PD tolerance.
@@ -36,7 +31,7 @@ VBUS_MAX = 21.0
 # A full 4S pack.
 VBAT_MAX = 16.8
 SENSE_RATIO = 10e3 / (100e3 + 10e3)
-# ISO 11898-2 minimum dominant differential output into 60 ohm.
+# ISO 11898-2 minimum dominant differential output.
 CAN_VOD_MIN = 1.5
 # Highest recessive differential a receiver must read as recessive.
 CAN_RECESSIVE_MAX = 0.5
@@ -49,13 +44,6 @@ HOTTEST_C = 120.0
 # Divider voltages outside the working range, which firmware reads as a fault.
 NTC_SHORTED_BELOW = 0.1
 NTC_OPEN_ABOVE = 3.2
-QWIIC_PULL_UP_OHMS = 5.1e3
-# RC header pin 2.
-RC_POWER_PIN = "Net-_J11-Pin_2_"
-# A typical RC BEC output, set above the board's 5 V.
-EXTERNAL_BEC = 6.0
-# Highest current through an open jumper that still counts as no connection.
-OPEN_LEAKAGE_MAX = 1e-6
 
 
 @pytest.fixture(scope="module")
@@ -65,11 +53,10 @@ def design() -> kitest.Design:
 
 def netlist(
     design: kitest.Design,
-    positions: Mapping[str, str | kitest.Actuation] | None = None,
     temperatures: Mapping[str, float] | None = None,
     faults: Mapping[str, str] | None = None,
 ) -> str:
-    nl = design.netlist(positions=positions, temperatures=temperatures, faults=faults)
+    nl = design.netlist(temperatures=temperatures, faults=faults)
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
 
@@ -174,92 +161,19 @@ def test_a_shorted_thermistor_reads_below_the_working_range(
     assert op(ng, deck).node(node).volts() < NTC_SHORTED_BELOW
 
 
-# VLOGIC from the USB aux LDO at its worst-case low, and from the 5 V buck.
-VLOGIC_LIMITS = [4.41, 5.0]
-# XL-2020RGBC-WS2812B supply range and data input thresholds as fractions of VDD.
-RGB_LED_VDD_MIN = 3.5
-RGB_LED_VDD_MAX = 5.5
-RGB_LED_VIH = 0.5
-RGB_LED_VIL = 0.25
-RGB_LED_DIN = "Net-_D16-DIN_"
-
-
-@pytest.mark.parametrize("vlogic", VLOGIC_LIMITS)
-def test_the_rgb_led_is_supplied_and_driven_inside_its_limits(
-    ng: kitest.Ngspice, design: kitest.Design, vlogic: float
-) -> None:
-    high = op(ng, netlist(design), VLOGIC=vlogic, RGB_LED=3.3)
-    vdd = high.node("/VLOGIC").volts()
-    assert RGB_LED_VDD_MIN <= vdd <= RGB_LED_VDD_MAX
-    assert high.node(RGB_LED_DIN).volts() > RGB_LED_VIH * vdd
-    low = op(ng, netlist(design), VLOGIC=vlogic, RGB_LED=0.0)
-    assert low.node(RGB_LED_DIN).volts() < RGB_LED_VIL * vdd
-
-
-def can_bus(
-    ng: kitest.Ngspice, design: kitest.Design, tx: float, terminated: bool
-) -> kitest.OperatingPoint:
-    """The bus with CAN_TX at `tx`, and JP1 bridged if `terminated`."""
-    positions = {"JP1": "closed" if terminated else "open"}
-    return op(ng, netlist(design, positions), CAN_TX=tx)
+def can_bus(ng: kitest.Ngspice, design: kitest.Design, tx: float) -> kitest.OperatingPoint:
+    """The unterminated bus with CAN_TX at `tx`."""
+    return op(ng, netlist(design), CAN_TX=tx)
 
 
 def differential(point: kitest.OperatingPoint) -> float:
-    return point.node("/CANH").volts() - point.node("/CANL").volts()
+    return point.node("/CAN.H").volts() - point.node("/CAN.L").volts()
 
 
 def test_a_dominant_bit_loops_back_to_can_rx(ng: kitest.Ngspice, design: kitest.Design) -> None:
-    dominant = can_bus(ng, design, tx=0.0, terminated=True)
+    dominant = can_bus(ng, design, tx=0.0)
     assert differential(dominant) > CAN_VOD_MIN
     assert dominant.node("/CAN_RX").near(0.0, kitest.Tolerance.abs(0.1))
-    recessive = can_bus(ng, design, tx=3.3, terminated=True)
+    recessive = can_bus(ng, design, tx=3.3)
     assert abs(differential(recessive)) < CAN_RECESSIVE_MAX
     assert recessive.node("/CAN_RX").near(3.3, kitest.Tolerance.abs(0.1))
-
-
-def test_jp1_places_the_120_ohm_termination_across_the_bus(
-    ng: kitest.Ngspice, design: kitest.Design
-) -> None:
-    open_bus = differential(can_bus(ng, design, tx=0.0, terminated=False))
-    terminated = differential(can_bus(ng, design, tx=0.0, terminated=True))
-    # 120 ohm loads the driver; the 25 kohm receiver inputs alone barely do.
-    assert terminated < 0.9 * open_bus
-    assert terminated > CAN_VOD_MIN
-
-
-@pytest.mark.parametrize(("position", "volts"), [(None, 3.3), ("2-3", 5.0)])
-def test_jp3_selects_the_encoder_supply(
-    ng: kitest.Ngspice, design: kitest.Design, position: str | None, volts: float
-) -> None:
-    positions = {"JP3": position} if position else None
-    point = op(ng, netlist(design, positions))
-    assert point.node("Net-_J9-Pin_1_").near(volts, kitest.Tolerance.abs(0.01))
-
-
-@pytest.mark.parametrize("node", ["/QWIIC_SDA", "/QWIIC_SCL"])
-def test_qwiic_lines_idle_at_3_3_v(ng: kitest.Ngspice, design: kitest.Design, node: str) -> None:
-    point = op(ng, netlist(design))
-    assert point.node(node).near(3.3, kitest.Tolerance.abs(0.01))
-
-
-@pytest.mark.parametrize(("position", "sunk"), [(None, 3.3 / QWIIC_PULL_UP_OHMS), ("open", 0.0)])
-def test_cutting_jp2_removes_the_qwiic_pull_ups(
-    ng: kitest.Ngspice, design: kitest.Design, position: str | None, sunk: float
-) -> None:
-    positions = {"JP2": position} if position else None
-    # A Qwiic device holds SDA low.
-    point = op(ng, netlist(design, positions), QWIIC_SDA=0.0)
-    assert point.supply("/QWIIC_SDA").near(-sunk, kitest.Tolerance.abs(OPEN_LEAKAGE_MAX))
-
-
-def test_rc_pin_2_does_not_meet_an_external_bec_by_default(
-    ng: kitest.Ngspice, design: kitest.Design
-) -> None:
-    supplies = [kitest.DcSupply(node, v) for node, v in DRIVEN.items()]
-    point = ng.run_op(netlist(design), [*supplies, kitest.DcSupply(RC_POWER_PIN, EXTERNAL_BEC)])
-    assert abs(point.supply(RC_POWER_PIN).amps()) < OPEN_LEAKAGE_MAX
-
-
-def test_bridging_jp4_puts_5_v_on_rc_pin_2(ng: kitest.Ngspice, design: kitest.Design) -> None:
-    point = op(ng, netlist(design, {"JP4": "closed"}))
-    assert point.node(RC_POWER_PIN).near(5.0, kitest.Tolerance.abs(0.01))

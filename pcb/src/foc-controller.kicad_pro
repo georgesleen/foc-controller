@@ -647,6 +647,24 @@
       "USB": [
         "D+",
         "D-"
+      ],
+      "SPI": [
+        "CS",
+        "SCK",
+        "MISO",
+        "MOSI"
+      ],
+      "SWD": [
+        "SWCLK",
+        "SWDIO"
+      ],
+      "UART": [
+        "TX",
+        "RX"
+      ],
+      "CAN": [
+        "H",
+        "L"
       ]
     },
     "connection_grid_size": 50.0,
@@ -689,7 +707,7 @@
         "uuid": "141e357a-700a-49b1-b4b3-5b76fe842061"
       }
     ],
-    "used_designators": "#PWR1-26,C1-92,D1-13,J1-3,L1,NT1,Q1-14,R1-52,U1,U3-14,USB1",
+    "used_designators": "#PWR1-26,C1-92,D1-13,J1-3,L1,NT1,Q1-14,R1-52,R76,U1,U3-14,USB1",
     "variants": []
   },
   "sheets": [
@@ -736,6 +754,18 @@
     [
       "0c9470f0-cd4d-462d-94d0-fa2778745dd8",
       "MCU RP2354B"
+    ],
+    [
+      "ed188200-4de9-4cc7-ae86-6b49b5a76990",
+      "Hardware OCP"
+    ],
+    [
+      "e19ebb73-03e9-5720-9e7f-59a2a6c63950",
+      "MCU IO"
+    ],
+    [
+      "91c03247-afc6-5e78-a5b5-731e40f427e9",
+      "Debug Interface"
     ]
   ],
   "text_variables": {},

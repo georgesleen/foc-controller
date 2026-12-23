@@ -15,7 +15,7 @@ SCHEMATIC = (
 
 @pytest.fixture(scope="session")
 def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+    design = kitest.export_design(str(SCHEMATIC), include=["5V Buck"])
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     # Representative 200 mA MCU + logic load on /3.3V (3.3 V / 16.5 Ohm = 200 mA)

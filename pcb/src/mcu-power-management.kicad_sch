@@ -1557,6 +1557,8 @@
 			)
 			(property "JLCPCB Part Class" "Basic"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
@@ -1799,6 +1801,8 @@
 			)
 			(property "JLCPCB Part Class" "Extended"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
@@ -2059,27 +2063,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 87.63) (xy 193.04 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e21307d-e160-5924-8691-070e5a92e402")
-	)
-	(hierarchical_label "VLOGIC"
-		(shape output)
-		(at 193.04 80.01 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b99a4a85-532b-5027-9222-9ab3d8ff6dfd")
-	)
-	(wire
-		(pts
 			(xy 208.28 92.71) (xy 209.55 92.71)
 		)
 		(stroke
@@ -2297,6 +2280,16 @@
 			(type default)
 		)
 		(uuid "8ca3e507-07a3-4a74-84d3-53b920597e61")
+	)
+	(wire
+		(pts
+			(xy 193.04 87.63) (xy 193.04 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e21307d-e160-5924-8691-070e5a92e402")
 	)
 	(wire
 		(pts
@@ -2567,6 +2560,17 @@
 			(justify right)
 		)
 		(uuid "9f91c925-8b37-4cf7-9bee-776271ddfce9")
+	)
+	(hierarchical_label "VLOGIC"
+		(shape output)
+		(at 193.04 80.01 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b99a4a85-532b-5027-9222-9ab3d8ff6dfd")
 	)
 	(hierarchical_label "GND"
 		(shape input)
