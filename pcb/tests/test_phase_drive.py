@@ -50,27 +50,6 @@ def netlist() -> str:
     return nl.text()
 
 
-def _crossing_time(
-    times: list[float],
-    values: list[float],
-    threshold: float,
-    t_start: float,
-    rising: bool,
-) -> float:
-    """First linear-interpolated crossing of `threshold` at or after `t_start`."""
-    for i in range(len(times) - 1):
-        if times[i + 1] < t_start:
-            continue
-        v0, v1 = values[i], values[i + 1]
-        hit = (v0 < threshold <= v1) if rising else (v0 > threshold >= v1)
-        if hit and v1 != v0:
-            frac = (threshold - v0) / (v1 - v0)
-            return times[i] + frac * (times[i + 1] - times[i])
-    raise AssertionError(
-        f"no {'rising' if rising else 'falling'} crossing of {threshold} V after {t_start}s"
-    )
-
-
 @pytest.mark.parametrize(
     ("vbus", "expected_gvdd", "tol_v"),
     [
@@ -297,11 +276,9 @@ E_VBST_A /vbst_a /GND Net-_U14-BSTA_ /PHASE_A 1.0
     times = tr.node("/PHASE_A").time()
     vgs_ha = tr.node("/vgs_ha").values()
     vgs_la = tr.node("/GLA").values()
-    vbst_a = tr.node("/vbst_a").values()
 
-    # Bootstrap voltage stays healthy (> 9.5 V) throughout switching.
-    bst_cycle = [v for t, v in zip(times, vbst_a) if t_cycle <= t <= t_end]
-    assert min(bst_cycle) > 9.5, f"BSTA drooped to {min(bst_cycle):.2f} V"
+    # Bootstrap voltage stays healthy throughout switching.
+    bootstrap = tr.node("/vbst_a").stays_above(9.5, start=t_cycle, end=t_end)
 
     # All 3 phases swing rail-to-rail (0 V .. 16.8 V).
     for phase in ("/PHASE_A", "/PHASE_B", "/PHASE_C"):
@@ -320,19 +297,22 @@ E_VBST_A /vbst_a /GND Net-_U14-BSTA_ /PHASE_A 1.0
     # Measure DRV8300 hardware dead-time on cycle 3:
     # At t = 2.5*T: LOW_A falls -> GLA falls, then GHA rises after t_DEAD.
     # At t = 3.0*T: HIGH_A falls -> GHA falls, then GLA rises after t_DEAD.
-    t_la_off = _crossing_time(times, vgs_la, 2.0, 2.5 * period, rising=False)
-    t_ha_on = _crossing_time(times, vgs_ha, 2.0, t_la_off, rising=True)
+    t_la_off = tr.node("/GLA").falls_through(2.0, start=2.5 * period)
+    t_ha_on = tr.node("/vgs_ha").rises_through(2.0, start=t_la_off)
     dt_lh = t_ha_on - t_la_off
 
-    t_ha_off = _crossing_time(times, vgs_ha, 2.0, 3.0 * period, rising=False)
-    t_la_on = _crossing_time(times, vgs_la, 2.0, t_ha_off, rising=True)
+    t_ha_off = tr.node("/vgs_ha").falls_through(2.0, start=3.0 * period)
+    t_la_on = tr.node("/GLA").rises_through(2.0, start=t_ha_off)
     dt_hl = t_la_on - t_ha_off
 
     cap = tr.capture("phase_drive_switching")
+    cap.show("/MCU_PHASE_PWM.HIGH_A", "/MCU_PHASE_PWM.LOW_A", "/vgs_ha", "/GLA", "/PHASE_A")
+    cap.expect("/vbst_a", bootstrap)
     cap.expect("/GVDD", gvdd_lo)
     cap.expect("/GVDD", gvdd_hi)
     save_capture(cap, "phase_drive_switching")
 
+    assert bootstrap, str(bootstrap)
     assert gvdd_lo, str(gvdd_lo)
     assert gvdd_hi, str(gvdd_hi)
     assert 150e-9 <= dt_lh <= 280e-9, f"dead-time L->H = {dt_lh*1e9:.1f} ns outside 150..280 ns"
@@ -345,7 +325,7 @@ def test_ocp_fault_shuts_off_all_gates_under_300ns(
     save_capture: Callable[[kitest.Capture, str], None],
 ) -> None:
     # Pre-charge bootstrap during [0, 30 us] with LOW_A=1, turn HIGH_A ON at 30 us,
-    # then assert hardware ~OCP_FAULT (5.0 V -> 0.0 V) at t_fault = 45 us.
+    # then assert hardware ~OCP_FAULT (3.3 V -> 0.0 V) at t_fault = 45 us.
     probes = """
 E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
 """
@@ -357,7 +337,7 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
         kitest.TranSource.dc("/MCU_PWM_EN", 3.3),
         kitest.TranSource.pulse(
             "/~_OCP_FAULT_",
-            kitest.Pulse.step(low=5.0, high=0.0).delay(t_fault).rise(5e-9),
+            kitest.Pulse.step(low=3.3, high=0.0).delay(t_fault).rise(5e-9),
         ),
         kitest.TranSource.pulse(
             "/MCU_PHASE_PWM.HIGH_A",
@@ -379,19 +359,10 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
         kitest.Tran(step=10e-9, stop=50e-6),
     )
 
-    times = tr.node("/~_OCP_FAULT_").time()
-    t_trip = _crossing_time(
-        times, tr.node("/~_OCP_FAULT_").values(), 2.5, t_fault - 1e-6, rising=False
-    )
-    t_buf_off = _crossing_time(
-        times, tr.node("/PRO.HIGH_A").values(), 0.8, t_trip, rising=False
-    )
-    t_hs_off = _crossing_time(
-        times, tr.node("/vgs_ha").values(), 1.0, t_trip, rising=False
-    )
-    t_ls_off = _crossing_time(
-        times, tr.node("/GLB").values(), 1.0, t_trip, rising=False
-    )
+    t_trip = tr.node("/~_OCP_FAULT_").falls_through(1.65, start=t_fault - 1e-6)
+    t_buf_off = tr.node("/PRO.HIGH_A").falls_through(0.8, start=t_trip)
+    t_hs_off = tr.node("/vgs_ha").falls_through(1.0, start=t_trip)
+    t_ls_off = tr.node("/GLB").falls_through(1.0, start=t_trip)
 
     buf_delay = t_buf_off - t_trip
     hs_delay = t_hs_off - t_trip
@@ -403,6 +374,7 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
     ls_stays_off = tr.node("/GLB").stays_below(0.5, start=t_fault + 300e-9)
 
     cap = tr.capture("phase_drive_ocp_shutoff")
+    cap.show("/~_OCP_FAULT_", "/MCU_PHASE_PWM.HIGH_A", "/PRO.HIGH_A")
     cap.expect("/GATE_EN", gate_en_off)
     cap.expect("/vgs_ha", hs_stays_off)
     cap.expect("/GLB", ls_stays_off)

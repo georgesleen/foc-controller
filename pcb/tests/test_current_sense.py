@@ -138,23 +138,21 @@ def test_step_response_bandwidth_and_sar_filter_settling(
     isns_sig = tr.node("/ISNS_A")
     adc_sig = tr.node("/adc_vin_a")
 
-    # Measure 10%->90% / trip time on ISNS_A after t = 1.0 us
-    times = isns_sig.time()
-    vals = isns_sig.values()
-    t_90 = next(t for t, v in zip(times, vals) if t >= 1e-6 and v >= 3.85)
-    t_rise_90 = t_90 - 1e-6
-
+    # 90% of the step, 400 ns after it starts at 1.0 us.
+    fast_enough = isns_sig.stays_above(3.85, start=1.4e-6)
     settle_isns = isns_sig.settles_to(4.00, kitest.Tolerance.abs(0.02), window=1e-6)
     settle_adc = adc_sig.settles_to(4.00, kitest.Tolerance.abs(0.02), window=1e-6)
     no_overshoot = adc_sig.overshoot_within(4.00, kitest.Tolerance.abs(0.05))
 
     cap = tr.capture("current_sense_step")
+    cap.show("/2.5V_REF")
+    cap.expect("/ISNS_A", fast_enough)
     cap.expect("/ISNS_A", settle_isns)
     cap.expect("/adc_vin_a", settle_adc)
     cap.expect("/adc_vin_a", no_overshoot)
     save_capture(cap, "current_sense_step")
 
-    assert t_rise_90 < 400e-9, f"ISNS_A 90% step time {t_rise_90*1e9:.1f} ns too slow for <1 us OCP"
+    assert fast_enough, str(fast_enough)
     assert settle_isns, str(settle_isns)
     assert settle_adc, str(settle_adc)
     assert no_overshoot, str(no_overshoot)

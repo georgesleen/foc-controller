@@ -10,10 +10,21 @@ import pytest
 
 SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "r_brake.kicad_sch"
 
+FULL_5S_PACK = 21.0
+# Lowest bus voltage at which the battery switch can cut off.
+BATTERY_CUTOFF_MIN = 23.56
+DIVIDER = {"R20": 0.01, "R21": 0.01, "R23": 0.01}
+# TLV3201 input offset and REF3425 accuracy, as a fraction of the 2.5 V threshold.
+COMPARATOR_ERROR = 0.0025
+
 
 @pytest.fixture(scope="session")
-def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+def design() -> kitest.Design:
+    return kitest.export_design(str(SCHEMATIC))
+
+
+@pytest.fixture(scope="session")
+def netlist(design: kitest.Design) -> str:
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
@@ -85,25 +96,39 @@ def test_hysteresis_thresholds_transient(
         ],
         kitest.Tran(step=5e-6, stop=2.5e-3),
     )
-    sense_off = tr.node("/BRAKE_SENSE").settles_to(
-        0.0, kitest.Tolerance.abs(0.1), window=100e-6
-    )
+    vin, sense = tr.node("/VIN"), tr.node("/BRAKE_SENSE")
+    peak = 1.2e-3
+    checks = [
+        # Off until the bus is above 22.5 V, on by 23.1 V.
+        sense.stays_below(0.1, end=vin.rises_through(22.5)),
+        # On until the bus is back below 22.5 V, off by 21.9 V.
+        sense.stays_above(2.0, start=vin.rises_through(23.1), end=vin.falls_through(22.5, start=peak)),
+        sense.stays_below(0.1, start=vin.falls_through(21.9, start=peak)),
+    ]
     cap = tr.capture("r_brake_hysteresis")
-    cap.expect("/BRAKE_SENSE", sense_off)
+    # The comparator's input and its reference, then the switch node.
+    cap.show("/VIN", "Net-_U1-IN+_", "/2.5V_REF", "/BRAKE_SW")
+    for check in checks:
+        cap.expect("/BRAKE_SENSE", check)
     save_capture(cap, "r_brake_hysteresis")
 
-    assert sense_off, str(sense_off)
-
-    vin_vals = tr.node("/VIN").values()
-    sense_vals = tr.node("/BRAKE_SENSE").values()
-    # Find rising trip (first index where BRAKE_SENSE crosses 1.25 V)
-    on_idx = next(i for i, v in enumerate(sense_vals) if v >= 1.25)
-    # Find falling release (first index after on_idx where BRAKE_SENSE drops below 1.25 V)
-    off_idx = next(i for i in range(on_idx, len(sense_vals)) if sense_vals[i] < 1.25)
-    v_on = vin_vals[on_idx]
-    v_off = vin_vals[off_idx]
+    for check in checks:
+        assert check, str(check)
+    t_on = sense.rises_through(1.25)
+    v_on = 20.0 + 4.0 * (t_on - 100e-6) / 1e-3
+    t_off = sense.falls_through(1.25, start=t_on)
+    v_off = 24.0 - 4.0 * (t_off - 1.3e-3) / 1e-3
     hyst = v_on - v_off
-
-    assert 22.5 <= v_on <= 23.1, f"expected V_ON ~22.80 V, got {v_on:.3f} V"
-    assert 21.9 <= v_off <= 22.5, f"expected V_OFF ~22.20 V, got {v_off:.3f} V"
     assert 0.45 <= hyst <= 0.75, f"expected hysteresis ~0.60 V, got {hyst:.3f} V"
+
+
+@pytest.mark.parametrize("corner", list(kitest.tolerance_corners(DIVIDER)), ids=str)
+def test_the_chopper_window_holds_with_parts_at_their_limits(
+    ng: kitest.Ngspice, design: kitest.Design, corner: dict[str, float]
+) -> None:
+    text = design.netlist(deviations=corner).text()
+    # A comparator error moves the trip voltage by the same fraction as the bus.
+    full = _run_op(ng, text, vin=FULL_5S_PACK * (1 + COMPARATOR_ERROR), brake_force=0.0)
+    assert full.node("/BRAKE_SENSE").near(0.0, kitest.Tolerance.abs(0.1))
+    high = _run_op(ng, text, vin=BATTERY_CUTOFF_MIN * (1 - COMPARATOR_ERROR), brake_force=0.0)
+    assert high.node("/BRAKE_SENSE").near(2.5, kitest.Tolerance.abs(0.2))

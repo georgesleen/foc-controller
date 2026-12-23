@@ -28,25 +28,6 @@ def netlist() -> str:
     return nl.text()
 
 
-def _crossing_time(
-    times: list[float],
-    values: list[float],
-    threshold: float,
-    t_start: float,
-    rising: bool,
-) -> float:
-    for i in range(len(times) - 1):
-        if times[i + 1] < t_start:
-            continue
-        v0, v1 = values[i], values[i + 1]
-        hit = (v0 < threshold <= v1) if rising else (v0 > threshold >= v1)
-        if hit and v1 != v0:
-            return times[i] + (threshold - v0) / (v1 - v0) * (times[i + 1] - times[i])
-    raise AssertionError(
-        f"no {'rising' if rising else 'falling'} crossing of {threshold} V after {t_start}s"
-    )
-
-
 def test_threshold_ladder_and_idle_wired_or(
     ng: kitest.Ngspice,
     netlist: str,
@@ -144,19 +125,16 @@ V_RST /OCP_RESET /GND PWL(
         kitest.Tran(step=2e-9, stop=3.0e-6),
     )
 
-    times = tr.node("/~_OCP_FAULT_").time()
-    fault_v = tr.node("/~_OCP_FAULT_").values()
-    isns_a = tr.node("/ISNS_A").values()
-    isns_b = tr.node("/ISNS_B").values()
+    fault = tr.node("/~_OCP_FAULT_")
 
     # 1. Positive overcurrent trip speed on Phase A (t = 0.50 us)
-    t_a_cross = _crossing_time(times, isns_a, 4.345, 0.45e-6, rising=True)
-    t_a_trip = _crossing_time(times, fault_v, 1.65, t_a_cross, rising=False)
+    t_a_cross = tr.node("/ISNS_A").rises_through(4.345, start=0.45e-6)
+    t_a_trip = fault.falls_through(1.65, start=t_a_cross)
     delay_pos = t_a_trip - t_a_cross
 
     # 2. Negative overcurrent trip speed on Phase B (t = 1.50 us)
-    t_b_cross = _crossing_time(times, isns_b, 0.690, 1.45e-6, rising=False)
-    t_b_trip = _crossing_time(times, fault_v, 1.65, t_b_cross, rising=False)
+    t_b_cross = tr.node("/ISNS_B").falls_through(0.690, start=1.45e-6)
+    t_b_trip = fault.falls_through(1.65, start=t_b_cross)
     delay_neg = t_b_trip - t_b_cross
 
     # Keep-out fail boxes:
@@ -172,6 +150,7 @@ V_RST /OCP_RESET /GND PWL(
     led_lit = tr.node("/OCP_LED").stays_above(3.0, start=0.60e-6, end=1.05e-6)
 
     cap = tr.capture("ocp_trip_latch_reset")
+    cap.show("/ISNS_A", "/ISNS_B", "/V_HI", "/V_LO", "/OCP_RESET")
     cap.expect("/~_OCP_FAULT_", armed_ok)
     cap.expect("/~_OCP_FAULT_", latched_a)
     cap.expect("/~_OCP_FAULT_", fault_wins)
@@ -231,6 +210,8 @@ def test_self_test_sequence_trips_and_rearms(
 ) -> None:
     """Firmware BIST sequence at 0 A through both injection pins.
 
+    The firmware releases OCP_TEST_LO instead of driving it low, because the pin is on V_LO.
+
     Timeline (0 .. 14 ms):
       0.05 ms: OCP_RESET pulse arms the latch
       0.10 ms: OCP_TEST_HI high for 1 ms; the latch trips within 200 us
@@ -240,7 +221,9 @@ def test_self_test_sequence_trips_and_rearms(
     """
     drives = """
 V_THI /OCP_TEST_HI /GND PWL(0 0  0.10m 0  0.101m 3.3  1.10m 3.3  1.101m 0  14m 0)
-V_TLO /OCP_TEST_LO /GND PWL(0 0  7.00m 0  7.001m 3.3  8.00m 3.3  8.001m 0  14m 0)
+V_TLO test_lo_on /GND PWL(0 0  7.00m 0  7.001m 1  8.00m 1  8.001m 0  14m 0)
+S_TLO /3.3V /OCP_TEST_LO test_lo_on /GND PIN_DRIVE
+.model PIN_DRIVE SW(vt=0.5 vh=0.1 ron=30 roff=10Meg)
 V_RST /OCP_RESET /GND PWL(
 + 0 0  0.05m 0  0.0501m 3.3  0.06m 3.3  0.0601m 0
 +      6.00m 0  6.0001m 3.3  6.01m 3.3  6.0101m 0
@@ -265,11 +248,17 @@ V_RST /OCP_RESET /GND PWL(
     armed_2 = fault.stays_above(3.0, start=6.05e-3, end=7.0e-3)
     tripped_lo = fault.stays_below(0.2, start=7.20e-3, end=12.9e-3)
     armed_3 = fault.stays_above(3.0, start=13.05e-3, end=14e-3)
+    # The trip levels are back in place 4.9 ms after each pin is released.
+    v_hi = tr.node("/V_HI").stays_above(4.295, start=6.0e-3, end=7.0e-3)
+    v_lo = tr.node("/V_LO").settles_to(0.690, kitest.Tolerance.abs(0.05), window=1.1e-3)
 
     cap = tr.capture("ocp_self_test")
+    cap.show("/OCP_TEST_HI", "/OCP_TEST_LO", "/OCP_RESET", "/ISNS_A", "/V_HI", "/V_LO")
     for check in (armed_1, tripped_hi, armed_2, tripped_lo, armed_3):
         cap.expect("/~_OCP_FAULT_", check)
+    cap.expect("/V_HI", v_hi)
+    cap.expect("/V_LO", v_lo)
     save_capture(cap, "ocp_self_test")
 
-    for check in (armed_1, tripped_hi, armed_2, tripped_lo, armed_3):
+    for check in (armed_1, tripped_hi, armed_2, tripped_lo, armed_3, v_hi, v_lo):
         assert check, str(check)

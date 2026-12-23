@@ -14,14 +14,27 @@ SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "power-management.kica
 PAD_PULL_DOWN_OHMS = 36e3
 AO3400A_VTH_MAX = 1.45
 
+# A load, so VBUS is well-defined when both switches are off.
+BUS_LOAD = "\nR_BUS_LOAD /VBUS /GND 1k\n"
+
+USB_DIVIDERS = {"R9": 0.01, "R10": 0.01, "R7": 0.01, "R8": 0.01}
+BATTERY_DIVIDER = {"R1": 0.01, "R2": 0.01}
+# Limits of each chip's threshold, as a fraction of the typical value that its model has.
+EFUSE_THRESHOLD = (1.183 / 1.20, 1.223 / 1.20)
+BATTERY_SWITCH_THRESHOLD_MIN = 0.932
+FULL_5S_PACK = 21.0
+
 
 @pytest.fixture(scope="session")
-def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+def design() -> kitest.Design:
+    return kitest.export_design(str(SCHEMATIC))
+
+
+@pytest.fixture(scope="session")
+def netlist(design: kitest.Design) -> str:
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
-    # Representative bus load / bleed (5 V buck + bus LED) so VBUS is well-defined when off.
-    return nl.text() + "\nR_BUS_LOAD /VBUS /GND 1k\n"
+    return nl.text() + BUS_LOAD
 
 
 def _run_op(
@@ -149,12 +162,15 @@ def test_battery_startup_transient(
     vbus_check = tr.node("/VBUS").settles_to(
         16.8, kitest.Tolerance.percent(2.0), window=5e-3
     )
+    overshoot_check = tr.node("/VBUS").overshoot_within(16.8, kitest.Tolerance.abs(0.5))
     cap = tr.capture("battery_4s_startup")
+    cap.show("/VBAT", "Net-_Q2-G_")
     cap.expect("/VBUS", vbus_check)
+    cap.expect("/VBUS", overshoot_check)
     save_capture(cap, "battery_4s_startup")
 
     assert vbus_check, str(vbus_check)
-    assert tr.node("/VBUS").overshoot(16.8) < 0.5
+    assert overshoot_check, str(overshoot_check)
 
 
 def test_usb_pd_startup_transient(
@@ -183,6 +199,7 @@ def test_usb_pd_startup_transient(
         3.3, kitest.Tolerance.percent(5.0), window=10e-3
     )
     cap = tr.capture("usb_pd_20v_startup")
+    cap.show("/USB_VBUS", "Net-_U3-DVDT_")
     cap.expect("/VBUS", vbus_check)
     cap.expect("/PD_PG", pg_check)
     save_capture(cap, "usb_pd_20v_startup")
@@ -196,3 +213,31 @@ def test_usb_pd_startup_transient(
     t90 = next(t for t, v in zip(vbus.time(), vbus.values()) if v >= 18.0)
     rise_time = t90 - t10
     assert 60e-3 <= rise_time <= 100e-3, f"unexpected soft-start rise time: {rise_time*1e3:.1f} ms"
+
+
+# ---------------------------------------------------------------------------
+# Lockout windows with parts at their limits
+# ---------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize("corner", list(kitest.tolerance_corners(USB_DIVIDERS)), ids=str)
+def test_the_usb_window_holds_with_parts_at_their_limits(
+    ng: kitest.Ngspice, design: kitest.Design, corner: dict[str, float]
+) -> None:
+    text = design.netlist(deviations=corner).text() + BUS_LOAD
+    low, high = EFUSE_THRESHOLD
+    # A threshold that is off by a fraction acts as an input that is off by its inverse.
+    # 5 V +10 % stays out, 9 V -5 % and 20 V +5 % pass, and 23 V, the eFuse's limit, stays out.
+    for usb_vbus, threshold, passes in [(5.5, low, False), (8.55, high, True), (21.0, low, True), (23.0, high, False)]:
+        vin = usb_vbus / threshold
+        vbus = _run_op(ng, text, usb_vbus=vin, pd_dis=0.0).node("/VBUS")
+        assert vbus.near(vin if passes else 0.0, kitest.Tolerance.abs(0.2)), usb_vbus
+
+
+@pytest.mark.parametrize("corner", list(kitest.tolerance_corners(BATTERY_DIVIDER)), ids=str)
+def test_a_full_pack_never_trips_the_battery_cutoff(
+    ng: kitest.Ngspice, design: kitest.Design, corner: dict[str, float]
+) -> None:
+    text = design.netlist(deviations=corner).text() + BUS_LOAD
+    vbat = FULL_5S_PACK / BATTERY_SWITCH_THRESHOLD_MIN
+    assert _run_op(ng, text, vbat=vbat).node("/VBUS").near(vbat, kitest.Tolerance.abs(0.2))

@@ -118,6 +118,7 @@ def test_open_loop_bode_stability(
             break
 
     cap = spectra.capture("5v_buck_bode")
+    cap.show("/LOOP_GAIN")
     save_capture(cap, "5v_buck_bode")
 
     # Native 2D s-plane pole-zero extraction + closed-loop stability check.

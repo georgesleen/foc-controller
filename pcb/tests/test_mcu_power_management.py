@@ -106,6 +106,7 @@ def test_handoff_transient_glitch_free(
         3.30, kitest.Tolerance.percent(1.0), window=4.5e-3
     )
     cap = tr.capture("mcu_power_handoff")
+    cap.show("/VBUS", "/USB_VBUS", "/5V_BUCK", "/VLOGIC")
     cap.expect("/3.3V", v33_check)
     save_capture(cap, "mcu_power_handoff")
 
