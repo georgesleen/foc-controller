@@ -766,6 +766,10 @@
     [
       "91c03247-afc6-5e78-a5b5-731e40f427e9",
       "Debug Interface"
+    ],
+    [
+      "f44c6a4c-85b1-5806-b7f9-1356f1cf5491",
+      "User IO"
     ]
   ],
   "text_variables": {},

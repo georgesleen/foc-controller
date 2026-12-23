@@ -603,7 +603,7 @@
 		)
 		(uuid "41d7794c-d023-55c5-8568-bdef577aad58")
 	)
-	(text_box "Tap resistors into the PCB Debug Interface (TMUX1308, TCA9555, TLV3541, LM7705, BL24C64A, 2x7 1.27 mm header), drawn later. DNP this sheet on a production board: SWD and UART on the root sheet keep working."
+	(text_box "Tap resistors into the PCB Debug Interface (TMUX1308, TCA9555, TLV3541, LM7705, BL24C64A, 2x7 1.27 mm header), drawn later. DNP this sheet on a production board: SWD and UART on the User IO sheet keep working."
 		(exclude_from_sim no)
 		(at 40.64 27.94 0)
 		(size 88.9 11.43)

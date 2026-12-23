@@ -2471,7 +2471,7 @@
 		)
 		(uuid "c909f86c-5b1d-5c92-9d57-4b2b03a7d6e6")
 	)
-	(text_box "CAN transceiver for DroneCAN (can2040 on PIO1). Rs to GND selects high-speed mode. The connector, its ESD part and the termination jumper are on the root sheet."
+	(text_box "CAN transceiver for DroneCAN (can2040 on PIO1). Rs to GND selects high-speed mode. The connector, its ESD part and the termination jumper are on the User IO sheet."
 		(exclude_from_sim no)
 		(at 43.18 27.94 0)
 		(size 76.2 8.89)

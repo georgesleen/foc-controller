@@ -5,7 +5,7 @@ Verifies the < 1 us 3-phase bidirectional Hardware Overcurrent Protection block:
 - 3x MCP6567T-E/SN open-drain 34 ns window comparators wired-OR with 1k pull-up to 3.3 V
 - 3x 1k / 10 pF comparator branch spike filters (tau ~ 18 ns)
 - 74LVC1G74DP hardware fault latch (async ~RD strictly overrides CP / OCP_RESET)
-- Red fault indicator LED on ~Q (~0.28 mA when tripped, 0 mA when armed)
+- OCP_LED on ~Q, high when tripped, for the red LED on the User IO sheet
 - Self-test injection: OCP_TEST_HI (AO3400A + 1k) pulls V_HI low, OCP_TEST_LO (470R) pulls V_LO high
 """
 
@@ -103,6 +103,7 @@ def test_every_phase_and_polarity_trips_wired_or_and_latches_fault(
     op = ng.run_op(netlist, supplies)
     assert op.node("/~_COMP_TRIP_").near(0.10, kitest.Tolerance.abs(0.15))
     assert op.node("/~_OCP_FAULT_").near(0.0, kitest.Tolerance.abs(0.1))
+    assert op.node("/OCP_LED").near(3.3, kitest.Tolerance.abs(0.1))
 
 
 def test_ocp_latch_speed_fault_priority_and_reset_sequence(
@@ -167,12 +168,16 @@ V_RST /OCP_RESET /GND PWL(
     latched_a = tr.node("/~_OCP_FAULT_").stays_below(0.2, start=0.60e-6, end=1.05e-6)
     fault_wins = tr.node("/~_OCP_FAULT_").stays_below(0.2, start=1.60e-6, end=2.45e-6)
     reset_ok = tr.node("/~_OCP_FAULT_").stays_above(3.0, start=2.60e-6, end=3.00e-6)
+    led_dark = tr.node("/OCP_LED").stays_below(0.2, start=0.20e-6, end=0.48e-6)
+    led_lit = tr.node("/OCP_LED").stays_above(3.0, start=0.60e-6, end=1.05e-6)
 
     cap = tr.capture("ocp_trip_latch_reset")
     cap.expect("/~_OCP_FAULT_", armed_ok)
     cap.expect("/~_OCP_FAULT_", latched_a)
     cap.expect("/~_OCP_FAULT_", fault_wins)
     cap.expect("/~_OCP_FAULT_", reset_ok)
+    cap.expect("/OCP_LED", led_dark)
+    cap.expect("/OCP_LED", led_lit)
     save_capture(cap, "ocp_trip_latch_reset")
 
     assert delay_pos < 100e-9, f"positive OCP trip too slow: {delay_pos*1e9:.1f} ns"
@@ -181,6 +186,8 @@ V_RST /OCP_RESET /GND PWL(
     assert latched_a, str(latched_a)
     assert fault_wins, str(fault_wins)
     assert reset_ok, str(reset_ok)
+    assert led_dark, str(led_dark)
+    assert led_lit, str(led_lit)
 
 
 @pytest.mark.parametrize(

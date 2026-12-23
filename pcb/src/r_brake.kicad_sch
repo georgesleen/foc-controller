@@ -11,189 +11,6 @@
 		(company "George Sleen")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "GS_Capacitor_0402:C_0402_100nF"
 			(pin_numbers
 				(hide yes)
@@ -3790,7 +3607,7 @@
 		)
 		(uuid "33daa142-ba4d-42dc-ae9b-83f0f1ade366")
 	)
-	(text_box "Optional extra resistance for bigger loads\n\nFreewheeling diode in case of large parasitic inductance on extra resistance"
+	(text_box "Optional extra resistance for bigger loads (J3, User IO)\n\nFreewheeling diode in case of large parasitic inductance on extra resistance"
 		(exclude_from_sim no)
 		(at 170.18 46.99 0)
 		(size 15.24 9.0605)
@@ -3827,12 +3644,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33bb0c7b-9e78-458d-a55d-81088f4d4017")
-	)
-	(junction
-		(at 140.97 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a8f225c-84d0-4f2e-9904-be26ac230b9d")
 	)
 	(junction
 		(at 69.85 62.23)
@@ -3925,16 +3736,6 @@
 			(type default)
 		)
 		(uuid "0467f649-55a9-44e4-94e1-310de46384c1")
-	)
-	(wire
-		(pts
-			(xy 140.97 33.02) (xy 140.97 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08c55cc5-5ee2-466b-a019-b3671c25657b")
 	)
 	(wire
 		(pts
@@ -4098,16 +3899,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 33.02) (xy 165.1 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70fda652-7e57-4ed4-9589-087d79d99e9e")
-	)
-	(wire
-		(pts
 			(xy 39.37 57.15) (xy 69.85 57.15)
 		)
 		(stroke
@@ -4198,16 +3989,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 49.53) (xy 140.97 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac21f1a4-037c-4f66-ae93-04befbff7422")
-	)
-	(wire
-		(pts
 			(xy 127 33.02) (xy 130.81 33.02)
 		)
 		(stroke
@@ -4275,16 +4056,6 @@
 			(type default)
 		)
 		(uuid "bbf6b645-4d99-4c89-bd81-fbc3c8bccaa6")
-	)
-	(wire
-		(pts
-			(xy 130.81 33.02) (xy 140.97 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ee2daf-d60f-4ca1-a5fb-88a89a6fa0ca")
 	)
 	(wire
 		(pts
@@ -5473,88 +5244,6 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/7dd5042e-657a-4c50-80ac-9be11e3d20c1"
 					(reference "Q7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 146.05 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "56194291-dbd0-4dd4-8a40-01b77169de13")
-		(property "Reference" "J3"
-			(at 147.32 40.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "OPT_BRAKE_R"
-			(at 147.32 43.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 146.05 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 146.05 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "89885a9f-b1ad-4cdb-b4f1-15d29aa50389")
-		)
-		(pin "1"
-			(uuid "064d2201-4d07-4593-b236-803d9875fd12")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/7dd5042e-657a-4c50-80ac-9be11e3d20c1"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -7158,5 +6847,46 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 130.81 33.02) (xy 165.1 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e324a8-4c62-597a-b301-42f7e6aa29cc")
+	)
+	(wire
+		(pts
+			(xy 140.97 49.53) (xy 140.97 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a32f8fa-edf4-50e1-8222-b44ce2e743cb")
+	)
+	(wire
+		(pts
+			(xy 140.97 53.34) (xy 143.51 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0359d98e-1124-5cde-9e78-4f020ed9db9c")
+	)
+	(hierarchical_label "BRAKE_SW"
+		(shape passive)
+		(at 143.51 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "31636db2-61b0-5533-bb74-b07d21e897d5")
 	)
 )

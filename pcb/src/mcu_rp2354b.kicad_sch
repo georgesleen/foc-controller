@@ -9175,7 +9175,7 @@
 		)
 		(uuid "34fc0889-f993-5099-8857-e63e08fe81e8")
 	)
-	(text_box "BOOTSEL and nRST buttons are on the root sheet. Hold BOOTSEL (QSPI_SS low), then press nRST, for USB boot. RUN has an internal pull-up."
+	(text_box "BOOTSEL and nRST buttons are on the User IO sheet. Hold BOOTSEL (QSPI_SS low), then press nRST, for USB boot. RUN has an internal pull-up."
 		(exclude_from_sim no)
 		(at 93.98 208.28 0)
 		(size 45.72 11.43)

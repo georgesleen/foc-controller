@@ -1,0 +1,185 @@
+"""kitest verification suite for pcb/src/user_io.kicad_sch.
+
+Verifies the User IO sheet:
+- SW1 and SW2 pull QSPI_SS and RUN below the MCU's input low threshold
+- RGB status LED supplied inside its range from VLOGIC, with the 3.3 V GPIO
+  crossing its data input thresholds
+- Battery, OCP and USB-PD LEDs light on their own signal only
+- JP1 placing the 120 ohm CAN termination
+- JP3 selecting 3.3 V or 5 V for the encoder connector
+- Qwiic pull-ups to 3.3 V, which cutting JP2 removes
+- RC header pin 2 isolated from 5 V unless JP4 is bridged
+"""
+
+from __future__ import annotations
+
+from collections.abc import Mapping
+from pathlib import Path
+
+import kitest
+import pytest
+
+SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "user_io.kicad_sch"
+
+RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/5V": 5.0, "/VLOGIC": 5.0}
+# Signals into this sheet with every LED off and every bus idle.
+IDLE = {
+    "/BAT_LED": 0.0,
+    "/OCP_LED": 0.0,
+    "/~_PD_FAULT_": 3.3,
+    "/PD_PG": 0.0,
+    "/RGB_LED": 0.0,
+    "/RC_PWM": 0.0,
+    "/SWD.SWCLK": 3.3,
+    "/SWD.SWDIO": 3.3,
+    "/DBG_UART0.TX": 3.3,
+    "/DBG_UART0.RX": 3.3,
+}
+DRIVEN = {**RAILS, **IDLE}
+# RP2350 digital input low threshold on a 3.3 V IOVDD.
+VIL = 0.8
+# Strongest RP2350 pad pull-up at 3.3 V, which a pressed button must beat.
+PAD_PULL_UP_OHMS = 32e3
+QWIIC_PULL_UP_OHMS = 5.1e3
+CAN_TERMINATION_OHMS = 120.0
+# RC header pin 2.
+RC_POWER_PIN = "Net-_J11-Pin_2_"
+# A typical RC BEC output, set above the board's 5 V.
+EXTERNAL_BEC = 6.0
+# Highest current through an open jumper or a dark LED that still counts as none.
+LEAKAGE_MAX = 1e-6
+# Lowest current that lights an indicator LED visibly.
+LED_ON_MIN = 0.1e-3
+
+
+@pytest.fixture(scope="module")
+def design() -> kitest.Design:
+    return kitest.export_design(str(SCHEMATIC))
+
+
+def netlist(
+    design: kitest.Design, positions: Mapping[str, str | kitest.Actuation] | None = None
+) -> str:
+    nl = design.netlist(positions=positions)
+    assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
+    return nl.text()
+
+
+def op(
+    ng: kitest.Ngspice, deck: str, overrides: Mapping[str, float] | None = None
+) -> kitest.OperatingPoint:
+    """Solve `deck` at idle, with the node voltages in `overrides` changed or added."""
+    volts = {**DRIVEN, **(overrides or {})}
+    return ng.run_op(deck, [kitest.DcSupply(node, v) for node, v in volts.items()])
+
+
+@pytest.mark.parametrize(("switch", "node"), [("SW1", "/QSPI_SS"), ("SW2", "/RUN")])
+def test_each_button_pulls_its_own_line_low(
+    ng: kitest.Ngspice, design: kitest.Design, switch: str, node: str
+) -> None:
+    pads = (
+        f"\nR_PAD_SS /3.3V /QSPI_SS {PAD_PULL_UP_OHMS}"
+        f"\nR_PAD_RUN /3.3V /RUN {PAD_PULL_UP_OHMS}\n"
+    )
+    released = op(ng, netlist(design) + pads)
+    pressed = op(ng, netlist(design, {switch: "closed"}) + pads)
+    for line in ["/QSPI_SS", "/RUN"]:
+        assert released.node(line).near(3.3, kitest.Tolerance.abs(0.01))
+        if line == node:
+            assert pressed.node(line).volts() < VIL
+        else:
+            assert pressed.node(line).near(3.3, kitest.Tolerance.abs(0.01))
+
+
+# VLOGIC from the USB aux LDO at its worst-case low, and from the 5 V buck.
+VLOGIC_LIMITS = [4.41, 5.0]
+# XL-2020RGBC-WS2812B supply range and data input thresholds as fractions of VDD.
+RGB_LED_VDD_MIN = 3.5
+RGB_LED_VDD_MAX = 5.5
+RGB_LED_VIH = 0.5
+RGB_LED_VIL = 0.25
+RGB_LED_DIN = "Net-_D16-DIN_"
+
+
+@pytest.mark.parametrize("vlogic", VLOGIC_LIMITS)
+def test_the_rgb_led_is_supplied_and_driven_inside_its_limits(
+    ng: kitest.Ngspice, design: kitest.Design, vlogic: float
+) -> None:
+    high = op(ng, netlist(design), {"/VLOGIC": vlogic, "/RGB_LED": 3.3})
+    vdd = high.node("/VLOGIC").volts()
+    assert RGB_LED_VDD_MIN <= vdd <= RGB_LED_VDD_MAX
+    assert high.node(RGB_LED_DIN).volts() > RGB_LED_VIH * vdd
+    low = op(ng, netlist(design), {"/VLOGIC": vlogic, "/RGB_LED": 0.0})
+    assert low.node(RGB_LED_DIN).volts() < RGB_LED_VIL * vdd
+
+
+# Each indicator: its signal, the voltage that lights it, and its series resistor
+# with the net on the resistor's far side from the supply or signal.
+INDICATORS = {
+    "D2 battery at 4S full": ("/BAT_LED", 16.2, "Net-_D2-K_", 0.0, 51e3),
+    "D2 battery at 4S empty": ("/BAT_LED", 11.4, "Net-_D2-K_", 0.0, 51e3),
+    "D14 OCP tripped": ("/OCP_LED", 3.3, "Net-_D14-A_", 3.3, 5.1e3),
+    "D3 USB-PD fault": ("/~_PD_FAULT_", 0.0, "Net-_D3-A_", 3.3, 5.1e3),
+    "D4 USB-PD power good": ("/PD_PG", 3.3, "Net-_D4-A_", 3.3, 5.1e3),
+}
+
+
+@pytest.mark.parametrize("indicator", INDICATORS)
+def test_each_indicator_lights_on_its_signal_only(
+    ng: kitest.Ngspice, design: kitest.Design, indicator: str
+) -> None:
+    signal, lit_volts, node, far_volts, ohms = INDICATORS[indicator]
+    dark = op(ng, netlist(design))
+    lit = op(ng, netlist(design), {signal: lit_volts})
+    dark_far = IDLE["/OCP_LED"] if signal == "/OCP_LED" else far_volts
+    assert abs(dark.node(node).volts() - dark_far) / ohms < LEAKAGE_MAX
+    assert abs(lit.node(node).volts() - far_volts) / ohms > LED_ON_MIN
+
+
+def test_jp1_places_the_120_ohm_termination_across_the_bus(
+    ng: kitest.Ngspice, design: kitest.Design
+) -> None:
+    bus = {"/CAN.H": 3.0, "/CAN.L": 1.0}
+    unterminated = op(ng, netlist(design), bus)
+    assert abs(unterminated.supply("/CAN.H").amps()) < LEAKAGE_MAX
+    terminated = op(ng, netlist(design, {"JP1": "closed"}), bus)
+    expected = (bus["/CAN.H"] - bus["/CAN.L"]) / CAN_TERMINATION_OHMS
+    assert terminated.supply("/CAN.H").near(expected, kitest.Tolerance.percent(1.0))
+
+
+@pytest.mark.parametrize(("position", "volts"), [(None, 3.3), ("2-3", 5.0)])
+def test_jp3_selects_the_encoder_supply(
+    ng: kitest.Ngspice, design: kitest.Design, position: str | None, volts: float
+) -> None:
+    positions = {"JP3": position} if position else None
+    point = op(ng, netlist(design, positions))
+    assert point.node("Net-_J9-Pin_1_").near(volts, kitest.Tolerance.abs(0.01))
+
+
+@pytest.mark.parametrize("node", ["/QWIIC_I2C1.SDA", "/QWIIC_I2C1.SCL"])
+def test_qwiic_lines_idle_at_3_3_v(ng: kitest.Ngspice, design: kitest.Design, node: str) -> None:
+    assert op(ng, netlist(design)).node(node).near(3.3, kitest.Tolerance.abs(0.01))
+
+
+@pytest.mark.parametrize("node", ["/QWIIC_I2C1.SDA", "/QWIIC_I2C1.SCL"])
+@pytest.mark.parametrize(("position", "sunk"), [(None, 3.3 / QWIIC_PULL_UP_OHMS), ("open", 0.0)])
+def test_cutting_jp2_removes_the_qwiic_pull_ups(
+    ng: kitest.Ngspice, design: kitest.Design, node: str, position: str | None, sunk: float
+) -> None:
+    positions = {"JP2": position} if position else None
+    # A Qwiic device holds both lines low.
+    held = {"/QWIIC_I2C1.SDA": 0.0, "/QWIIC_I2C1.SCL": 0.0}
+    point = op(ng, netlist(design, positions), held)
+    assert point.supply(node).near(-sunk, kitest.Tolerance.abs(LEAKAGE_MAX))
+
+
+def test_rc_pin_2_does_not_meet_an_external_bec_by_default(
+    ng: kitest.Ngspice, design: kitest.Design
+) -> None:
+    point = op(ng, netlist(design), {RC_POWER_PIN: EXTERNAL_BEC})
+    assert abs(point.supply(RC_POWER_PIN).amps()) < LEAKAGE_MAX
+
+
+def test_bridging_jp4_puts_5_v_on_rc_pin_2(ng: kitest.Ngspice, design: kitest.Design) -> None:
+    point = op(ng, netlist(design, {"JP4": "closed"}))
+    assert point.node(RC_POWER_PIN).near(5.0, kitest.Tolerance.abs(0.01))
