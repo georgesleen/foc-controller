@@ -17,12 +17,15 @@ SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "foc-controller.kicad_
 
 # Each power source, and the rails it must bring up. A rail at 0 V must stay off.
 SOURCES: dict[str, tuple[dict[str, float], dict[str, float]]] = {
-    "4S battery": ({"/VBAT": 16.8}, {"/VBUS": 16.8, "/+5V": 5.0, "/+3.3V": 3.3, "/VLOGIC": 5.0}),
+    "4S battery": (
+        {"/VBAT": 16.8},
+        {"/VBUS": 16.8, "/+5V": 5.0, "/+3.3V": 3.3, "/VLOGIC": 5.0, "/2.5V_REF": 2.5},
+    ),
     "USB at 5 V": ({"/USB_VBUS": 5.0}, {"/VBUS": 0.0, "/+5V": 0.0, "/+3.3V": 3.3, "/VLOGIC": 4.6}),
     "USB at 20 V": ({"/USB_VBUS": 20.0}, {"/VBUS": 0.0, "/+5V": 0.0, "/+3.3V": 3.3, "/VLOGIC": 4.6}),
     "battery and USB": (
         {"/VBAT": 16.8, "/USB_VBUS": 5.0},
-        {"/VBUS": 16.8, "/+5V": 5.0, "/+3.3V": 3.3, "/VLOGIC": 5.0},
+        {"/VBUS": 16.8, "/+5V": 5.0, "/+3.3V": 3.3, "/VLOGIC": 5.0, "/2.5V_REF": 2.5},
     ),
 }
 DVDD = "/MCU_RP2354B/DVDD"

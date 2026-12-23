@@ -11235,156 +11235,583 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 266.7 120.65) (xy 248.92 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7980fd9b-e498-552c-9e70-0ebdeb6998a9")
-	)
-	(label "ENC_SPI1.CS"
-		(at 248.92 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 250.19 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76e1745e-a4eb-5a0c-9b1b-ffbd17081aac")
+		(property "Reference" "R102"
+			(at 254.63 119.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
-			(justify left bottom)
 		)
-		(uuid "dc0b7bd6-0c31-5784-b701-b102c2623739")
-	)
-	(wire
-		(pts
-			(xy 266.7 123.19) (xy 248.92 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d8da94e-c7c5-5391-a477-ddb9b1b7faad")
-	)
-	(label "ENC_SPI1.SCK"
-		(at 248.92 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Value" "100R"
+			(at 260.86 119.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
-			(justify left bottom)
 		)
-		(uuid "864bb5bd-1f6d-5849-900e-b29f9217da49")
-	)
-	(wire
-		(pts
-			(xy 266.7 125.73) (xy 248.92 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06df9eb4-8ab1-5a1f-b453-494e5c30470b")
-	)
-	(label "ENC_SPI1.MISO"
-		(at 248.92 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
-			(justify left bottom)
 		)
-		(uuid "ef917d70-4f51-5b1c-8a22-8c46c4d4648d")
-	)
-	(wire
-		(pts
-			(xy 266.7 128.27) (xy 248.92 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca780a37-3e43-53ed-ad95-5c02473a8e1e")
-	)
-	(label "ENC_SPI1.MOSI"
-		(at 248.92 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
-			(justify left bottom)
 		)
-		(uuid "0e2a1314-d0e8-5af2-9d65-2c34d862e01f")
-	)
-	(bus_entry
-		(at 248.92 120.65)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36686a49-ff61-58f9-999b-80e74dbf352a")
-	)
-	(bus_entry
-		(at 248.92 123.19)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9bd479c-cbec-585a-b451-260277bb83ed")
-	)
-	(bus_entry
-		(at 248.92 125.73)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88ccfe2e-f3f5-5c48-b179-20b80395b13e")
-	)
-	(bus_entry
-		(at 248.92 128.27)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7356d5c1-6bf2-57b7-8bfb-59fdb26ce53b")
-	)
-	(bus
-		(pts
-			(xy 246.38 125.73) (xy 246.38 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "751a2915-b82b-5580-bf58-65aa81681a2f")
-	)
-	(bus
-		(pts
-			(xy 246.38 118.11) (xy 241.3 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d70801b8-6cf5-545e-b8b7-b6cca0870948")
-	)
-	(hierarchical_label "ENC_SPI1{SPI}"
-		(shape bidirectional)
-		(at 241.3 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
-			(justify right)
 		)
-		(uuid "79572510-7412-5bf7-9994-823469a7b0fd")
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 250.19 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b518506-95d4-52c6-8b25-f92b2c843254")
+		)
+		(pin "2"
+			(uuid "35b17b31-f01e-55b7-904e-0b425abd1d16")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
-			(xy 266.7 130.81) (xy 264.16 130.81)
+			(xy 254.0 120.65) (xy 266.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d671a6-7863-59e1-9e07-cce3259f38cb")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 250.19 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fe5a5aa-ebcc-5999-9afd-7b5de49b38d6")
+		(property "Reference" "R103"
+			(at 254.63 122.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 260.86 122.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 250.19 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6558757-2d22-5a82-b9b7-171cf007a782")
+		)
+		(pin "2"
+			(uuid "0980a9b1-d77e-51a9-a190-935a7716bf49")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 123.19) (xy 266.7 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41d90867-33f9-58cf-9753-d4e84e0150f8")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 250.19 125.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c05d676f-9165-56bd-9035-7bf3f57e29be")
+		(property "Reference" "R104"
+			(at 254.63 124.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 260.86 124.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 250.19 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3223aee1-c85f-5116-ba0a-7405f0a0d018")
+		)
+		(pin "2"
+			(uuid "6408a73b-20e1-553c-9a98-53406090ce03")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 125.73) (xy 266.7 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d54fb7-a3be-5a34-b757-25491bab6b8c")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 250.19 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdb0f2c0-d9e5-5265-803b-cf94e99f0487")
+		(property "Reference" "R105"
+			(at 254.63 127.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 260.86 127.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 250.19 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b9d5d3e7-2494-532f-98d7-6d3485b279cf")
+		)
+		(pin "2"
+			(uuid "2f502358-b793-520d-b439-a3bb4714de28")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.0 128.27) (xy 266.7 128.27)
 		)
 		(stroke
 			(width 0)
@@ -11394,13 +11821,170 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 130.81) (xy 264.16 133.35)
+			(xy 246.38 120.65) (xy 228.6 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0b728f49-93f9-5a19-a5f3-623623357d30")
+	)
+	(label "ENC_SPI1.CS"
+		(at 228.6 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "268622db-4fe9-598a-ac48-b5064fbd1fa2")
+	)
+	(wire
+		(pts
+			(xy 246.38 123.19) (xy 228.6 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01292006-f23d-55a6-bbc1-14a99f044386")
+	)
+	(label "ENC_SPI1.SCK"
+		(at 228.6 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3323d68c-ad49-5d40-9d67-83b6105d6412")
+	)
+	(wire
+		(pts
+			(xy 246.38 125.73) (xy 228.6 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2bf61b4-02a1-5295-aae8-250b773ce7c6")
+	)
+	(label "ENC_SPI1.MISO"
+		(at 228.6 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "311ed011-c5ae-5488-a214-c3ff9a102e8b")
+	)
+	(wire
+		(pts
+			(xy 246.38 128.27) (xy 228.6 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfa7b811-a8a3-5283-a34a-919626e67544")
+	)
+	(label "ENC_SPI1.MOSI"
+		(at 228.6 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5244c5e-c101-512e-b753-ffc37b0f185e")
+	)
+	(bus_entry
+		(at 228.6 120.65)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1736a717-c2e0-580c-a144-169d115af440")
+	)
+	(bus_entry
+		(at 228.6 123.19)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95ef335f-b3eb-5bed-a186-48212c37dcc0")
+	)
+	(bus_entry
+		(at 228.6 125.73)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f95bdc3e-73b4-5c04-b86b-99a711e6c5cd")
+	)
+	(bus_entry
+		(at 228.6 128.27)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ad7966-6b95-5746-bb1c-ddd087dc9866")
+	)
+	(bus
+		(pts
+			(xy 226.06 125.73) (xy 226.06 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7410f433-d074-5db4-aeb0-1b6d482d6d52")
+	)
+	(bus
+		(pts
+			(xy 226.06 118.11) (xy 220.98 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c36ac64-a2e1-59f2-be6d-df0e279783c5")
+	)
+	(hierarchical_label "ENC_SPI1{SPI}"
+		(shape bidirectional)
+		(at 220.98 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3ab51584-9893-51b4-b3f5-a631fe31fd27")
+	)
+	(wire
+		(pts
+			(xy 266.7 130.81) (xy 264.16 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a97747-4d59-55f0-94bd-d8142a2e834d")
+	)
+	(wire
+		(pts
+			(xy 264.16 130.81) (xy 264.16 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a082336-48f1-5126-ae96-beb53fed1863")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11411,7 +11995,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e983b49d-28de-5b15-9c79-c843ee65d644")
+		(uuid "26ff034b-52aa-5222-bdde-ee1210e26b42")
 	)
 	(wire
 		(pts
@@ -11421,7 +12005,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "01292006-f23d-55a6-bbc1-14a99f044386")
+		(uuid "31ca6308-873d-5fd7-b58f-1549b7e8d41a")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11432,7 +12016,7 @@
 			)
 			(justify right)
 		)
-		(uuid "28f9ee30-bb92-520f-ba94-256304701d58")
+		(uuid "14c8a631-a096-58e2-bbdb-aa035d231bb2")
 	)
 	(symbol
 		(lib_id "GS_Virtual:SolderJumper_3_Bridged12")
@@ -11444,7 +12028,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "017177ae-c46d-58cc-a29c-5c9d66d56fa2")
+		(uuid "b96aa1be-c02b-5f8e-8088-8bd69e58e628")
 		(property "Reference" "JP3"
 			(at 264.16 109.22 0)
 			(show_name no)
@@ -11512,13 +12096,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "ea2a708d-3ed0-55d1-a662-706547cf48a2")
+			(uuid "952deaf8-a78c-5ff7-960a-1d9bbd0744ee")
 		)
 		(pin "2"
-			(uuid "361110a2-19fc-5748-ab68-428e676b6a9f")
+			(uuid "ac73f7e3-a9a1-55b7-ba70-493cd8b96bfc")
 		)
 		(pin "3"
-			(uuid "3152bf49-a329-5465-b169-0301b9ff867f")
+			(uuid "d51e1c37-f359-5b65-93fc-a4017a35861f")
 		)
 		(instances
 			(project "foc-controller"
@@ -11537,7 +12121,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f81f7ac9-b35c-58fe-9679-e88acc108b5b")
+		(uuid "17b057de-a45a-530d-a22f-b9c07e3d387c")
 	)
 	(wire
 		(pts
@@ -11547,7 +12131,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e43b3b9b-c027-54b0-872e-7053d0279ea6")
+		(uuid "a1e1ed24-b369-59ff-b478-ebfe8e439ce5")
 	)
 	(wire
 		(pts
@@ -11557,7 +12141,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e322ba3c-8286-5158-ae47-7a27af35885e")
+		(uuid "554029d3-a3e0-571a-b686-e3cb99156bb9")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -11568,7 +12152,7 @@
 			)
 			(justify left)
 		)
-		(uuid "87079571-df88-5ba6-a3b2-b1d045ad8ee6")
+		(uuid "115b98c6-0395-5967-8f49-6ac7bca29264")
 	)
 	(wire
 		(pts
@@ -11578,7 +12162,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d3968c8-47d0-509d-b4c1-90fad2299164")
+		(uuid "a1ea31c4-6bf5-502b-814d-09a08c15761e")
 	)
 	(hierarchical_label "5V"
 		(shape input)
@@ -11589,7 +12173,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1a61a5c7-64e9-552c-9be2-7aea78f934fe")
+		(uuid "f18b5c75-a9a6-5742-b818-a05c78145602")
 	)
 	(symbol
 		(lib_id "GS_Connectors:S6B-XH-A-1")
@@ -11601,7 +12185,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "680ec137-58f0-5d7e-befc-1e926c90233c")
+		(uuid "449b5d0d-4037-596a-800a-07b06e33d0b4")
 		(property "Reference" "J10"
 			(at 367.03 123.19 0)
 			(show_name no)
@@ -11713,22 +12297,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "8a85af02-2bc0-5517-9a22-0ed089b4a547")
+			(uuid "a1655ce0-787f-54f9-8615-6a450a15395c")
 		)
 		(pin "2"
-			(uuid "14105ba0-a2fd-56de-a6fe-9fa37e7713f1")
+			(uuid "fb73f48a-411f-5631-ad6b-7caa5be2c6b5")
 		)
 		(pin "3"
-			(uuid "985f60f1-5928-56ae-8fed-ed737106bca2")
+			(uuid "3390cf2d-bfa5-5eff-91fa-a2ce8b3fde16")
 		)
 		(pin "4"
-			(uuid "73c63b1c-45cb-5a64-8892-975096c616f7")
+			(uuid "6180532e-f20f-57b7-8c49-0f2735919761")
 		)
 		(pin "5"
-			(uuid "1d7c760a-5e1a-5653-b5e1-d08ed3bb5977")
+			(uuid "dbacadc3-5d09-53df-ae5c-2b489dee3440")
 		)
 		(pin "6"
-			(uuid "26a7e285-c013-526f-949d-edafbd46f5fa")
+			(uuid "cbf91693-0851-50c3-b8cc-ec904318e2e2")
 		)
 		(instances
 			(project "foc-controller"
@@ -11739,152 +12323,736 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 341.63 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5fe7dfea-e569-50f4-986b-9ba73002b205")
+		(property "Reference" "R106"
+			(at 346.07 119.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 352.3 119.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 341.63 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ccc38c89-9574-5d21-84c7-34ddaa0a9371")
+		)
+		(pin "2"
+			(uuid "7e861049-3159-5426-8dbb-685c7d8ed0df")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R106")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(wire
 		(pts
-			(xy 358.14 120.65) (xy 342.9 120.65)
+			(xy 345.44 120.65) (xy 358.14 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07ad746d-21c6-5948-a272-ff7f377621dd")
+		(uuid "8193eefe-d7cd-5f25-b9bc-f17a5cf27276")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 341.63 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bddd7cb-fd3e-522e-9f75-14eec4b32876")
+		(property "Reference" "R107"
+			(at 346.07 122.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 352.3 122.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 341.63 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff8aac76-7748-54f8-8726-1a84db6f315d")
+		)
+		(pin "2"
+			(uuid "9ffbc527-64a8-56db-ad3a-980b6cbd4d6b")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 123.19) (xy 358.14 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d35d036-2376-548b-9a48-16d0ac80f9d1")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 341.63 125.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cdca00d-9099-535d-9bac-7ab032f07ff5")
+		(property "Reference" "R108"
+			(at 346.07 124.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 352.3 124.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 341.63 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c2616f8-4c81-5bea-b768-a7e1a7a1e393")
+		)
+		(pin "2"
+			(uuid "b74b9620-f32b-56d6-a0f6-7960f9d9005c")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 125.73) (xy 358.14 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a020d8e-e9de-5e2c-ac2a-ed0bbd3b19d5")
+	)
+	(symbol
+		(lib_id "GS_Resistor_0402:R_0402_100R")
+		(at 341.63 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96ee86d0-b27c-55a3-b73b-18c6f5893500")
+		(property "Reference" "R109"
+			(at 346.07 127.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100R"
+			(at 352.3 127.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25076"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "100R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC ID" "C25076"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "0402"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 341.63 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e425aa6c-de15-59e6-b8cf-fdde0a665030")
+		)
+		(pin "2"
+			(uuid "d9faf55a-e1ab-5cbf-969a-f08cf604d430")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/f44c6a4c-85b1-5806-b7f9-1356f1cf5491"
+					(reference "R109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 345.44 128.27) (xy 358.14 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "508f0c3c-8cd5-5fe6-a6b6-f852f2105afe")
+	)
+	(wire
+		(pts
+			(xy 337.82 120.65) (xy 322.58 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73892bec-344f-5189-8354-8516dcf854bd")
 	)
 	(label "COMMS.CS"
-		(at 342.9 120.65 0)
+		(at 322.58 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ed8a3004-a2ea-5dcb-a020-919c34bc4b1a")
+		(uuid "a1ba05c8-31b6-51c6-85ff-ff48ae798b5b")
 	)
 	(wire
 		(pts
-			(xy 358.14 123.19) (xy 342.9 123.19)
+			(xy 337.82 123.19) (xy 322.58 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe028918-98b7-53c8-abbd-006887268545")
+		(uuid "19c2f680-1c0e-5191-91d5-8a4ae9e3afd9")
 	)
 	(label "COMMS.SCK"
-		(at 342.9 123.19 0)
+		(at 322.58 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b187e444-f657-5f04-8b97-84804ea71e28")
+		(uuid "86b128be-f685-5a41-96ea-42558e561137")
 	)
 	(wire
 		(pts
-			(xy 358.14 125.73) (xy 342.9 125.73)
+			(xy 337.82 125.73) (xy 322.58 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a1e1ed24-b369-59ff-b478-ebfe8e439ce5")
+		(uuid "6181d192-b412-5b8d-a897-466af5a9bb35")
 	)
 	(label "COMMS.MISO"
-		(at 342.9 125.73 0)
+		(at 322.58 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "e995f56e-de63-54aa-97c1-6fc3c00b7764")
+		(uuid "ef39f7ab-1d8f-5d5e-9599-1dc4814eda45")
 	)
 	(wire
 		(pts
-			(xy 358.14 128.27) (xy 342.9 128.27)
+			(xy 337.82 128.27) (xy 322.58 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6af669eb-ba75-5496-8649-505f90a7de57")
+		(uuid "e396a40a-e91e-501e-b6c8-e8b0c96aacf2")
 	)
 	(label "COMMS.MOSI"
-		(at 342.9 128.27 0)
+		(at 322.58 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "14b3c471-7a50-5afd-b822-1f8f32fb1c9d")
+		(uuid "1013f9c0-edf4-5ab4-beb5-f6bddf355fee")
 	)
 	(bus_entry
-		(at 342.9 120.65)
+		(at 322.58 120.65)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c655acc5-b9c6-5441-af7b-a501ea16d700")
+		(uuid "5c1119da-6afa-5b6b-a7bd-59c342f3bb89")
 	)
 	(bus_entry
-		(at 342.9 123.19)
+		(at 322.58 123.19)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "57d6aba4-7e3e-5abb-aa02-8f631d8516c4")
+		(uuid "0c0eecd8-3f58-5366-8f84-1e8f36a60e62")
 	)
 	(bus_entry
-		(at 342.9 125.73)
+		(at 322.58 125.73)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9c258579-3c59-5260-b0e1-e96e459ac566")
+		(uuid "20b9f8be-6306-5b08-969f-63eaf55698dc")
 	)
 	(bus_entry
-		(at 342.9 128.27)
+		(at 322.58 128.27)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "24f66819-ea98-5052-aa95-610d9c0b4ca9")
+		(uuid "14c3323d-c0c5-55f6-97c2-07dccdff64a3")
 	)
 	(bus
 		(pts
-			(xy 340.36 125.73) (xy 340.36 118.11)
+			(xy 320.04 125.73) (xy 320.04 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "214613e8-0436-5785-accf-c60ddda6c0c1")
+		(uuid "ad508731-fc1a-567d-89cf-c3a0dce5c392")
 	)
 	(bus
 		(pts
-			(xy 340.36 118.11) (xy 335.28 118.11)
+			(xy 320.04 118.11) (xy 314.96 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "03508605-7268-50c4-ad89-0508ff6d53f6")
+		(uuid "c7e8cb43-63a2-5f0b-bbbf-7b2e3fbcbd94")
 	)
 	(hierarchical_label "COMMS{SPI}"
 		(shape bidirectional)
-		(at 335.28 118.11 180)
+		(at 314.96 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "3a33eaf0-fa39-51dc-ae02-aaa73e69591c")
+		(uuid "a47d2076-7c20-5a26-8d7b-5b9a2aeea7f2")
 	)
 	(wire
 		(pts
@@ -11894,7 +13062,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "df6f0760-7946-58c0-ac4d-a8e2062988e3")
+		(uuid "9c65037f-a0fa-5aa3-b2b2-7dcad50026de")
 	)
 	(wire
 		(pts
@@ -11904,7 +13072,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "13924cc4-3567-5d26-95bb-717d057c6dfe")
+		(uuid "b861a241-b8ab-5216-afb7-87c554ca0555")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -11915,7 +13083,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ba99ee3f-3b18-574e-835f-ee18786edb04")
+		(uuid "51b271c3-6824-5f00-99f6-167e98dbf451")
 	)
 	(wire
 		(pts
@@ -11925,7 +13093,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3c631879-e333-5bb6-841e-0c91eff222b5")
+		(uuid "dfd16182-26c2-59ad-aaf5-d02583562552")
 	)
 	(wire
 		(pts
@@ -11935,7 +13103,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8193eefe-d7cd-5f25-b9bc-f17a5cf27276")
+		(uuid "02300f4f-8f96-5066-bfe1-13508cb1ccc2")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -11946,7 +13114,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e99ffe82-b2e9-57e9-8aee-4b144fe78f44")
+		(uuid "064d5af9-eb75-5eb5-bed4-0254bbe882d9")
 	)
 	(symbol
 		(lib_id "GS_Connectors:PinHeader_1x03_P2.54mm_Vertical")
@@ -11958,7 +13126,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0274b543-21c5-5803-aedb-7b6c4616dab5")
+		(uuid "02ab43f4-5826-5244-b2b3-d86c41381b13")
 		(property "Reference" "J11"
 			(at 43.18 212.09 0)
 			(show_name no)
@@ -12092,13 +13260,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "c4a1f033-28e0-5178-87ba-71ee94f0f216")
+			(uuid "2c5c4741-0ef0-5fa4-8f77-f6b601b73ce9")
 		)
 		(pin "2"
-			(uuid "262f2785-6433-5a62-8802-2a4d91224709")
+			(uuid "26ed4734-af82-5432-93a1-8440fd464f26")
 		)
 		(pin "3"
-			(uuid "7dd6cb66-08f7-5372-99d1-7f59d675fd78")
+			(uuid "03a425f9-1d63-5802-a91c-db34fd67fbd7")
 		)
 		(instances
 			(project "foc-controller"
@@ -12119,7 +13287,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "39c5fcf0-0dd9-58e1-9ab6-81d3a58fddda")
+		(uuid "fc1a22b3-8a36-5047-940a-04587d1ff30c")
 		(property "Reference" "R91"
 			(at 58.42 205.74 90)
 			(show_name no)
@@ -12229,10 +13397,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e91fc8ae-33ca-58ec-b4dc-e5da0885eec3")
+			(uuid "50265bb5-d201-561a-a5f8-6c5144b01a57")
 		)
 		(pin "2"
-			(uuid "3e87e93e-dff2-5d02-acde-1705777c4f30")
+			(uuid "4b42c2d9-c3bc-5208-9a97-2c5865556007")
 		)
 		(instances
 			(project "foc-controller"
@@ -12251,7 +13419,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5475aafd-34a2-56ca-9dcc-fd9e1c626329")
+		(uuid "3fb3a0d7-ba18-55fa-a2f6-fd482f063c1c")
 	)
 	(wire
 		(pts
@@ -12261,7 +13429,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "46ea3f05-10d5-5a3c-bd08-c16452ec5b38")
+		(uuid "e6f8c31c-cf4d-5795-b457-307776776470")
 	)
 	(hierarchical_label "RC_PWM"
 		(shape output)
@@ -12272,7 +13440,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5bcbf8f7-fb5c-5aaf-a8ef-6f54da1642ad")
+		(uuid "d606541e-a2dd-54a5-84ff-9f74b49c18ac")
 	)
 	(symbol
 		(lib_id "GS_Virtual:SolderJumper_2_Open")
@@ -12284,7 +13452,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7c503940-6de7-57b8-94a7-11312e15c939")
+		(uuid "b7261f91-b208-58e7-ac27-c3609154e953")
 		(property "Reference" "JP4"
 			(at 68.58 217.17 0)
 			(show_name no)
@@ -12350,10 +13518,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "efdc067a-bd96-50b5-b0a7-7e0f6e07df66")
+			(uuid "ddcc5af0-e089-5827-a2a7-3196303967ca")
 		)
 		(pin "2"
-			(uuid "475439f3-4231-5359-bffe-94aead38067d")
+			(uuid "636fb61e-8d24-560d-afd1-dad298562622")
 		)
 		(instances
 			(project "foc-controller"
@@ -12372,7 +13540,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "19c2f680-1c0e-5191-91d5-8a4ae9e3afd9")
+		(uuid "3c42e9ca-f401-5c21-aa2a-4183b8ffd4c4")
 	)
 	(wire
 		(pts
@@ -12382,7 +13550,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "84ee883e-51a1-5e78-8461-d3e68360a284")
+		(uuid "9ee8af0b-a1e3-591e-8bcc-515adf9918b1")
 	)
 	(hierarchical_label "5V"
 		(shape input)
@@ -12393,7 +13561,7 @@
 			)
 			(justify left)
 		)
-		(uuid "54d6e08d-39ef-5a6b-8619-be73372b1a55")
+		(uuid "435ba8e7-baa8-550a-a895-cbbe57fb0539")
 	)
 	(wire
 		(pts
@@ -12403,7 +13571,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9bb7f68d-a17c-5d5e-9de2-44ddc8b3819c")
+		(uuid "faf3a204-6176-5a1d-a519-0990c6cb1157")
 	)
 	(wire
 		(pts
@@ -12413,7 +13581,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e396a40a-e91e-501e-b6c8-e8b0c96aacf2")
+		(uuid "e3fc13af-c279-5814-b149-6bd745d239b6")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -12424,7 +13592,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a04c8b57-59bd-5a40-a818-ba25847247aa")
+		(uuid "d91875ad-5110-509c-b9fd-143df00253b2")
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
@@ -12436,7 +13604,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d42fda58-3071-5093-ac4f-c804a21c35d8")
+		(uuid "e0b62f5e-83e5-5624-bd01-6721a8c1db96")
 		(property "Reference" "J3"
 			(at 124.46 213.36 0)
 			(show_name no)
@@ -12504,10 +13672,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0d234366-2671-5f85-b4b3-64b897c1d83b")
+			(uuid "869c64b4-3575-59d8-96f4-c9f56514cdc2")
 		)
 		(pin "2"
-			(uuid "4e742171-b93b-5171-8e46-167e2dac71ce")
+			(uuid "1b7b7b5e-20d8-53f8-9483-718671ed39f6")
 		)
 		(instances
 			(project "foc-controller"
@@ -12526,7 +13694,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "353d3439-1e91-5d9d-b0cb-af3b8d6b0a15")
+		(uuid "ed6735d7-0c0e-5e2e-bbe2-bde68875c7ad")
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
@@ -12537,7 +13705,7 @@
 			)
 			(justify right)
 		)
-		(uuid "06f93e2c-cd82-544e-b4da-4700681ec0cc")
+		(uuid "ebea527c-2b62-585f-9e8f-d80a17e5f073")
 	)
 	(wire
 		(pts
@@ -12547,7 +13715,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "90d80a07-d763-5361-a86e-0daf51c48036")
+		(uuid "4b283b28-261d-5c96-9b17-002bb0b9291e")
 	)
 	(hierarchical_label "BRAKE_SW"
 		(shape passive)
@@ -12558,7 +13726,7 @@
 			)
 			(justify right)
 		)
-		(uuid "a47d2076-7c20-5a26-8d7b-5b9a2aeea7f2")
+		(uuid "da3f728f-ffd7-5712-bc09-a3205229c084")
 	)
 	(symbol
 		(lib_id "GS_Optoelectronic:LED_0805_Green")
@@ -12570,7 +13738,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a97276e1-58de-5d1b-a6c0-d691b9e70203")
+		(uuid "cc3c8f55-6e8d-557d-8fea-f2e82cc7df67")
 		(property "Reference" "D2"
 			(at 176.53 203.2 90)
 			(show_name no)
@@ -12726,10 +13894,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b787798-6059-5912-bfdd-2aa91680e4f7")
+			(uuid "883686e5-c708-5afa-a5b2-06f555113d73")
 		)
 		(pin "2"
-			(uuid "3bfd75db-7411-5b5a-ae50-1df8d113b5b3")
+			(uuid "9f644b8b-9d92-5e5d-a7fd-3a984739f696")
 		)
 		(instances
 			(project "foc-controller"
@@ -12750,7 +13918,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cbe25255-7b8b-58d6-a4fa-ccda307c0ec5")
+		(uuid "0aef2bae-2898-560b-80ff-b5d72d53e778")
 		(property "Reference" "R13"
 			(at 175.26 210.82 0)
 			(show_name no)
@@ -12862,10 +14030,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3b55e24f-41f5-5c58-a70b-7dd45f87b550")
+			(uuid "02e4de0c-ac1d-52fc-8ff7-eac4b3b93aee")
 		)
 		(pin "2"
-			(uuid "07f29e7f-835c-5baa-b538-120e2bbb3356")
+			(uuid "3c1ac8f6-6cc9-5e6b-837f-40d2bee9f43a")
 		)
 		(instances
 			(project "foc-controller"
@@ -12884,7 +14052,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc0f9c4d-2c7e-543e-82a3-7bfa1eaf27f5")
+		(uuid "4a7ab6d0-d056-529b-9a4c-8c691fba2fe7")
 	)
 	(hierarchical_label "BAT_LED"
 		(shape input)
@@ -12895,7 +14063,7 @@
 			)
 			(justify left)
 		)
-		(uuid "63845ba8-825f-5a03-a4c0-ff6861b41557")
+		(uuid "9e618a5b-8afc-59ed-9c6e-52ff2d881aef")
 	)
 	(wire
 		(pts
@@ -12905,7 +14073,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e00f5611-d6a4-55f7-9ff4-54fd4ed32b26")
+		(uuid "61b3c6dd-974b-539c-9038-4d21e29c2d53")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -12916,7 +14084,7 @@
 			)
 			(justify right)
 		)
-		(uuid "74257808-679a-566c-880b-36704e10249a")
+		(uuid "02a8a752-3952-5416-ba7b-d4ff7b80247c")
 	)
 	(symbol
 		(lib_id "GS_Optoelectronic:LED_0805_Red")
@@ -12928,7 +14096,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "edeb64c9-832f-5bd2-ad20-f8b0f2149f37")
+		(uuid "87a17808-0571-577b-a6ef-c249c5725208")
 		(property "Reference" "D14"
 			(at 204.47 210.82 90)
 			(show_name no)
@@ -13084,10 +14252,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5882ceba-1124-5c20-a252-36c76481efdf")
+			(uuid "dbfef443-9516-55cc-a3ca-86c784991361")
 		)
 		(pin "2"
-			(uuid "d8315bd3-73fb-553b-9cbd-9cc0b932461a")
+			(uuid "82515be5-55ea-56a5-a346-d5d6a7be3f7a")
 		)
 		(instances
 			(project "foc-controller"
@@ -13108,7 +14276,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d12a4e32-b736-52d3-80b4-bc9fc4c16ba9")
+		(uuid "46556067-e4dc-5ae2-aa38-df0551cc730b")
 		(property "Reference" "R73"
 			(at 203.2 203.2 0)
 			(show_name no)
@@ -13220,10 +14388,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "81c6b749-9053-5290-bf89-4edf8f71d8f5")
+			(uuid "6f05ced1-0077-5bf2-9204-2ade1528d0e3")
 		)
 		(pin "2"
-			(uuid "7ab56ef2-36ad-5723-a585-097acce6f460")
+			(uuid "b9c5943b-b1c3-5312-8999-728c59429157")
 		)
 		(instances
 			(project "foc-controller"
@@ -13242,7 +14410,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7f3aeafc-bd94-5c6e-8d50-d5b4beb7fd30")
+		(uuid "18bb2f0a-6801-5b2d-bf42-ed89ab435631")
 	)
 	(hierarchical_label "OCP_LED"
 		(shape input)
@@ -13253,7 +14421,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9f1f20cb-fb26-5d56-ba57-07adddfc2370")
+		(uuid "c2e5422c-b8ef-5b27-a069-05b84c5d7e0d")
 	)
 	(wire
 		(pts
@@ -13263,7 +14431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa6b8991-15ca-55a3-9e6c-3526b5170278")
+		(uuid "d211652d-ee05-5cb2-a737-283c0252aa9a")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -13274,7 +14442,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2f2fe71a-cfa6-5d63-ae08-e17532e9187a")
+		(uuid "1c5ebbac-3a40-565d-b379-83450348f1aa")
 	)
 	(symbol
 		(lib_id "GS_Optoelectronic:LED_0805_Red")
@@ -13286,7 +14454,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "36401981-f3e2-5bfa-821e-53e118348eca")
+		(uuid "052445e6-be6d-5960-8233-ba32f26fe966")
 		(property "Reference" "D3"
 			(at 232.41 210.82 90)
 			(show_name no)
@@ -13442,10 +14610,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "351a7cc4-67a0-5637-8bbf-700fe94af075")
+			(uuid "ec937e73-359d-589d-aa6a-b27163c24e9d")
 		)
 		(pin "2"
-			(uuid "0b30e534-9cfa-50d4-930f-efab5f8bf5e4")
+			(uuid "977a5873-f752-51f1-8a17-d3791e496027")
 		)
 		(instances
 			(project "foc-controller"
@@ -13466,7 +14634,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d8074cf6-0267-5d14-9922-6b03186dd975")
+		(uuid "a687ecb8-cb03-5448-9b4d-011cece6e37b")
 		(property "Reference" "R15"
 			(at 231.14 203.2 0)
 			(show_name no)
@@ -13578,10 +14746,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b870eeef-08ae-56b5-a736-6409bf32863a")
+			(uuid "c97c21ba-6c7d-525b-aedc-763d9a84e872")
 		)
 		(pin "2"
-			(uuid "9f28cf24-279d-5753-b286-6afcc22801b5")
+			(uuid "48ce862c-7ca5-5090-aaf1-5cb474600e0a")
 		)
 		(instances
 			(project "foc-controller"
@@ -13600,7 +14768,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3b9e75bb-a03c-5299-9888-e5e25b4d551b")
+		(uuid "ef34cdae-a30d-572d-a9ec-b21ad10de2f3")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -13611,7 +14779,7 @@
 			)
 			(justify left)
 		)
-		(uuid "70985fe4-d41c-5d52-b315-52a0e0152308")
+		(uuid "d5727cb6-27f6-59f0-9313-6a33a424ac67")
 	)
 	(wire
 		(pts
@@ -13621,7 +14789,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed6735d7-0c0e-5e2e-bbe2-bde68875c7ad")
+		(uuid "a47a575c-26f5-5797-98ca-f93f88530350")
 	)
 	(hierarchical_label "~{PD_FAULT}"
 		(shape input)
@@ -13632,7 +14800,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ebea527c-2b62-585f-9e8f-d80a17e5f073")
+		(uuid "c8baa65b-57fa-57ca-9595-8f6ffcbc1599")
 	)
 	(symbol
 		(lib_id "GS_Optoelectronic:LED_0805_Green")
@@ -13644,7 +14812,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "017439c7-15f4-5d21-828a-5881a384e261")
+		(uuid "ac701028-eebe-5636-8191-8babf8131b3a")
 		(property "Reference" "D4"
 			(at 260.35 210.82 90)
 			(show_name no)
@@ -13800,10 +14968,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f2e767b-2eb3-5f12-97ae-0dc3bc3391fe")
+			(uuid "b9d11f17-ec34-5851-8e53-c13ba84115c1")
 		)
 		(pin "2"
-			(uuid "6cfca0e2-538c-51aa-b8d0-60a2d2198de7")
+			(uuid "7fb59213-e682-5464-aa8d-cef432dda897")
 		)
 		(instances
 			(project "foc-controller"
@@ -13824,7 +14992,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8f5af69c-9a08-5909-b069-30400a958404")
+		(uuid "d8ae371b-0768-5448-8a1d-be2322f4bd2d")
 		(property "Reference" "R16"
 			(at 259.08 203.2 0)
 			(show_name no)
@@ -13936,10 +15104,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bf7a6e20-1e95-594f-8650-1c7dd2314796")
+			(uuid "e9346353-b1c8-595a-9c81-576ee6bd9f2f")
 		)
 		(pin "2"
-			(uuid "1a171321-9a36-5c01-8b27-dcb9c37a483f")
+			(uuid "98262f17-a1c5-50c5-a32c-f0ac82ed4504")
 		)
 		(instances
 			(project "foc-controller"
@@ -13958,7 +15126,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f85b0e65-62af-58db-8bc9-c59ad087512c")
+		(uuid "5dc46318-db78-59f2-b88c-32801ef55453")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -13969,7 +15137,7 @@
 			)
 			(justify left)
 		)
-		(uuid "11635a44-5e6c-5827-8018-1cf62c7012ca")
+		(uuid "808ce3f5-fdc2-57bb-a7aa-9ea4c2785cda")
 	)
 	(symbol
 		(lib_id "GS_Transistors:MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth")
@@ -13981,7 +15149,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "372562b2-bc26-5453-958f-f1099aca75e3")
+		(uuid "ffd28705-ad33-5029-8db4-6248df1e75e6")
 		(property "Reference" "Q6"
 			(at 260.35 222.25 0)
 			(show_name no)
@@ -14137,13 +15305,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "8ad0d448-3259-56e4-a3f6-e40a49ee0f0c")
+			(uuid "5c4fc623-cdeb-5c9e-a3ba-403f2b7b0b03")
 		)
 		(pin "2"
-			(uuid "f306fc0a-8d58-5768-b654-f1d71907ca6c")
+			(uuid "bf9807db-de82-5b1f-91a1-da040e7ceed3")
 		)
 		(pin "3"
-			(uuid "b8adaff4-a6c6-5c7c-8323-a600a41f7f99")
+			(uuid "3fcb1caf-b22a-5244-b58e-2d1449b32e6a")
 		)
 		(instances
 			(project "foc-controller"
@@ -14162,7 +15330,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c10d85b3-33ba-5d80-97d0-4b1bb4a20d15")
+		(uuid "079f6e3c-2df6-50ec-8ddc-808de0ef1e69")
 	)
 	(wire
 		(pts
@@ -14172,7 +15340,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9e36e693-f579-565d-8a8b-f93f8a7e7cd2")
+		(uuid "215bd452-94f3-5867-ac06-b61a9d8a697c")
 	)
 	(hierarchical_label "PD_PG"
 		(shape input)
@@ -14183,7 +15351,7 @@
 			)
 			(justify right)
 		)
-		(uuid "edf081f1-957e-5b74-8979-b39dc64c112c")
+		(uuid "fffb75a4-2615-561b-bb6b-b3e00b668ee0")
 	)
 	(wire
 		(pts
@@ -14193,7 +15361,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9f985c20-2a31-59d2-b60f-5045712e9f47")
+		(uuid "1e213cce-d09b-5a7e-a24b-98a15465104c")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -14204,7 +15372,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d87d732e-156d-5b81-8fe8-1ae91db6c751")
+		(uuid "19f6c4b7-4dd0-53c1-b167-7786989aeb24")
 	)
 	(text_box "DroneCAN pin 1 (5 V) is not connected.\nClose JP1 at the end of the bus."
 		(exclude_from_sim no)
@@ -14224,7 +15392,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "49165094-a7f1-5070-963f-24f06700b143")
+		(uuid "0488e277-aa4c-5cae-9c9c-c2fd4a13ba4f")
 	)
 	(text_box "Cut JP2 if another board on the bus has pull-ups."
 		(exclude_from_sim no)
@@ -14244,7 +15412,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "db1df667-fce7-5d25-a95d-d139712c8eed")
+		(uuid "cbf2c792-0add-55bb-ac9f-f9e2a410dee8")
 	)
 	(text_box "Close JP4 to power a receiver.\nLeave it open if an ESC or BEC feeds the header."
 		(exclude_from_sim no)
@@ -14264,7 +15432,47 @@
 			)
 			(justify left top)
 		)
-		(uuid "2dbcc597-2ac2-5a5c-8b7c-e19ba7a5a388")
+		(uuid "3f9300ad-5f89-5a42-a6f5-1c10797786ec")
+	)
+	(text_box "Silkscreen (GPIO): VCC 25 26 24 27 GND\nSPI target: swap pins 4 and 5 in the cable."
+		(exclude_from_sim no)
+		(at 254.0 147.32 0)
+		(size 60.96 7.62)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d2e85381-49de-56d7-b926-b293191f0cdc")
+	)
+	(text_box "Silkscreen (GPIO): 3V3 37 38 36 39 GND\nSPI target: swap pins 4 and 5 in the cable.\nLeave pin 1 open if the host has its own supply."
+		(exclude_from_sim no)
+		(at 342.9 147.32 0)
+		(size 60.96 10.16)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "da806312-2e35-511c-b227-e0ba07cbf620")
 	)
 	(text_box "BAT_PRES taps the battery after D1, so a reversed battery cannot reach it."
 		(exclude_from_sim no)
@@ -14284,7 +15492,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8e4f56a3-a4c6-5648-b962-a3ee67c3c387")
+		(uuid "5647b143-a2b3-5b0d-80e4-7f0b10916c73")
 	)
 	(embedded_fonts no)
 )

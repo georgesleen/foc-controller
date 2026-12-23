@@ -8,6 +8,8 @@ Verifies the User IO sheet:
 - JP1 placing the 120 ohm CAN termination
 - JP3 selecting 3.3 V or 5 V for the encoder connector
 - Qwiic pull-ups to 3.3 V, which cutting JP2 removes
+- A series resistor on every encoder and comms signal limits the current when
+  a wrong cable makes two outputs drive one line
 - RC header pin 2 isolated from 5 V unless JP4 is bridged
 """
 
@@ -34,6 +36,7 @@ IDLE = {
     "/SWD.SWDIO": 3.3,
     "/DBG_UART0.TX": 3.3,
     "/DBG_UART0.RX": 3.3,
+    **{f"/{port}.{line}": 0.0 for port in ["ENC_SPI1", "COMMS"] for line in ["CS", "SCK", "MISO", "MOSI"]},
 }
 DRIVEN = {**RAILS, **IDLE}
 # RP2350 digital input low threshold on a 3.3 V IOVDD.
@@ -42,6 +45,18 @@ VIL = 0.8
 PAD_PULL_UP_OHMS = 32e3
 QWIIC_PULL_UP_OHMS = 5.1e3
 CAN_TERMINATION_OHMS = 120.0
+PORT_SERIES_OHMS = 100.0
+# Connector and pin of each multi-mode port signal.
+PORT_PINS = {
+    "/ENC_SPI1.CS": "J9-Pin_2",
+    "/ENC_SPI1.SCK": "J9-Pin_3",
+    "/ENC_SPI1.MISO": "J9-Pin_4",
+    "/ENC_SPI1.MOSI": "J9-Pin_5",
+    "/COMMS.CS": "J10-Pin_2",
+    "/COMMS.SCK": "J10-Pin_3",
+    "/COMMS.MISO": "J10-Pin_4",
+    "/COMMS.MOSI": "J10-Pin_5",
+}
 # RC header pin 2.
 RC_POWER_PIN = "Net-_J11-Pin_2_"
 # A typical RC BEC output, set above the board's 5 V.
@@ -183,3 +198,13 @@ def test_rc_pin_2_does_not_meet_an_external_bec_by_default(
 def test_bridging_jp4_puts_5_v_on_rc_pin_2(ng: kitest.Ngspice, design: kitest.Design) -> None:
     point = op(ng, netlist(design, {"JP4": "closed"}))
     assert point.node(RC_POWER_PIN).near(5.0, kitest.Tolerance.abs(0.01))
+
+
+@pytest.mark.parametrize("signal", PORT_PINS)
+def test_each_port_signal_limits_the_current_of_two_fighting_outputs(
+    ng: kitest.Ngspice, design: kitest.Design, signal: str
+) -> None:
+    # The MCU drives high while the cable drives the same line low.
+    pin = f"Net-_{PORT_PINS[signal]}_"
+    point = op(ng, netlist(design), {signal: 3.3, pin: 0.0})
+    assert point.supply(signal).near(3.3 / PORT_SERIES_OHMS, kitest.Tolerance.percent(1.0))
