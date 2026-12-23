@@ -386,3 +386,60 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
     assert gate_en_off, str(gate_en_off)
     assert hs_stays_off, str(hs_stays_off)
     assert ls_stays_off, str(ls_stays_off)
+
+
+# Inductance of the loop from the bus capacitors through one half-bridge, for a compact layout.
+BUS_LOOP_HENRIES = 5e-9
+# The phase A parts that connect to the bus at the high-side FET.
+BUS_LOOP_PARTS = ("XQ9 ", "R110 ")
+RATED_PEAK_AMPS = 30.0
+# 80 % of the 40 V drain-source rating.
+VDS_LIMIT = 32.0
+
+
+@pytest.mark.parametrize("vbus", [16.8, 21.0], ids=["4S", "5S"])
+def test_fets_stay_below_their_voltage_rating_at_rated_current(
+    ng: kitest.Ngspice,
+    netlist: str,
+    save_capture: Callable[[kitest.Capture, str], None],
+    vbus: float,
+) -> None:
+    lines = [
+        line.replace("/VBUS", "bus_a") if line.startswith(BUS_LOOP_PARTS) else line
+        for line in netlist.splitlines()
+    ]
+    testbench = f"""
+L_LOOP /VBUS bus_a {BUS_LOOP_HENRIES}
+I_LOAD /PHASE_A /GND DC {RATED_PEAK_AMPS}
+E_LOW /vds_low_a /GND xq12.d_int xq12.s_int 1
+E_HIGH /vds_high_a /GND xq9.d_int xq9.s_int 1
+E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1
+V_LA /MCU_PHASE_PWM.LOW_A /GND PWL(0 3.3 1u 3.3 1.005u 0 1 0)
+V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
+.options method=gear reltol=1e-4
+"""
+    levels = {"/GND": 0.0, "/VBUS": vbus, "/3.3V": 3.3, "/MCU_PWM_EN": 3.3, "/~_OCP_FAULT_": 3.3}
+    # The other phases stay low.
+    levels |= {f"/MCU_PHASE_PWM.HIGH_{phase}": 0.0 for phase in "BC"}
+    levels |= {f"/MCU_PHASE_PWM.LOW_{phase}": 3.3 for phase in "BC"}
+    tr = ng.run_tran(
+        "\n".join(lines) + testbench,
+        [kitest.TranSource.dc(node, volts) for node, volts in levels.items()],
+        kitest.Tran(step=0.5e-9, stop=4e-6),
+    )
+    # Both edges happen: the phase reaches the bus, then falls again.
+    rise = tr.node("/PHASE_A").rises_through(vbus / 2, start=1e-6)
+    tr.node("/PHASE_A").falls_through(vbus / 2, start=3e-6)
+
+    low = tr.node("/vds_low_a").stays_below(VDS_LIMIT)
+    high = tr.node("/vds_high_a").stays_below(VDS_LIMIT)
+    name = f"phase_drive_overshoot_{vbus:.0f}v"
+    cap = tr.capture(name)
+    cap.show("/MCU_PHASE_PWM.HIGH_A", "/vgs_ha", "/PHASE_A")
+    cap.expect("/vds_low_a", low)
+    cap.expect("/vds_high_a", high)
+    save_capture(cap, name)
+
+    assert rise < 2e-6
+    assert low, f"low-side FET: {low}"
+    assert high, f"high-side FET: {high}"
