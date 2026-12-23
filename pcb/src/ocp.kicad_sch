@@ -3796,6 +3796,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 83.82) (xy 251.46 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "780d2e9e-6fe2-595c-b45c-6f9ece0cc8e7")
+	)
+	(wire
+		(pts
 			(xy 129.54 142.24) (xy 129.54 157.48)
 		)
 		(stroke
@@ -4330,6 +4340,17 @@
 			(justify right)
 		)
 		(uuid "34fac5e4-a3a3-5956-aed2-c3abc48315a6")
+	)
+	(hierarchical_label "OCP_LED"
+		(shape output)
+		(at 251.46 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3a34add1-a641-575e-96ed-514b8d99baa4")
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
@@ -9425,26 +9446,5 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 233.68 83.82) (xy 251.46 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "780d2e9e-6fe2-595c-b45c-6f9ece0cc8e7")
-	)
-	(hierarchical_label "OCP_LED"
-		(shape output)
-		(at 251.46 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3a34add1-a641-575e-96ed-514b8d99baa4")
 	)
 )

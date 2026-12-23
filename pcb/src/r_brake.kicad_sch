@@ -3729,6 +3729,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 53.34) (xy 143.51 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0359d98e-1124-5cde-9e78-4f020ed9db9c")
+	)
+	(wire
+		(pts
 			(xy 130.81 33.02) (xy 130.81 38.1)
 		)
 		(stroke
@@ -3829,6 +3839,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 49.53) (xy 140.97 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a32f8fa-edf4-50e1-8222-b44ce2e743cb")
+	)
+	(wire
+		(pts
 			(xy 39.37 69.85) (xy 39.37 74.93)
 		)
 		(stroke
@@ -3926,6 +3946,16 @@
 			(type default)
 		)
 		(uuid "80d5aeb6-b45f-4c87-862d-fd953308eb61")
+	)
+	(wire
+		(pts
+			(xy 130.81 33.02) (xy 165.1 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e324a8-4c62-597a-b301-42f7e6aa29cc")
 	)
 	(wire
 		(pts
@@ -4210,6 +4240,17 @@
 			(justify right)
 		)
 		(uuid "282bfb88-355f-4ef6-b7d9-2282f315dba2")
+	)
+	(hierarchical_label "BRAKE_SW"
+		(shape passive)
+		(at 143.51 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "31636db2-61b0-5533-bb74-b07d21e897d5")
 	)
 	(hierarchical_label "BRAKE_SENSE"
 		(shape input)
@@ -6847,46 +6888,5 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 130.81 33.02) (xy 165.1 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84e324a8-4c62-597a-b301-42f7e6aa29cc")
-	)
-	(wire
-		(pts
-			(xy 140.97 49.53) (xy 140.97 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a32f8fa-edf4-50e1-8222-b44ce2e743cb")
-	)
-	(wire
-		(pts
-			(xy 140.97 53.34) (xy 143.51 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0359d98e-1124-5cde-9e78-4f020ed9db9c")
-	)
-	(hierarchical_label "BRAKE_SW"
-		(shape passive)
-		(at 143.51 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "31636db2-61b0-5533-bb74-b07d21e897d5")
 	)
 )
