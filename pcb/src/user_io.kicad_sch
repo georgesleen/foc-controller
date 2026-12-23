@@ -11095,7 +11095,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ENC"
+		(property "Value" "SPI/I2C/UART/GPIO"
 			(at 275.59 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
