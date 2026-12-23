@@ -7,7 +7,7 @@ Verifies the MCU IO sheet:
 - FET and brake NTC dividers readable from -20 C to 120 C, with at least one
   ADC step per degree at the hot end, and an open or shorted thermistor
   reading outside that range
-- CAN transceiver loopback
+- CAN transceiver loopback, and a recessive bus while the MCU is in reset
 """
 
 from __future__ import annotations
@@ -35,6 +35,10 @@ SENSE_RATIO = 10e3 / (100e3 + 10e3)
 CAN_VOD_MIN = 1.5
 # Highest recessive differential a receiver must read as recessive.
 CAN_RECESSIVE_MAX = 0.5
+# Lowest voltage the SN65HVD230 D input reads as recessive.
+CAN_D_VIH = 2.0
+# Strongest RP2350 pad pull-down at 3.3 V, which every GPIO has in reset.
+PAD_PULL_DOWN_OHMS = 36e3
 # One step of the RP2350's 12-bit ADC on a 3.3 V reference.
 ADC_STEP = 3.3 / 4096
 # The NTC dividers: thermistor by sense net.
@@ -177,3 +181,12 @@ def test_a_dominant_bit_loops_back_to_can_rx(ng: kitest.Ngspice, design: kitest.
     recessive = can_bus(ng, design, tx=3.3)
     assert abs(differential(recessive)) < CAN_RECESSIVE_MAX
     assert recessive.node("/CAN_RX").near(3.3, kitest.Tolerance.abs(0.1))
+
+
+def test_the_bus_is_recessive_while_the_mcu_is_in_reset(
+    ng: kitest.Ngspice, design: kitest.Design
+) -> None:
+    deck = netlist(design) + f"\nR_PAD /CAN_TX /GND {PAD_PULL_DOWN_OHMS}\n"
+    point = ng.run_op(deck, [kitest.DcSupply(node, v) for node, v in RAILS.items()])
+    assert point.node("/CAN_TX").volts() > CAN_D_VIH
+    assert abs(differential(point)) < CAN_RECESSIVE_MAX

@@ -5424,6 +5424,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 105.41) (xy 254 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f635da5a-e8c5-507c-830a-8dde0eb59c43")
+	)
+	(wire
+		(pts
 			(xy 109.22 135.89) (xy 109.22 128.27)
 		)
 		(stroke
@@ -5441,6 +5451,16 @@
 			(type default)
 		)
 		(uuid "fa647122-1379-4c3b-936d-3d083f7060f2")
+	)
+	(wire
+		(pts
+			(xy 185.42 128.27) (xy 254 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faad0339-1654-52c4-8263-1e7cede4f6b5")
 	)
 	(wire
 		(pts
@@ -6424,6 +6444,17 @@
 			(justify right)
 		)
 		(uuid "b4d22581-e544-4317-9f54-40c439104b9c")
+	)
+	(hierarchical_label "BAT_LED"
+		(shape output)
+		(at 58.42 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb7a3233-f8c5-54a1-af86-7d346a812a19")
 	)
 	(hierarchical_label "~{BAT_EN}"
 		(shape input)
@@ -9470,9 +9501,8 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Resistor_0402:R_0402_100k")
+		(lib_id "GS_Resistor_0402:R_0402_10k")
 		(at 101.6 128.27 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9482,29 +9512,29 @@
 		(dnp no)
 		(uuid "cc23ac08-b495-46c8-924e-761b68b93195")
 		(property "Reference" "R19"
-			(at 99.06 126.9999 0)
+			(at 99.06 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100k"
-			(at 99.06 129.5399 0)
+		(property "Value" "10k"
+			(at 99.06 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 101.6 106.172 0)
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9514,8 +9544,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
-			(at 101.6 108.712 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9525,8 +9555,8 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 101.346 101.346 0)
+		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9537,7 +9567,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 101.6 95.504 0)
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9547,8 +9577,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 101.6 103.632 0)
+		(property "MPN" "0402WGF1002TCE"
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9558,8 +9588,8 @@
 				)
 			)
 		)
-		(property "LCSC ID" "C25741"
-			(at 101.6 99.314 0)
+		(property "LCSC ID" "C25744"
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9570,7 +9600,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 101.6 97.282 0)
+			(at 101.6 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9592,10 +9622,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c02cb00-c7e9-425a-aafb-d15fcb2703d6")
+			(uuid "329b77c2-1983-5011-9456-369130145071")
 		)
 		(pin "2"
-			(uuid "bcaf1500-04d4-4528-b5a6-a4651c688523")
+			(uuid "7234bade-9627-5bc2-9734-078069bb010c")
 		)
 		(instances
 			(project "foc-controller"
@@ -10700,36 +10730,5 @@
 				)
 			)
 		)
-	)
-	(hierarchical_label "BAT_LED"
-		(shape output)
-		(at 58.42 127.0 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bb7a3233-f8c5-54a1-af86-7d346a812a19")
-	)
-	(wire
-		(pts
-			(xy 218.44 105.41) (xy 254.0 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f635da5a-e8c5-507c-830a-8dde0eb59c43")
-	)
-	(wire
-		(pts
-			(xy 185.42 128.27) (xy 254.0 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "faad0339-1654-52c4-8263-1e7cede4f6b5")
 	)
 )

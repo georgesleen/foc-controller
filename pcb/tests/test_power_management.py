@@ -10,6 +10,10 @@ import pytest
 
 SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "power-management.kicad_sch"
 
+# Strongest RP2350 pad pull-down at 3.3 V, which every GPIO has in reset.
+PAD_PULL_DOWN_OHMS = 36e3
+AO3400A_VTH_MAX = 1.45
+
 
 @pytest.fixture(scope="session")
 def netlist() -> str:
@@ -90,8 +94,10 @@ def test_usb_5v_laptop_locked_out(ng: kitest.Ngspice, netlist: str) -> None:
 
 
 def test_usb_20v_pd_defaults_off_at_boot(ng: kitest.Ngspice, netlist: str) -> None:
-    # /~_PD_EN_ left Hi-Z -> R19 pulls Q4 gate to 3.3 V -> eFuse held OFF.
-    op = _run_op(ng, netlist, usb_vbus=20.0, pd_dis=None)
+    # MCU in reset: R19 beats the pad's pull-down and turns Q4 on -> eFuse held OFF.
+    pad = f"\nR_PAD /~_PD_EN_ /GND {PAD_PULL_DOWN_OHMS}\n"
+    op = _run_op(ng, netlist + pad, usb_vbus=20.0, pd_dis=None)
+    assert op.node("/~_PD_EN_").volts() > AO3400A_VTH_MAX
     assert op.node("/VBUS").near(0.0, kitest.Tolerance.abs(0.1))
     assert op.node("/PD_PG").near(0.0, kitest.Tolerance.abs(0.2))
 

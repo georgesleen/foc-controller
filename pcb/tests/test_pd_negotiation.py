@@ -30,8 +30,6 @@ def test_cc_rd_pulldowns_present_on_both_orientations(
         netlist
         + "\nR_RP_CC1 /SRC_5V /CC1 56k\n"
         + "R_RP_CC2 /SRC_5V /CC2 10k\n"
-        + "R_PU_SDA /3V3 /I2C.SDA 5.1k\n"
-        + "R_PU_SCL /3V3 /I2C.SCL 5.1k\n"
     )
     op = ng.run_op(
         tb,
@@ -39,11 +37,22 @@ def test_cc_rd_pulldowns_present_on_both_orientations(
             kitest.DcSupply("/GND", 0.0),
             kitest.DcSupply("/VIN", 5.0),
             kitest.DcSupply("/SRC_5V", 5.0),
-            kitest.DcSupply("/3V3", 3.3),
+            kitest.DcSupply("/3.3V", 3.3),
         ],
     )
     assert op.node("/CC1").near(0.417, kitest.Tolerance.abs(0.02))
     assert op.node("/CC2").near(1.689, kitest.Tolerance.abs(0.05))
+
+
+def test_i2c_idles_high_on_the_sheet_pull_ups(ng: kitest.Ngspice, netlist: str) -> None:
+    op = ng.run_op(
+        netlist,
+        [
+            kitest.DcSupply("/GND", 0.0),
+            kitest.DcSupply("/VIN", 5.0),
+            kitest.DcSupply("/3.3V", 3.3),
+        ],
+    )
     assert op.node("/I2C.SDA").near(3.3, kitest.Tolerance.abs(0.05))
     assert op.node("/I2C.SCL").near(3.3, kitest.Tolerance.abs(0.05))
 
@@ -57,6 +66,7 @@ def test_vin_quiescent_draw_at_20v_pd(ng: kitest.Ngspice, netlist: str) -> None:
         [
             kitest.DcSupply("/GND", 0.0),
             kitest.DcSupply("/VBUS_20V", 20.0),
+            kitest.DcSupply("/3.3V", 3.3),
         ],
     )
     assert op.node("/VIN").near(19.90, kitest.Tolerance.abs(0.05))
