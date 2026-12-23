@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import cmath
-import math
 from pathlib import Path
 from typing import Callable
 
@@ -92,33 +90,12 @@ def test_open_loop_bode_stability(
     )
 
     resp = spectra.node("/loop_gain")
-    freqs = resp.frequency()
-    vals = resp.values()
-    gains_db = [20.0 * math.log10(max(abs(v), 1e-18)) for v in vals]
-
     # Low-frequency DC loop gain should be high (> 50 dB at 10 Hz).
     assert resp.gain_db_at(10.0) > 50.0, f"low-freq gain too low: {resp.gain_db_at(10.0):.1f} dB"
 
-    # Find 0 dB unity-gain crossover frequency via log-linear interpolation.
-    fc = None
-    pm_deg = None
-    for i in range(len(freqs) - 1):
-        if gains_db[i] >= 0.0 >= gains_db[i + 1]:
-            frac = gains_db[i] / (gains_db[i] - gains_db[i + 1])
-            fc = freqs[i] * ((freqs[i + 1] / freqs[i]) ** frac)
-            p0 = math.degrees(cmath.phase(vals[i]))
-            p1 = math.degrees(cmath.phase(vals[i + 1]))
-            # Unwrap small step across -180/+180 if needed.
-            if p1 - p0 > 180.0:
-                p1 -= 360.0
-            elif p1 - p0 < -180.0:
-                p1 += 360.0
-            phase_at_fc = p0 + frac * (p1 - p0)
-            pm_deg = 180.0 + phase_at_fc
-            break
-
+    margin = resp.has_phase_margin(55.0)
     cap = spectra.capture("5v_buck_bode")
-    cap.show("/LOOP_GAIN")
+    cap.expect("/LOOP_GAIN", margin)
     save_capture(cap, "5v_buck_bode")
 
     # Native 2D s-plane pole-zero extraction + closed-loop stability check.
@@ -129,10 +106,11 @@ def test_open_loop_bode_stability(
     save_capture(pz_cap, "5v_buck_pz")
 
     assert stable_check, str(stable_check)
-    assert fc is not None and pm_deg is not None, "loop gain never crossed 0 dB"
-    # Crossover comfortably below f_sw/10 (~76 kHz) with generous phase margin.
-    assert 15e3 <= fc <= 60e3, f"crossover f_c={fc/1e3:.1f} kHz outside 15..60 kHz"
-    assert pm_deg >= 55.0, f"phase margin {pm_deg:.1f} deg < 55 deg (f_c={fc/1e3:.1f} kHz)"
+    assert margin, str(margin)
+
+    # Crossover comfortably below f_sw/10 (~76 kHz).
+    crossover = resp.crossover()
+    assert 15e3 <= crossover <= 60e3, f"crossover at {crossover / 1e3:.1f} kHz"
 
 
 def test_transient_load_step(
