@@ -164,7 +164,7 @@ def test_battery_startup_transient(
     )
     overshoot_check = tr.node("/VBUS").overshoot_within(16.8, kitest.Tolerance.abs(0.5))
     cap = tr.capture("battery_4s_startup")
-    cap.show("/VBAT", "Net-_Q2-G_")
+    cap.show("/VBAT", "/BAT_GATE")
     cap.expect("/VBUS", vbus_check)
     cap.expect("/VBUS", overshoot_check)
     save_capture(cap, "battery_4s_startup")
@@ -199,7 +199,7 @@ def test_usb_pd_startup_transient(
         3.3, kitest.Tolerance.percent(5.0), window=10e-3
     )
     cap = tr.capture("usb_pd_20v_startup")
-    cap.show("/USB_VBUS", "Net-_U3-DVDT_")
+    cap.show("/USB_VBUS", "/EFUSE_DVDT")
     cap.expect("/VBUS", vbus_check)
     cap.expect("/PD_PG", pg_check)
     save_capture(cap, "usb_pd_20v_startup")

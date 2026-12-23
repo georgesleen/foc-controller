@@ -6882,6 +6882,36 @@
 		)
 		(uuid "fe849c99-6a5c-58be-bd96-1fcf977d2582")
 	)
+	(label "VREG_AVDD"
+		(at 165.1 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8abbd264-e191-55d2-823e-0dcc4f6388db")
+	)
+	(label "XIN"
+		(at 121.92 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60cc0f69-db00-59d9-a20b-e70f8c15abf9")
+	)
+	(label "XOUT"
+		(at 138.43 111.76 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4995057e-7c79-5bb2-8a77-e0c1f76b110d")
+	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 132.08 196.85 0)

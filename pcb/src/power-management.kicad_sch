@@ -6500,6 +6500,26 @@
 		)
 		(uuid "f6084208-d70d-4db9-ad6c-8388e8730de7")
 	)
+	(label "BAT_GATE"
+		(at 162.56 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0290cba4-3fc2-5603-8abe-dbbadf060703")
+	)
+	(label "EFUSE_DVDT"
+		(at 175.26 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2900278c-cd1f-5bbd-a955-1c95415284e7")
+	)
 	(symbol
 		(lib_id "GS_Transistors:MOSFET_N-Ch_30V_5.7A_26.5mR_1.45Vth")
 		(at 124.46 87.63 0)

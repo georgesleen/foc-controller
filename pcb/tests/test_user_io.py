@@ -58,7 +58,7 @@ PORT_PINS = {
     "/COMMS.MOSI": "J10-Pin_5",
 }
 # RC header pin 2.
-RC_POWER_PIN = "Net-_J11-Pin_2_"
+RC_POWER_PIN = "/RC_VCC"
 # A typical RC BEC output, set above the board's 5 V.
 EXTERNAL_BEC = 6.0
 # Highest current through an open jumper or a dark LED that still counts as none.
@@ -113,7 +113,7 @@ RGB_LED_VDD_MIN = 3.5
 RGB_LED_VDD_MAX = 5.5
 RGB_LED_VIH = 0.5
 RGB_LED_VIL = 0.25
-RGB_LED_DIN = "Net-_D16-DIN_"
+RGB_LED_DIN = "/RGB_DIN"
 
 
 @pytest.mark.parametrize("vlogic", VLOGIC_LIMITS)
@@ -131,11 +131,11 @@ def test_the_rgb_led_is_supplied_and_driven_inside_its_limits(
 # Each indicator: its signal, the voltage that lights it, and its series resistor
 # with the net on the resistor's far side from the supply or signal.
 INDICATORS = {
-    "D2 battery at 4S full": ("/BAT_LED", 16.2, "Net-_D2-K_", 0.0, 51e3),
-    "D2 battery at 4S empty": ("/BAT_LED", 11.4, "Net-_D2-K_", 0.0, 51e3),
-    "D14 OCP tripped": ("/OCP_LED", 3.3, "Net-_D14-A_", 3.3, 5.1e3),
-    "D3 USB-PD fault": ("/~_PD_FAULT_", 0.0, "Net-_D3-A_", 3.3, 5.1e3),
-    "D4 USB-PD power good": ("/PD_PG", 3.3, "Net-_D4-A_", 3.3, 5.1e3),
+    "D2 battery at 4S full": ("/BAT_LED", 16.2, "/BAT_LED_K", 0.0, 51e3),
+    "D2 battery at 4S empty": ("/BAT_LED", 11.4, "/BAT_LED_K", 0.0, 51e3),
+    "D14 OCP tripped": ("/OCP_LED", 3.3, "/OCP_LED_A", 3.3, 5.1e3),
+    "D3 USB-PD fault": ("/~_PD_FAULT_", 0.0, "/PD_FAULT_LED_A", 3.3, 5.1e3),
+    "D4 USB-PD power good": ("/PD_PG", 3.3, "/PD_PG_LED_A", 3.3, 5.1e3),
 }
 
 
@@ -168,7 +168,7 @@ def test_jp3_selects_the_encoder_supply(
 ) -> None:
     positions = {"JP3": position} if position else None
     point = op(ng, netlist(design, positions))
-    assert point.node("Net-_J9-Pin_1_").near(volts, kitest.Tolerance.abs(0.01))
+    assert point.node("/ENC_VCC").near(volts, kitest.Tolerance.abs(0.01))
 
 
 @pytest.mark.parametrize("node", ["/QWIIC_I2C1.SDA", "/QWIIC_I2C1.SCL"])

@@ -8095,6 +8095,96 @@
 		)
 		(uuid "f40fe075-b866-4c70-ae36-1e3e9f80c663")
 	)
+	(label "GATE_HA"
+		(at 246.38 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9402e617-314e-5a29-9b04-2485af45fb0e")
+	)
+	(label "GATE_HB"
+		(at 306.07 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f7b6b30-998e-5184-87e2-641c94a7ede3")
+	)
+	(label "GATE_HC"
+		(at 365.76 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba0bd48d-926e-50bf-9a34-42590fe894da")
+	)
+	(label "GATE_LA"
+		(at 246.38 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4346c66d-6538-5ecf-9c19-d7f830cc2be3")
+	)
+	(label "GATE_LB"
+		(at 306.07 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50fba814-a5de-507c-9091-704b26daea28")
+	)
+	(label "GATE_LC"
+		(at 365.76 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85f8eba7-34f4-519d-b500-af7b0dd6d618")
+	)
+	(label "BSTA"
+		(at 299.72 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24376a45-09d0-539c-ae65-f6e1ca6fd072")
+	)
+	(label "BSTB"
+		(at 299.72 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf715638-fd7b-53dd-8084-22ec2ec8dcdc")
+	)
+	(label "BSTC"
+		(at 299.72 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2005add9-4c01-5468-9d84-05d6456ff698")
+	)
 	(symbol
 		(lib_id "GS_Capacitor_0603:C_0603_470nF")
 		(at 300.99 90.17 0)

@@ -24,9 +24,9 @@ DVDD = 1.1
 # RP2350 digital input high threshold on a 3.3 V IOVDD.
 VIH = 2.0
 CRYSTAL_HZ = 12e6
-VREG_AVDD = "Net-_U25-VREG_AVDD_"
-XIN = "Net-_U25-XIN_"
-XOUT = "Net-_U25-XOUT_"
+VREG_AVDD = "/VREG_AVDD"
+XIN = "/XIN"
+XOUT = "/XOUT"
 
 
 @pytest.fixture(scope="module")

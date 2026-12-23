@@ -191,7 +191,7 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
     # Differential probe sources make V_GS_HA and V_BST_A directly inspectable in scope.
     probes = """
 E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
-E_VBST_A /vbst_a /GND Net-_U14-BSTA_ /PHASE_A 1.0
+E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
 """
     period = 1.0 / 30e3  # 33.333 us
     half = period / 2.0

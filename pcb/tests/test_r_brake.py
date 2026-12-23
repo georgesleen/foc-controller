@@ -107,7 +107,7 @@ def test_hysteresis_thresholds_transient(
     ]
     cap = tr.capture("r_brake_hysteresis")
     # The comparator's input and its reference, then the switch node.
-    cap.show("/VIN", "Net-_U1-IN+_", "/2.5V_REF", "/BRAKE_SW")
+    cap.show("/VIN", "/VIN_DIV", "/2.5V_REF", "/BRAKE_SW")
     for check in checks:
         cap.expect("/BRAKE_SENSE", check)
     save_capture(cap, "r_brake_hysteresis")

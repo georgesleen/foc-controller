@@ -4373,6 +4373,16 @@
 		)
 		(uuid "f1a6d82d-b58d-4f78-9930-364814277341")
 	)
+	(label "VIN_DIV"
+		(at 41.91 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df304162-acb2-555c-83c6-495ab297154c")
+	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 88.9 43.18 0)

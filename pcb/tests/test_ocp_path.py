@@ -43,12 +43,12 @@ GATE_OFF_VOLTS = 1.0
 
 # The gate net of each FET, by side and phase.
 GATE_NETS = {
-    ("HIGH", "A"): "Net-_D12-A_",
-    ("HIGH", "B"): "Net-_D8-A_",
-    ("HIGH", "C"): "Net-_D10-A_",
-    ("LOW", "A"): "Net-_D13-A_",
-    ("LOW", "B"): "Net-_D9-A_",
-    ("LOW", "C"): "Net-_D11-A_",
+    ("HIGH", "A"): "/Phase_Drives/GATE_HA",
+    ("HIGH", "B"): "/Phase_Drives/GATE_HB",
+    ("HIGH", "C"): "/Phase_Drives/GATE_HC",
+    ("LOW", "A"): "/Phase_Drives/GATE_LA",
+    ("LOW", "B"): "/Phase_Drives/GATE_LB",
+    ("LOW", "C"): "/Phase_Drives/GATE_LC",
 }
 # Gate-source voltage of each FET, referred to ground.
 GATE_PROBES = "\n".join(

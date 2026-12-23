@@ -6882,6 +6882,86 @@
 			(embedded_fonts no)
 		)
 	)
+	(label "BAT_LED_K"
+		(at 172.72 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9237560b-6d3d-59d7-9e3f-71ffbd7e2bd8")
+	)
+	(label "OCP_LED_A"
+		(at 200.66 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1d81263-ad08-550a-b8f1-0a2536877c9e")
+	)
+	(label "PD_FAULT_LED_A"
+		(at 228.6 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80950134-9d87-5d77-9026-6fb8179f1b11")
+	)
+	(label "PD_PG_LED_A"
+		(at 256.54 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4afaf1f-bc92-509b-b06a-aae0d951e1c8")
+	)
+	(label "RGB_DIN"
+		(at 318.77 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2192bb16-8642-5a4e-9d20-2793aba4e125")
+	)
+	(label "ENC_VCC"
+		(at 257.81 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "634155a0-1076-5c15-bc13-626f287cc05d")
+	)
+	(label "RC_VCC"
+		(at 60.96 213.36 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f80c996-180a-51e2-a999-99fb32246f42")
+	)
+	(wire
+		(pts
+			(xy 317.5 55.88) (xy 327.66 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9c912f-7475-53ea-8df3-3e46a9da71b0")
+	)
 	(symbol
 		(lib_id "GS_Connectors:ZX-SH1.0-3PWT")
 		(at 99.06 40.64 0)
@@ -9110,7 +9190,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_33R")
-		(at 323.85 55.88 90)
+		(at 313.69 55.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9120,7 +9200,7 @@
 		(dnp no)
 		(uuid "8b83586c-1383-536a-b53f-339fefa274d4")
 		(property "Reference" "R92"
-			(at 323.85 50.8 90)
+			(at 313.69 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9130,7 +9210,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 323.85 53.34 90)
+			(at 313.69 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9140,7 +9220,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9151,7 +9231,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25105"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9162,7 +9242,7 @@
 			)
 		)
 		(property "Description" "33R 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9173,7 +9253,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9184,7 +9264,7 @@
 			)
 		)
 		(property "MPN" "0402WGF330JTCE"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9195,7 +9275,7 @@
 			)
 		)
 		(property "LCSC ID" "C25105"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9206,7 +9286,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9217,7 +9297,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 323.85 55.88 0)
+			(at 313.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9244,7 +9324,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 55.88) (xy 314.96 55.88)
+			(xy 309.88 55.88) (xy 304.8 55.88)
 		)
 		(stroke
 			(width 0)
@@ -9254,7 +9334,7 @@
 	)
 	(hierarchical_label "RGB_LED"
 		(shape input)
-		(at 314.96 55.88 180)
+		(at 304.8 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
