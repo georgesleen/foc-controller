@@ -12,8 +12,12 @@ SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "5V_buck.kicad_sch"
 
 
 @pytest.fixture(scope="session")
-def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+def design() -> kitest.Design:
+    return kitest.export_design(str(SCHEMATIC))
+
+
+@pytest.fixture(scope="session")
+def netlist(design: kitest.Design) -> str:
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
@@ -46,13 +50,9 @@ def test_dc_regulation_across_line_and_load(
     assert op.node("/VSENSE").near(0.800, kitest.Tolerance.percent(1.0))
 
 
-def test_ss_pin_grounded_disables_output(ng: kitest.Ngspice, netlist: str) -> None:
+def test_ss_pin_grounded_disables_output(ng: kitest.Ngspice, design: kitest.Design) -> None:
     # Regression guard: pulling SS/TR to GND clamps internal V_REF to 0 V.
-    assert "unconnected-_U10-SS/TR-Pad4_" in netlist
-    tb = (
-        netlist.replace("unconnected-_U10-SS/TR-Pad4_", "/GND")
-        + "\nR_LOAD /5V /GND 50\n"
-    )
+    tb = design.netlist(connections={"U10.4": "/GND"}).text() + "\nR_LOAD /5V /GND 50\n"
     op = ng.run_op(
         tb,
         [
@@ -65,44 +65,33 @@ def test_ss_pin_grounded_disables_output(ng: kitest.Ngspice, netlist: str) -> No
 
 def test_open_loop_bode_stability(
     ng: kitest.Ngspice,
-    netlist: str,
+    design: kitest.Design,
     save_capture: Callable[[kitest.Capture, str], None],
 ) -> None:
-    # Break the feedback loop at AC only (1 kH / 1 kF Middlebrook injection)
-    # so DC stays closed-loop at 5.035 V while AC measures open-loop T(jw).
-    assert "R34 /5V /VSENSE 2.7e4" in netlist
-    tb = (
-        netlist.replace("R34 /5V /VSENSE 2.7e4", "R34 fb_top /VSENSE 2.7e4")
-        + "\n"
-        + "L_LOOP /5V fb_top 1e3\n"
-        + "C_INJ fb_inj fb_top 1e3\n"
-        + "R_LOAD /5V /GND 10\n"  # 0.5 A nominal load
-        + "E_LOOP /loop_gain /GND /GND /5V 1.0\n"  # T(jw) = -V(/5V) / V(fb_top)
-    )
-    spectra = ng.run_ac(
-        tb,
-        [
-            kitest.AcSupply("/GND").bias(0.0).magnitude(0.0),
-            kitest.AcSupply("/VIN").bias(16.8).magnitude(0.0),
-            kitest.AcSupply("fb_inj").bias(0.0).magnitude(1.0),
-        ],
+    # The loop is cut between the output and the top of the feedback divider.
+    tb = design.netlist(connections={"R34.1": "fb_top"}).text()
+    spectra = ng.run_loop_gain(
+        tb + "\nR_LOAD /5V /GND 10\n",  # 0.5 A nominal load
+        [kitest.DcSupply("/GND", 0.0), kitest.DcSupply("/VIN", 16.8)],
         kitest.Ac(kitest.Sweep.Dec, points=40, fstart=10.0, fstop=1e6),
+        output="/5V",
+        input="fb_top",
     )
 
-    resp = spectra.node("/loop_gain")
+    resp = spectra.node("loop_gain")
     # Low-frequency DC loop gain should be high (> 50 dB at 10 Hz).
     assert resp.gain_db_at(10.0) > 50.0, f"low-freq gain too low: {resp.gain_db_at(10.0):.1f} dB"
 
     margin = resp.has_phase_margin(55.0)
     cap = spectra.capture("5v_buck_bode")
-    cap.expect("/LOOP_GAIN", margin)
+    cap.expect("loop_gain", margin)
     save_capture(cap, "5v_buck_bode")
 
     # Native 2D s-plane pole-zero extraction + closed-loop stability check.
     pz = resp.pole_zero()
     stable_check = pz.is_stable(min_damping=0.7)
     pz_cap = pz.capture("5v_buck_pz")
-    pz_cap.expect("/loop_gain", stable_check)
+    pz_cap.expect("loop_gain", stable_check)
     save_capture(pz_cap, "5v_buck_pz")
 
     assert stable_check, str(stable_check)

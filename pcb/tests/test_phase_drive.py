@@ -43,8 +43,12 @@ R_MN motor_n /GND 1meg
 
 
 @pytest.fixture(scope="session")
-def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+def design() -> kitest.Design:
+    return kitest.export_design(str(SCHEMATIC))
+
+
+@pytest.fixture(scope="session")
+def netlist(design: kitest.Design) -> str:
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
@@ -122,9 +126,9 @@ def test_boot_safe_default_off_when_mcu_pwm_en_floats(
         assert op.node(gated).near(0.0, kitest.Tolerance.abs(0.05))
     for gate in ("/GLA", "/GLB", "/GLC"):
         assert op.node(gate).near(0.0, kitest.Tolerance.abs(0.1))
-    assert abs(op.node("/GHA").volts() - op.node("/PHASE_A").volts()) < 0.1
-    assert abs(op.node("/GHB").volts() - op.node("/PHASE_B").volts()) < 0.1
-    assert abs(op.node("/GHC").volts() - op.node("/PHASE_C").volts()) < 0.1
+    assert abs(op.between("/GHA", "/PHASE_A").volts()) < 0.1
+    assert abs(op.between("/GHB", "/PHASE_B").volts()) < 0.1
+    assert abs(op.between("/GHC", "/PHASE_C").volts()) < 0.1
 
 
 def test_shoot_through_interlock_forces_both_gates_off(
@@ -152,7 +156,7 @@ def test_shoot_through_interlock_forces_both_gates_off(
     assert op.node("/PRO.LOW_A").near(3.3, kitest.Tolerance.abs(0.1))
     # Confirm DRV8300 interlock forced both phase-A FETs OFF (while phase B LS stays ON).
     assert op.node("/GLA").near(0.0, kitest.Tolerance.abs(0.1))
-    assert abs(op.node("/GHA").volts() - op.node("/PHASE_A").volts()) < 0.1
+    assert abs(op.between("/GHA", "/PHASE_A").volts()) < 0.1
     assert op.node("/GLB").near(11.1, kitest.Tolerance.abs(0.3))
 
 
@@ -188,11 +192,6 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
 ) -> None:
     # 30 kHz complementary PWM on all 3 phases (120 deg staggered, 0 ns input dead-time
     # so we directly verify DRV8300's built-in ~215 ns hardware dead-time).
-    # Differential probe sources make V_GS_HA and V_BST_A directly inspectable in scope.
-    probes = """
-E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
-E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
-"""
     period = 1.0 / 30e3  # 33.333 us
     half = period / 2.0
     t_edge = 5e-9
@@ -261,7 +260,7 @@ E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
     ]
 
     tr = ng.run_tran(
-        netlist + MOTOR_LOAD + probes,
+        netlist + MOTOR_LOAD,
         sources,
         kitest.Tran(step=50e-9, stop=4.0 * period),
     )
@@ -274,11 +273,11 @@ E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
     t_cycle = 2.0 * period
     t_end = 3.0 * period
     times = tr.node("/PHASE_A").time()
-    vgs_ha = tr.node("/vgs_ha").values()
+    vgs_ha = tr.between("/GHA", "/PHASE_A")
     vgs_la = tr.node("/GLA").values()
 
     # Bootstrap voltage stays healthy throughout switching.
-    bootstrap = tr.node("/vbst_a").stays_above(9.5, start=t_cycle, end=t_end)
+    bootstrap = tr.between("/BSTA", "/PHASE_A").stays_above(9.5, start=t_cycle, end=t_end)
 
     # All 3 phases swing rail-to-rail (0 V .. 16.8 V).
     for phase in ("/PHASE_A", "/PHASE_B", "/PHASE_C"):
@@ -289,7 +288,7 @@ E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
     # Zero shoot-through overlap: high-side and low-side V_GS never both > 2.0 V.
     overlap = [
         t
-        for t, vh, vl in zip(times, vgs_ha, vgs_la)
+        for t, vh, vl in zip(times, vgs_ha.values(), vgs_la)
         if t >= t_cycle and vh > 2.0 and vl > 2.0
     ]
     assert overlap == [], f"HS/LS V_GS overlap detected at t={overlap[0]*1e6:.3f} us"
@@ -298,14 +297,16 @@ E_VBST_A /vbst_a /GND /BSTA /PHASE_A 1.0
     # At t = 2.5*T: LOW_A falls -> GLA falls, then GHA rises after t_DEAD.
     # At t = 3.0*T: HIGH_A falls -> GHA falls, then GLA rises after t_DEAD.
     t_la_off = tr.node("/GLA").falls_through(2.0, start=2.5 * period)
-    t_ha_on = tr.node("/vgs_ha").rises_through(2.0, start=t_la_off)
+    t_ha_on = vgs_ha.rises_through(2.0, start=t_la_off)
     dt_lh = t_ha_on - t_la_off
 
-    t_ha_off = tr.node("/vgs_ha").falls_through(2.0, start=3.0 * period)
+    t_ha_off = vgs_ha.falls_through(2.0, start=3.0 * period)
     t_la_on = tr.node("/GLA").rises_through(2.0, start=t_ha_off)
     dt_hl = t_la_on - t_ha_off
 
     cap = tr.capture("phase_drive_switching")
+    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
+    cap.add_between("/vbst_a", "/BSTA", "/PHASE_A")
     cap.show("/MCU_PHASE_PWM.HIGH_A", "/MCU_PHASE_PWM.LOW_A", "/vgs_ha", "/GLA", "/PHASE_A")
     cap.expect("/vbst_a", bootstrap)
     cap.expect("/GVDD", gvdd_lo)
@@ -326,9 +327,6 @@ def test_ocp_fault_shuts_off_all_gates_under_300ns(
 ) -> None:
     # Pre-charge bootstrap during [0, 30 us] with LOW_A=1, turn HIGH_A ON at 30 us,
     # then assert hardware ~OCP_FAULT (3.3 V -> 0.0 V) at t_fault = 45 us.
-    probes = """
-E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
-"""
     t_fault = 45e-6
     sources = [
         kitest.TranSource.dc("/GND", 0.0),
@@ -354,14 +352,15 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
     ]
 
     tr = ng.run_tran(
-        netlist + MOTOR_LOAD + probes,
+        netlist + MOTOR_LOAD,
         sources,
         kitest.Tran(step=10e-9, stop=50e-6),
     )
 
+    vgs_ha = tr.between("/GHA", "/PHASE_A")
     t_trip = tr.node("/~_OCP_FAULT_").falls_through(1.65, start=t_fault - 1e-6)
     t_buf_off = tr.node("/PRO.HIGH_A").falls_through(0.8, start=t_trip)
-    t_hs_off = tr.node("/vgs_ha").falls_through(1.0, start=t_trip)
+    t_hs_off = vgs_ha.falls_through(1.0, start=t_trip)
     t_ls_off = tr.node("/GLB").falls_through(1.0, start=t_trip)
 
     buf_delay = t_buf_off - t_trip
@@ -370,10 +369,11 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
 
     # Keep-out fail boxes after shutoff window: GATE_EN and V_GS_HA must stay OFF.
     gate_en_off = tr.node("/GATE_EN").stays_below(0.2, start=t_fault + 50e-9)
-    hs_stays_off = tr.node("/vgs_ha").stays_below(0.5, start=t_fault + 300e-9)
+    hs_stays_off = vgs_ha.stays_below(0.5, start=t_fault + 300e-9)
     ls_stays_off = tr.node("/GLB").stays_below(0.5, start=t_fault + 300e-9)
 
     cap = tr.capture("phase_drive_ocp_shutoff")
+    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
     cap.show("/~_OCP_FAULT_", "/MCU_PHASE_PWM.HIGH_A", "/PRO.HIGH_A")
     cap.expect("/GATE_EN", gate_en_off)
     cap.expect("/vgs_ha", hs_stays_off)
@@ -390,8 +390,8 @@ E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1.0
 
 # Inductance of the loop from the bus capacitors through one half-bridge, for a compact layout.
 BUS_LOOP_HENRIES = 5e-9
-# The phase A parts that connect to the bus at the high-side FET.
-BUS_LOOP_PARTS = ("XQ9 ", "R110 ")
+# The phase A pins that connect to the bus at the high-side FET.
+BUS_LOOP_PINS = ("Q9.5", "R110.1")
 RATED_PEAK_AMPS = 30.0
 # 80 % of the 40 V drain-source rating.
 VDS_LIMIT = 32.0
@@ -400,20 +400,14 @@ VDS_LIMIT = 32.0
 @pytest.mark.parametrize("vbus", [16.8, 21.0], ids=["4S", "5S"])
 def test_fets_stay_below_their_voltage_rating_at_rated_current(
     ng: kitest.Ngspice,
-    netlist: str,
+    design: kitest.Design,
     save_capture: Callable[[kitest.Capture, str], None],
     vbus: float,
 ) -> None:
-    lines = [
-        line.replace("/VBUS", "bus_a") if line.startswith(BUS_LOOP_PARTS) else line
-        for line in netlist.splitlines()
-    ]
+    netlist = design.netlist(connections={pin: "bus_a" for pin in BUS_LOOP_PINS}).text()
     testbench = f"""
 L_LOOP /VBUS bus_a {BUS_LOOP_HENRIES}
 I_LOAD /PHASE_A /GND DC {RATED_PEAK_AMPS}
-E_LOW /vds_low_a /GND xq12.d_int xq12.s_int 1
-E_HIGH /vds_high_a /GND xq9.d_int xq9.s_int 1
-E_VGS_HA /vgs_ha /GND /GHA /PHASE_A 1
 V_LA /MCU_PHASE_PWM.LOW_A /GND PWL(0 3.3 1u 3.3 1.005u 0 1 0)
 V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
 .options method=gear reltol=1e-4
@@ -423,7 +417,7 @@ V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
     levels |= {f"/MCU_PHASE_PWM.HIGH_{phase}": 0.0 for phase in "BC"}
     levels |= {f"/MCU_PHASE_PWM.LOW_{phase}": 3.3 for phase in "BC"}
     tr = ng.run_tran(
-        "\n".join(lines) + testbench,
+        netlist + testbench,
         [kitest.TranSource.dc(node, volts) for node, volts in levels.items()],
         kitest.Tran(step=0.5e-9, stop=4e-6),
     )
@@ -431,10 +425,14 @@ V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
     rise = tr.node("/PHASE_A").rises_through(vbus / 2, start=1e-6)
     tr.node("/PHASE_A").falls_through(vbus / 2, start=3e-6)
 
-    low = tr.node("/vds_low_a").stays_below(VDS_LIMIT)
-    high = tr.node("/vds_high_a").stays_below(VDS_LIMIT)
+    # Drain to source inside each package.
+    low = tr.between("xq12.d_int", "xq12.s_int").stays_below(VDS_LIMIT)
+    high = tr.between("xq9.d_int", "xq9.s_int").stays_below(VDS_LIMIT)
     name = f"phase_drive_overshoot_{vbus:.0f}v"
     cap = tr.capture(name)
+    cap.add_between("/vds_low_a", "xq12.d_int", "xq12.s_int")
+    cap.add_between("/vds_high_a", "xq9.d_int", "xq9.s_int")
+    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
     cap.show("/MCU_PHASE_PWM.HIGH_A", "/vgs_ha", "/PHASE_A")
     cap.expect("/vds_low_a", low)
     cap.expect("/vds_high_a", high)

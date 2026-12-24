@@ -50,12 +50,11 @@ GATE_NETS = {
     ("LOW", "B"): "/Phase_Drives/GATE_LB",
     ("LOW", "C"): "/Phase_Drives/GATE_LC",
 }
-# Gate-source voltage of each FET, referred to ground.
-GATE_PROBES = "\n".join(
-    f"E_{side}_{phase} /vgs_{side}_{phase} /GND {net} "
-    + (f"/Phase_Drives/PHASE_{phase} 1.0" if side == "HIGH" else "/GND 1.0")
-    for (side, phase), net in GATE_NETS.items()
-)
+# The gate and source net of each FET, by the name of its gate-source voltage.
+GATE_DRIVES = {
+    f"/vgs_{side}_{phase}": (gate, f"/Phase_Drives/PHASE_{phase}" if side == "HIGH" else "/GND")
+    for (side, phase), gate in GATE_NETS.items()
+}
 SWITCHING_OPTIONS = ".options method=gear reltol=1e-3 abstol=1e-10 vntol=1e-5"
 # Clears the latch, which can start in either state.
 ARM_LATCH = "V_RESET /OCP_RESET /GND PWL(0 0 0.5u 0 0.505u 3.3 1u 3.3 1.005u 0 1 0)"
@@ -115,7 +114,6 @@ H_FAULT /fault_amps /GND V_FAULT {sign}
 {ARM_LATCH}
 V_ON /MCU_PHASE_PWM.{side}_{phase} /GND PWL(0 0 {turn_on} 0 {turn_on + 5e-9} 3.3 1 3.3)
 V_OFF /MCU_PHASE_PWM.{other_side}_{phase} /GND PWL(0 {other_volts} 1.5u {other_volts} 1.505u 0 1 0)
-{GATE_PROBES}
 {SWITCHING_OPTIONS}
 """
     idle = {f"/MCU_PHASE_PWM.{s}_{p}": 0.0 for s, p in GATE_NETS if p != phase}
@@ -126,14 +124,15 @@ V_OFF /MCU_PHASE_PWM.{other_side}_{phase} /GND PWL(0 {other_volts} 1.5u {other_v
     )
     amps = tr.node("/fault_amps")
     over = amps.rises_through(NOMINAL_TRIP_AMPS, start=turn_on)
-    off = tr.node(f"/vgs_{side}_{phase}").falls_through(GATE_OFF_VOLTS, start=over)
+    off = tr.between(*GATE_DRIVES[f"/vgs_{side}_{phase}"]).falls_through(GATE_OFF_VOLTS, start=over)
 
     checks = {"/~_OCP_FAULT_": tr.node("/~_OCP_FAULT_").stays_above(3.0, start=ARMED, end=over)}
-    for s, p in GATE_NETS:
-        gate = f"/vgs_{s}_{p}"
-        checks[gate] = tr.node(gate).stays_below(GATE_OFF_VOLTS, start=over + SHUTOFF_LIMIT)
+    for drive, nets in GATE_DRIVES.items():
+        checks[drive] = tr.between(*nets).stays_below(GATE_OFF_VOLTS, start=over + SHUTOFF_LIMIT)
     name = f"ocp_path_{side.lower()}_{phase.lower()}"
     cap = tr.capture(name)
+    for drive, nets in GATE_DRIVES.items():
+        cap.add_between(drive, *nets)
     cap.show(
         "/OCP_RESET",
         f"/MCU_PHASE_PWM.{side}_{phase}",

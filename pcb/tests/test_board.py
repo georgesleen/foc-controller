@@ -69,5 +69,4 @@ def test_the_board_is_safe_while_the_mcu_is_in_reset(
     for node in ["/MCU_PWM_EN", "/BRAKE_FORCE", "/OCP_TEST_HI"]:
         assert point.node(node).volts() < LOGIC_LOW_MAX, node
     assert point.node("/~_PD_EN_").volts() > AO3400A_VTH_MAX
-    differential = point.node("/CAN.H").volts() - point.node("/CAN.L").volts()
-    assert abs(differential) < CAN_RECESSIVE_MAX
+    assert abs(point.between("/CAN.H", "/CAN.L").volts()) < CAN_RECESSIVE_MAX

@@ -171,7 +171,7 @@ def can_bus(ng: kitest.Ngspice, design: kitest.Design, tx: float) -> kitest.Oper
 
 
 def differential(point: kitest.OperatingPoint) -> float:
-    return point.node("/CAN.H").volts() - point.node("/CAN.L").volts()
+    return point.between("/CAN.H", "/CAN.L").volts()
 
 
 def test_a_dominant_bit_loops_back_to_can_rx(ng: kitest.Ngspice, design: kitest.Design) -> None:
