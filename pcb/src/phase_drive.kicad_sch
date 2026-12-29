@@ -9641,7 +9641,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 360.68 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9856,7 +9856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 360.68 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13851,7 +13851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 360.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -16278,7 +16278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 360.68 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17059,7 +17059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 360.68 127 0)
 			(hide yes)
 			(show_name no)

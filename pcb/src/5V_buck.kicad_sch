@@ -6363,7 +6363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(property "Footprint" "GS_Virtual:NetTie-2_SMD_Pad0.5mm"
 			(at 77.47 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6467,7 +6467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 185.42 30.48 0)
 			(hide yes)
 			(show_name no)

@@ -908,7 +908,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+			(property "Footprint" "GS_Connectors:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2191,7 +2191,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
+			(property "Footprint" "GS_SOT:SOT-666"
 				(at 1.016 -6.731 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8425,7 +8425,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+		(property "Footprint" "GS_Virtual:MountingHole_3.2mm_M3_Pad"
 			(at 121.92 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -8504,7 +8504,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 231.14 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -8875,7 +8875,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 193.04 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -9839,7 +9839,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
+		(property "Footprint" "GS_SOT:SOT-666"
 			(at 91.186 119.761 0)
 			(hide yes)
 			(show_name no)
@@ -10870,7 +10870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 193.04 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -11105,7 +11105,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 193.04 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -11262,7 +11262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 193.04 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -11862,7 +11862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+		(property "Footprint" "GS_Virtual:MountingHole_3.2mm_M3_Pad"
 			(at 71.12 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -12016,7 +12016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+		(property "Footprint" "GS_Virtual:MountingHole_3.2mm_M3_Pad"
 			(at 96.52 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -12738,7 +12738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 231.14 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -13281,7 +13281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 231.14 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -13574,7 +13574,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 231.14 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -14123,7 +14123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+		(property "Footprint" "GS_Virtual:MountingHole_3.2mm_M3_Pad"
 			(at 45.72 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -14960,7 +14960,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "GS_Connectors:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 44.45 113.03 0)
 			(hide yes)
 			(show_name no)

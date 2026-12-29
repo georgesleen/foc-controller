@@ -3199,7 +3199,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+			(property "Footprint" "GS_Oscillators:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9749,7 +9749,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "GS_Oscillators:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 123.19 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10884,7 +10884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 60.96 86.36 0)
 			(hide yes)
 			(show_name no)

@@ -4807,7 +4807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 60.96 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8420,7 +8420,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
 			(at 60.96 180.34 0)
 			(hide yes)
 			(show_name no)
