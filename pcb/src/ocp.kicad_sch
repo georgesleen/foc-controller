@@ -4572,6 +4572,99 @@
 		)
 		(uuid "fe71acc0-5d66-561a-ac3c-6e4ff8871808")
 	)
+	(wire
+		(pts
+			(xy 215.9 134.62) (xy 231.14 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7d84451-eb8f-562d-ac58-9e4daff17a53")
+	)
+	(hierarchical_label "V_HI"
+		(shape bidirectional)
+		(at 231.14 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "97f64a9f-408e-50b7-8cc1-6fcd4f1d958c")
+	)
+	(label "V_HI"
+		(at 215.9 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bfc4e1e-0b1a-5473-9ce7-8e4c6cb494fe")
+	)
+	(wire
+		(pts
+			(xy 215.9 139.7) (xy 231.14 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3fbea19-7e52-57de-b993-6dee2077d6fb")
+	)
+	(hierarchical_label "V_LO"
+		(shape bidirectional)
+		(at 231.14 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fb6b041-4ce9-5826-ac69-b9ebf33fe24b")
+	)
+	(label "V_LO"
+		(at 215.9 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28f52a7d-b1aa-5d3d-8fc6-fc619808e7b9")
+	)
+	(wire
+		(pts
+			(xy 215.9 144.78) (xy 231.14 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cc7a559-2a9d-5114-a82b-e862064cfa77")
+	)
+	(hierarchical_label "~{COMP_TRIP}"
+		(shape output)
+		(at 231.14 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a813a163-00c8-5d53-bd30-89fb8a86ee9b")
+	)
+	(label "~{COMP_TRIP}"
+		(at 215.9 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65af82f3-fa5d-5bce-a878-898cd6948d66")
+	)
 	(symbol
 		(lib_id "GS_Comparators:MCP6567T-E_SN")
 		(at 45.72 60.96 0)

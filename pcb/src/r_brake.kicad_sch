@@ -4383,6 +4383,37 @@
 		)
 		(uuid "df304162-acb2-555c-83c6-495ab297154c")
 	)
+	(wire
+		(pts
+			(xy 40.64 109.22) (xy 55.88 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa9e397-23cc-5776-a762-2a33a7fefadf")
+	)
+	(hierarchical_label "VIN_DIV"
+		(shape bidirectional)
+		(at 55.88 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "916b7081-e89f-5a6e-a283-f6180fc42829")
+	)
+	(label "VIN_DIV"
+		(at 40.64 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7107c78a-ad45-53f9-b108-e412b234b8c1")
+	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 88.9 43.18 0)

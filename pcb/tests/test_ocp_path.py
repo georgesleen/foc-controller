@@ -43,16 +43,16 @@ GATE_OFF_VOLTS = 1.0
 
 # The gate net of each FET, by side and phase.
 GATE_NETS = {
-    ("HIGH", "A"): "/Phase_Drives/GATE_HA",
+    ("HIGH", "A"): "/GATE_HA",
     ("HIGH", "B"): "/Phase_Drives/GATE_HB",
     ("HIGH", "C"): "/Phase_Drives/GATE_HC",
-    ("LOW", "A"): "/Phase_Drives/GATE_LA",
-    ("LOW", "B"): "/Phase_Drives/GATE_LB",
-    ("LOW", "C"): "/Phase_Drives/GATE_LC",
+    ("LOW", "A"): "/GATE_LA",
+    ("LOW", "B"): "/GATE_LB",
+    ("LOW", "C"): "/GATE_LC",
 }
 # The gate and source net of each FET, by the name of its gate-source voltage.
 GATE_DRIVES = {
-    f"/vgs_{side}_{phase}": (gate, f"/Phase_Drives/PHASE_{phase}" if side == "HIGH" else "/GND")
+    f"/vgs_{side}_{phase}": (gate, f"/PHASE_{phase}" if side == "HIGH" else "/GND")
     for (side, phase), gate in GATE_NETS.items()
 }
 SWITCHING_OPTIONS = ".options method=gear reltol=1e-3 abstol=1e-10 vntol=1e-5"
@@ -136,8 +136,8 @@ V_OFF /MCU_PHASE_PWM.{other_side}_{phase} /GND PWL(0 {other_volts} 1.5u {other_v
     cap.show(
         "/OCP_RESET",
         f"/MCU_PHASE_PWM.{side}_{phase}",
-        f"/Current_Sense/ISNS_{phase}",
-        "/Hardware_OCP/V_HI" if side == "HIGH" else "/Hardware_OCP/V_LO",
+        f"/ISNS_{phase}",
+        "/V_HI" if side == "HIGH" else "/V_LO",
     )
     for node, check in checks.items():
         cap.expect(node, check)
@@ -177,16 +177,16 @@ def test_rated_peak_current_with_switching_edges_does_not_trip(
         tran_sources({**SUPPLIES, "/MCU_PWM_EN": 3.3}),
         kitest.Tran(step=20e-9, stop=13e-6),
     )
-    phase_a = tr.node("/Phase_Drives/PHASE_A")
+    phase_a = tr.node("/PHASE_A")
     first_edge = phase_a.rises_through(VBUS / 2, start=ramp_end)
     phase_a.falls_through(VBUS / 2, start=first_edge)
     # 50 mV per amp from 2.5 V.
     rated_volts = 2.5 + 0.05 * RATED_PEAK_AMPS
-    carried = tr.node("/Current_Sense/ISNS_A").stays_above(0.97 * rated_volts, start=first_edge)
+    carried = tr.node("/ISNS_A").stays_above(0.97 * rated_volts, start=first_edge)
     armed = tr.node("/~_OCP_FAULT_").stays_above(3.0, start=ARMED)
     cap = tr.capture("ocp_path_rated_current")
-    cap.show("/Hardware_OCP/V_HI", "/Phase_Drives/PHASE_A", "/OCP_RESET")
-    cap.expect("/Current_Sense/ISNS_A", carried)
+    cap.show("/V_HI", "/PHASE_A", "/OCP_RESET")
+    cap.expect("/ISNS_A", carried)
     cap.expect("/~_OCP_FAULT_", armed)
     save_capture(cap, "ocp_path_rated_current")
     assert carried, str(carried)
@@ -200,7 +200,7 @@ def test_the_trip_window_holds_with_parts_at_their_limits(
     levels = {**SUPPLIES, "/+5V": five_volts, "/MCU_PWM_EN": 0.0, "/OCP_RESET": 0.0}
     levels |= {f"/MCU_PHASE_PWM.{side}_{phase}": 0.0 for side, phase in GATE_NETS}
     # Hold each phase node, so the current through its shunt is the test's alone.
-    levels |= {f"/Phase_Drives/PHASE_{phase}": VBUS / 2 for phase in PHASES}
+    levels |= {f"/PHASE_{phase}": VBUS / 2 for phase in PHASES}
     supplies = [kitest.DcSupply(node, volts) for node, volts in levels.items()]
 
     def sensed(netlist: str, amps: float) -> kitest.OperatingPoint:
@@ -218,10 +218,10 @@ def test_the_trip_window_holds_with_parts_at_their_limits(
             where = f"{corner} {shunts} at {five_volts:.3f} V"
 
             rated = sensed(text, RATED_PEAK_AMPS)
-            high, low = (rated.node(f"/Hardware_OCP/V_{level}").volts() for level in ("HI", "LO"))
-            assert rated.node("/Current_Sense/ISNS_A").volts() < high, where
-            assert rated.node("/Current_Sense/ISNS_B").volts() > low, where
+            high, low = (rated.node(f"/V_{level}").volts() for level in ("HI", "LO"))
+            assert rated.node("/ISNS_A").volts() < high, where
+            assert rated.node("/ISNS_B").volts() > low, where
 
             limit = sensed(text, SENSE_RANGE_AMPS)
-            assert limit.node("/Current_Sense/ISNS_A").volts() > high, where
-            assert limit.node("/Current_Sense/ISNS_B").volts() < low, where
+            assert limit.node("/ISNS_A").volts() > high, where
+            assert limit.node("/ISNS_B").volts() < low, where
