@@ -4491,6 +4491,12 @@
 		(uuid "10c8fd5d-e677-5d8b-a563-a8aec3048cf9")
 	)
 	(junction
+		(at 165.1 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e89dccd-07b9-5cac-927a-ef4c69b6d0ff")
+	)
+	(junction
 		(at 289.56 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4573,6 +4579,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5fd0735c-6ccc-50ab-ba92-e701066f3390")
+	)
+	(junction
+		(at 137.16 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6078c141-6c39-5731-b81e-4effb5ac4c1a")
 	)
 	(junction
 		(at 180.34 71.12)
@@ -5082,6 +5094,16 @@
 			(type default)
 		)
 		(uuid "0d9eb655-5b70-5f96-bf44-4c57bd7b73fb")
+	)
+	(wire
+		(pts
+			(xy 60.96 86.36) (xy 48.26 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0df3045b-0fd6-517c-908c-85176a412852")
 	)
 	(bus
 		(pts
@@ -6313,6 +6335,16 @@
 		)
 		(uuid "299edd2f-9a70-5838-80e2-acf8f3057c16")
 	)
+	(label "DVDD"
+		(at 48.26 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d094505-7b82-5034-9af2-f64272a2a241")
+	)
 	(label "PHASE_ADC.~{CS}"
 		(at 271.78 124.46 180)
 		(effects
@@ -6353,6 +6385,26 @@
 		)
 		(uuid "3d2cb58e-2d50-533b-a756-0bc8e6287310")
 	)
+	(label "XOUT"
+		(at 138.43 111.76 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4995057e-7c79-5bb2-8a77-e0c1f76b110d")
+	)
+	(label "XIN"
+		(at 121.92 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60cc0f69-db00-59d9-a20b-e70f8c15abf9")
+	)
 	(label "PHASE_ADC.SCLK"
 		(at 271.78 127 180)
 		(effects
@@ -6382,6 +6434,16 @@
 			(justify right bottom)
 		)
 		(uuid "810ccbda-dd17-582c-8dd1-3288e513d43e")
+	)
+	(label "VREG_AVDD"
+		(at 165.1 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8abbd264-e191-55d2-823e-0dcc4f6388db")
 	)
 	(label "USB_PRO.D-"
 		(at 114.3 149.86 0)
@@ -7005,60 +7067,19 @@
 		)
 		(uuid "fe849c99-6a5c-58be-bd96-1fcf977d2582")
 	)
-	(label "VREG_AVDD"
-		(at 165.1 88.9 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8abbd264-e191-55d2-823e-0dcc4f6388db")
-	)
-	(label "XIN"
-		(at 121.92 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60cc0f69-db00-59d9-a20b-e70f8c15abf9")
-	)
-	(label "XOUT"
-		(at 138.43 111.76 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4995057e-7c79-5bb2-8a77-e0c1f76b110d")
-	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 60.96 86.36 270)
+		(lib_id "power:PWR_FLAG")
+		(at 165.1 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
-		(property "Reference" "TP17"
-			(at 67.31 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DVDD"
-			(at 67.31 88.9 90)
+		(uuid "01dd9ef5-91ef-54c8-b07d-a1e75d2d43a1")
+		(property "Reference" "#FLG05"
+			(at 161.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7066,73 +7087,62 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 60.96 86.36 0)
+		(property "Value" "PWR_FLAG"
+			(at 161.29 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 86.36 0)
+			(at 165.1 90.17 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Description" "test point"
-			(at 60.96 86.36 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 165.1 90.17 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
-			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
+			(uuid "61182e96-9725-5623-b2de-65a29974c52e")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(reference "TP17")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 60.96 86.36) (xy 48.26 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0df3045b-0fd6-517c-908c-85176a412852")
-	)
-	(label "DVDD"
-		(at 48.26 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2d094505-7b82-5034-9af2-f64272a2a241")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
@@ -9224,6 +9234,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 137.16 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78d1010e-b703-57c5-9974-0cc09dc3d6d2")
+		(property "Reference" "#FLG04"
+			(at 137.16 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 137.16 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 137.16 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "866b973f-24c8-5479-b845-d955c769fc9b")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 99.06 90.17 0)
 		(unit 1)
@@ -10764,6 +10851,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
+		(property "Reference" "TP17"
+			(at 67.31 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DVDD"
+			(at 67.31 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 60.96 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 60.96 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 299.72 74.93 0)
 		(unit 1)
@@ -11034,172 +11200,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 137.16 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "78d1010e-b703-57c5-9974-0cc09dc3d6d2")
-		(property "Reference" "#FLG04"
-			(at 137.16 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 137.16 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 137.16 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "866b973f-24c8-5479-b845-d955c769fc9b")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(junction
-		(at 137.16 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6078c141-6c39-5731-b81e-4effb5ac4c1a")
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 165.1 90.17 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "01dd9ef5-91ef-54c8-b07d-a1e75d2d43a1")
-		(property "Reference" "#FLG05"
-			(at 161.29 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 161.29 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 165.1 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "61182e96-9725-5623-b2de-65a29974c52e")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(reference "#FLG05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(junction
-		(at 165.1 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e89dccd-07b9-5cac-927a-ef4c69b6d0ff")
 	)
 	(sheet
 		(at 314.96 172.72)

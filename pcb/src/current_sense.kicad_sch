@@ -3664,6 +3664,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 180.34) (xy 48.26 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6f1ecf5-5b0d-58d8-a2ff-cb19a262cc2b")
+	)
+	(wire
+		(pts
 			(xy 193.04 88.9) (xy 195.58 88.9)
 		)
 		(stroke
@@ -3671,6 +3681,16 @@
 			(type default)
 		)
 		(uuid "c90c7020-cb27-5202-b062-9cd03ba82875")
+	)
+	(wire
+		(pts
+			(xy 60.96 175.26) (xy 48.26 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d92695-3364-5d91-b2eb-fd1abd02eddf")
 	)
 	(wire
 		(pts
@@ -4002,6 +4022,16 @@
 		)
 		(uuid "71ce4ac7-e862-5b27-9566-4771ca12e097")
 	)
+	(label "ISNS_A"
+		(at 48.26 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e93da5c-51ac-56d7-aac4-482b2453d293")
+	)
 	(label "PHASE_ADC.~{CS}"
 		(at 200.66 33.02 0)
 		(effects
@@ -4228,6 +4258,17 @@
 			(justify right)
 		)
 		(uuid "7a959417-caa4-5007-bfa0-b0965baefac0")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 48.26 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "81445b1e-af33-5f26-81ab-a0340366edd3")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -4459,205 +4500,6 @@
 			(justify right)
 		)
 		(uuid "fe7b3df8-00f3-5571-aa21-cdec060a7ffb")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 60.96 175.26 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "252b1541-8b7c-54ae-a80c-9e9cdad9762b")
-		(property "Reference" "TP14"
-			(at 67.31 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ISNS_A"
-			(at 67.31 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 60.96 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 60.96 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "80530a06-eb51-5f95-8406-938e0df7c9d1")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
-					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 60.96 175.26) (xy 48.26 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9d92695-3364-5d91-b2eb-fd1abd02eddf")
-	)
-	(label "ISNS_A"
-		(at 48.26 175.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8e93da5c-51ac-56d7-aac4-482b2453d293")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 60.96 180.34 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "f8ca858f-ae72-5f1b-a270-8c37a99f6f65")
-		(property "Reference" "TP15"
-			(at 67.31 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 182.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 60.96 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 60.96 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4027a210-6417-5e71-aeb3-50fa302a5b26")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
-					(reference "TP15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 60.96 180.34) (xy 48.26 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6f1ecf5-5b0d-58d8-a2ff-cb19a262cc2b")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 48.26 180.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "81445b1e-af33-5f26-81ab-a0340366edd3")
 	)
 	(symbol
 		(lib_id "GS_Resistor_2512:R_2512_1mR")
@@ -4926,6 +4768,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
 					(reference "C97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "252b1541-8b7c-54ae-a80c-9e9cdad9762b")
+		(property "Reference" "TP14"
+			(at 67.31 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ISNS_A"
+			(at 67.31 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 60.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 60.96 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80530a06-eb51-5f95-8406-938e0df7c9d1")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -8460,6 +8381,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
 					(reference "C93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f8ca858f-ae72-5f1b-a270-8c37a99f6f65")
+		(property "Reference" "TP15"
+			(at 67.31 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4027a210-6417-5e71-aeb3-50fa302a5b26")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/5d7f7aa2-5d7f-4038-861e-30b7681de938"
+					(reference "TP15")
 					(unit 1)
 				)
 			)

@@ -3346,6 +3346,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 144.78) (xy 231.14 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cc7a559-2a9d-5114-a82b-e862064cfa77")
+	)
+	(wire
+		(pts
 			(xy 119.38 53.34) (xy 119.38 55.88)
 		)
 		(stroke
@@ -4146,6 +4156,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 139.7) (xy 231.14 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3fbea19-7e52-57de-b993-6dee2077d6fb")
+	)
+	(wire
+		(pts
 			(xy 129.54 35.56) (xy 129.54 50.8)
 		)
 		(stroke
@@ -4153,6 +4173,16 @@
 			(type default)
 		)
 		(uuid "e974d201-7b7b-5af3-8e93-9e9b84032050")
+	)
+	(wire
+		(pts
+			(xy 215.9 134.62) (xy 231.14 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7d84451-eb8f-562d-ac58-9e4daff17a53")
 	)
 	(label "V_LO"
 		(at 132.08 162.56 180)
@@ -4175,6 +4205,26 @@
 		(uuid "095dc6d9-9237-547f-ae1c-2d6127eb9ca5")
 	)
 	(label "V_LO"
+		(at 215.9 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28f52a7d-b1aa-5d3d-8fc6-fc619808e7b9")
+	)
+	(label "V_HI"
+		(at 215.9 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bfc4e1e-0b1a-5473-9ce7-8e4c6cb494fe")
+	)
+	(label "V_LO"
 		(at 132.08 109.22 180)
 		(effects
 			(font
@@ -4193,6 +4243,16 @@
 			(justify right bottom)
 		)
 		(uuid "5348afa9-b0cb-5207-a4b6-fad72c37edb0")
+	)
+	(label "~{COMP_TRIP}"
+		(at 215.9 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65af82f3-fa5d-5bce-a878-898cd6948d66")
 	)
 	(label "V_HI"
 		(at 132.08 83.82 180)
@@ -4407,6 +4467,17 @@
 		)
 		(uuid "6e6af237-6cce-550f-af0f-d963881c4876")
 	)
+	(hierarchical_label "V_LO"
+		(shape bidirectional)
+		(at 231.14 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6fb6b041-4ce9-5826-ac69-b9ebf33fe24b")
+	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 119.38 109.22 270)
@@ -4440,6 +4511,17 @@
 		)
 		(uuid "97cd3f1f-9bef-530c-bd08-ba897c23f83b")
 	)
+	(hierarchical_label "V_HI"
+		(shape bidirectional)
+		(at 231.14 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "97f64a9f-408e-50b7-8cc1-6fcd4f1d958c")
+	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 205.74 76.2 270)
@@ -4461,6 +4543,17 @@
 			(justify left)
 		)
 		(uuid "a5d4a41a-f2bc-5ce2-a22f-53a29b2d27c5")
+	)
+	(hierarchical_label "~{COMP_TRIP}"
+		(shape output)
+		(at 231.14 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a813a163-00c8-5d53-bd30-89fb8a86ee9b")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -4571,99 +4664,6 @@
 			(justify right)
 		)
 		(uuid "fe71acc0-5d66-561a-ac3c-6e4ff8871808")
-	)
-	(wire
-		(pts
-			(xy 215.9 134.62) (xy 231.14 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7d84451-eb8f-562d-ac58-9e4daff17a53")
-	)
-	(hierarchical_label "V_HI"
-		(shape bidirectional)
-		(at 231.14 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "97f64a9f-408e-50b7-8cc1-6fcd4f1d958c")
-	)
-	(label "V_HI"
-		(at 215.9 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2bfc4e1e-0b1a-5473-9ce7-8e4c6cb494fe")
-	)
-	(wire
-		(pts
-			(xy 215.9 139.7) (xy 231.14 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3fbea19-7e52-57de-b993-6dee2077d6fb")
-	)
-	(hierarchical_label "V_LO"
-		(shape bidirectional)
-		(at 231.14 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6fb6b041-4ce9-5826-ac69-b9ebf33fe24b")
-	)
-	(label "V_LO"
-		(at 215.9 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "28f52a7d-b1aa-5d3d-8fc6-fc619808e7b9")
-	)
-	(wire
-		(pts
-			(xy 215.9 144.78) (xy 231.14 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cc7a559-2a9d-5114-a82b-e862064cfa77")
-	)
-	(hierarchical_label "~{COMP_TRIP}"
-		(shape output)
-		(at 231.14 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a813a163-00c8-5d53-bd30-89fb8a86ee9b")
-	)
-	(label "~{COMP_TRIP}"
-		(at 215.9 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65af82f3-fa5d-5bce-a878-898cd6948d66")
 	)
 	(symbol
 		(lib_id "GS_Comparators:MCP6567T-E_SN")

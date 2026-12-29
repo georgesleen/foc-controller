@@ -4197,6 +4197,36 @@
 		)
 		(uuid "f8ab0e51-4e67-48f3-935e-ba7e20762ae7")
 	)
+	(wire
+		(pts
+			(xy 40.64 109.22) (xy 55.88 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa9e397-23cc-5776-a762-2a33a7fefadf")
+	)
+	(label "VIN_DIV"
+		(at 40.64 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7107c78a-ad45-53f9-b108-e412b234b8c1")
+	)
+	(label "VIN_DIV"
+		(at 41.91 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df304162-acb2-555c-83c6-495ab297154c")
+	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 62.23 91.44 270)
@@ -4285,6 +4315,17 @@
 		)
 		(uuid "9118978d-3f54-4609-8135-01d54f4c1d15")
 	)
+	(hierarchical_label "VIN_DIV"
+		(shape bidirectional)
+		(at 55.88 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "916b7081-e89f-5a6e-a283-f6180fc42829")
+	)
 	(hierarchical_label "BRAKE_FORCE"
 		(shape input)
 		(at 54.61 83.82 180)
@@ -4372,47 +4413,6 @@
 			(justify right)
 		)
 		(uuid "f1a6d82d-b58d-4f78-9930-364814277341")
-	)
-	(label "VIN_DIV"
-		(at 41.91 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df304162-acb2-555c-83c6-495ab297154c")
-	)
-	(wire
-		(pts
-			(xy 40.64 109.22) (xy 55.88 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffa9e397-23cc-5776-a762-2a33a7fefadf")
-	)
-	(hierarchical_label "VIN_DIV"
-		(shape bidirectional)
-		(at 55.88 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "916b7081-e89f-5a6e-a283-f6180fc42829")
-	)
-	(label "VIN_DIV"
-		(at 40.64 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7107c78a-ad45-53f9-b108-e412b234b8c1")
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
