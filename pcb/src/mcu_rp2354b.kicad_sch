@@ -4467,12 +4467,6 @@
 		(uuid "d52d97b7-7a83-5e48-95a0-c60896b4a1bd")
 	)
 	(junction
-		(at 114.3 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35a8431e-bc5e-5a53-a182-542e4e05d69e")
-	)
-	(junction
 		(at 309.88 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4531,6 +4525,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2db69c8d-fd7e-5bf3-9894-9957dc41dda0")
+	)
+	(junction
+		(at 114.3 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35a8431e-bc5e-5a53-a182-542e4e05d69e")
 	)
 	(junction
 		(at 269.24 78.74)
@@ -4890,6 +4890,15 @@
 		(uuid "5e0c17ef-e990-5462-9656-bb752f42e101")
 	)
 	(bus_entry
+		(at 271.78 177.8)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651b821b-9913-5b1a-891a-63690990e271")
+	)
+	(bus_entry
 		(at 271.78 99.06)
 		(size 2.54 -2.54)
 		(stroke
@@ -4987,6 +4996,15 @@
 			(type default)
 		)
 		(uuid "b211a01f-5c22-5875-a235-3512c116775b")
+	)
+	(bus_entry
+		(at 271.78 180.34)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c071246c-e87c-5673-8acb-84c5f7cbaa0a")
 	)
 	(bus_entry
 		(at 271.78 109.22)
@@ -5110,6 +5128,16 @@
 			(type default)
 		)
 		(uuid "10415c17-07b5-5f2c-a3e0-34108e315aac")
+	)
+	(bus
+		(pts
+			(xy 274.32 175.26) (xy 279.4 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14082a05-603b-5ccf-a5cf-1a99962add58")
 	)
 	(wire
 		(pts
@@ -5563,16 +5591,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 86.36) (xy 157.48 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9892adc6-d000-5a58-9d58-5192e2dfff95")
-	)
-	(wire
-		(pts
 			(xy 220.98 116.84) (xy 226.06 116.84)
 		)
 		(stroke
@@ -5790,6 +5808,16 @@
 			(type default)
 		)
 		(uuid "92d65d50-880e-533a-a9a3-e6502261c1dd")
+	)
+	(wire
+		(pts
+			(xy 114.3 86.36) (xy 157.48 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9892adc6-d000-5a58-9d58-5192e2dfff95")
 	)
 	(wire
 		(pts
@@ -6251,6 +6279,16 @@
 		)
 		(uuid "f9d1b74c-f696-5d7e-ae92-d5e21b43b209")
 	)
+	(bus
+		(pts
+			(xy 274.32 177.8) (xy 274.32 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc402da6-15aa-5afb-974f-7444344c7af3")
+	)
 	(wire
 		(pts
 			(xy 121.92 127) (xy 124.46 127)
@@ -6280,6 +6318,16 @@
 			(justify right bottom)
 		)
 		(uuid "13050f72-bb66-55dd-8477-7cffd1d348e3")
+	)
+	(label "CAN.RX"
+		(at 271.78 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "161c4f9b-e93b-5096-91a0-ffaca9b519a6")
 	)
 	(label "COMMS.MISO"
 		(at 271.78 200.66 180)
@@ -6430,6 +6478,16 @@
 			(justify left bottom)
 		)
 		(uuid "8abbd264-e191-55d2-823e-0dcc4f6388db")
+	)
+	(label "CAN.TX"
+		(at 271.78 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8df4a348-ca21-5d2e-a3a5-0b801aa5a146")
 	)
 	(label "USB_PRO.D-"
 		(at 114.3 149.86 0)
@@ -6987,6 +7045,17 @@
 		)
 		(uuid "dc68ddd4-b3b6-5337-b7c1-3f1cdd1dca1a")
 	)
+	(hierarchical_label "CAN{CAN}"
+		(shape bidirectional)
+		(at 279.4 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e51c4b93-ae40-5ba2-aa85-e7f07a54fb28")
+	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 177.8 238.76 270)
@@ -7041,154 +7110,6 @@
 			(justify left)
 		)
 		(uuid "fe849c99-6a5c-58be-bd96-1fcf977d2582")
-	)
-	(bus
-		(pts
-			(xy 274.32 177.8) (xy 274.32 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc402da6-15aa-5afb-974f-7444344c7af3")
-	)
-	(bus
-		(pts
-			(xy 274.32 175.26) (xy 279.4 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14082a05-603b-5ccf-a5cf-1a99962add58")
-	)
-	(bus_entry
-		(at 271.78 180.34)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c071246c-e87c-5673-8acb-84c5f7cbaa0a")
-	)
-	(bus_entry
-		(at 271.78 177.8)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "651b821b-9913-5b1a-891a-63690990e271")
-	)
-	(hierarchical_label "CAN{CAN}"
-		(shape bidirectional)
-		(at 279.4 175.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e51c4b93-ae40-5ba2-aa85-e7f07a54fb28")
-	)
-	(label "CAN.TX"
-		(at 271.78 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8df4a348-ca21-5d2e-a3a5-0b801aa5a146")
-	)
-	(label "CAN.RX"
-		(at 271.78 180.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "161c4f9b-e93b-5096-91a0-ffaca9b519a6")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 114.3 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
-		(property "Reference" "TP17"
-			(at 116.84 83.058 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DVDD"
-			(at 116.84 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 114.3 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 114.3 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(reference "TP17")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -10974,6 +10895,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 114.3 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
+		(property "Reference" "TP17"
+			(at 116.84 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DVDD"
+			(at 116.84 85.598 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
 		(at 299.72 74.93 0)
 		(unit 1)
@@ -11366,7 +11366,7 @@
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(page "14")
+					(page "17")
 				)
 			)
 		)

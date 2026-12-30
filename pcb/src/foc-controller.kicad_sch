@@ -4374,34 +4374,16 @@
 		(uuid "b6823677-4c8f-4044-9758-d5f966c341cd")
 	)
 	(junction
-		(at 50.8 55.88)
+		(at 74.93 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4f1aaf1b-4c37-5671-85f9-f2dae15c6fa9")
-	)
-	(junction
-		(at 99.06 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ddf2e284-21b8-529a-9ed5-dc8f408f8054")
-	)
-	(junction
-		(at 160.02 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "938d97a6-5b26-5100-be98-c9a678835515")
+		(uuid "154fde38-ea97-4d52-976d-a3475a11f864")
 	)
 	(junction
 		(at 63.5 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1699cb79-1203-5b14-a9b5-508ad481ce2d")
-	)
-	(junction
-		(at 74.93 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "154fde38-ea97-4d52-976d-a3475a11f864")
 	)
 	(junction
 		(at 74.93 97.79)
@@ -4432,6 +4414,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4dec3fb4-b29f-4d29-bc04-9035076f96b9")
+	)
+	(junction
+		(at 50.8 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f1aaf1b-4c37-5671-85f9-f2dae15c6fa9")
 	)
 	(junction
 		(at 36.83 143.51)
@@ -4482,6 +4470,12 @@
 		(uuid "8eedfff5-4e7a-466d-89c4-273b0a8f5d3b")
 	)
 	(junction
+		(at 160.02 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "938d97a6-5b26-5100-be98-c9a678835515")
+	)
+	(junction
 		(at 45.72 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4510,6 +4504,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc0a8841-dbde-49d3-aad4-8b10373d4605")
+	)
+	(junction
+		(at 99.06 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddf2e284-21b8-529a-9ed5-dc8f408f8054")
 	)
 	(junction
 		(at 45.72 264.16)
@@ -4564,6 +4564,16 @@
 			(type default)
 		)
 		(uuid "061e1ee2-4efb-52db-af9e-85be14f3b3ea")
+	)
+	(wire
+		(pts
+			(xy 63.5 43.18) (xy 74.93 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07345ce5-514a-5c5f-b5c9-57215af9c861")
 	)
 	(wire
 		(pts
@@ -5047,6 +5057,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 55.88) (xy 50.8 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d0ed56d-93dc-5427-8578-020c2fa71002")
+	)
+	(wire
+		(pts
 			(xy 36.83 143.51) (xy 36.83 154.94)
 		)
 		(stroke
@@ -5447,16 +5467,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 43.18) (xy 74.93 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07345ce5-514a-5c5f-b5c9-57215af9c861")
-	)
-	(wire
-		(pts
 			(xy 306.07 71.12) (xy 302.26 71.12)
 		)
 		(stroke
@@ -5797,16 +5807,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 43.18) (xy 146.05 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b8e3a4a-9474-5bac-9455-f89fdc43d1d5")
-	)
-	(wire
-		(pts
 			(xy 40.64 194.31) (xy 38.1 194.31)
 		)
 		(stroke
@@ -5944,6 +5944,16 @@
 			(type default)
 		)
 		(uuid "9b231fac-13a3-51b4-a2e1-3f1b119b6b69")
+	)
+	(wire
+		(pts
+			(xy 160.02 43.18) (xy 146.05 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b8e3a4a-9474-5bac-9455-f89fdc43d1d5")
 	)
 	(wire
 		(pts
@@ -6285,16 +6295,6 @@
 		)
 		(uuid "c0237d54-f0d3-45aa-a2ea-e2f1a7374776")
 	)
-	(wire
-		(pts
-			(xy 50.8 55.88) (xy 50.8 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d0ed56d-93dc-5427-8578-020c2fa71002")
-	)
 	(bus
 		(pts
 			(xy 161.29 218.44) (xy 143.51 218.44)
@@ -6557,6 +6557,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 97.79) (xy 163.83 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7af61c2-07ef-5264-b076-f27f71038278")
+	)
+	(wire
+		(pts
 			(xy 96.52 264.16) (xy 96.52 266.7)
 		)
 		(stroke
@@ -6734,16 +6744,6 @@
 			(type default)
 		)
 		(uuid "e9376708-c131-46fc-993f-3689dc98ea77")
-	)
-	(wire
-		(pts
-			(xy 99.06 97.79) (xy 163.83 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7af61c2-07ef-5264-b076-f27f71038278")
 	)
 	(wire
 		(pts
@@ -7936,322 +7936,6 @@
 		(uuid "ff90a557-8544-5909-8e30-97ba7f722c13")
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 50.8 55.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "d48507ec-3cf2-5019-b9d2-04264be1d441")
-		(property "Reference" "TP8"
-			(at 57.15 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 50.8 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 50.8 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "82bca62c-e13b-5d4a-ac42-c7b17cbbcab3")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 99.06 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "204aba41-d5a0-555d-8290-3ab018ebd958")
-		(property "Reference" "TP3"
-			(at 101.6 94.488 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USB_VBUS"
-			(at 101.6 97.028 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 99.06 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 99.06 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5dbe9b19-fa88-5a2a-899d-cf04055e3ecf")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 160.02 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "8208098c-9ed8-5319-9b02-00f6e5a975ad")
-		(property "Reference" "TP2"
-			(at 162.56 39.878 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 162.56 42.418 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 160.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 160.02 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a3860d3-0d0b-5dee-bc17-ea95a43b5479")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 63.5 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "7464a1a2-e82f-5beb-8d84-aa371d481b9f")
-		(property "Reference" "TP1"
-			(at 66.04 39.878 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VBAT"
-			(at 66.04 42.418 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 63.5 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c2ee13b-a9d0-5c3f-bbec-a07a71630ceb")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Power_Symbols:GND")
 		(at 383.54 93.98 0)
 		(unit 1)
@@ -8905,6 +8589,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 99.06 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "204aba41-d5a0-555d-8290-3ab018ebd958")
+		(property "Reference" "TP3"
+			(at 101.6 94.488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB_VBUS"
+			(at 101.6 97.028 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dbe9b19-fa88-5a2a-899d-cf04055e3ecf")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -10749,6 +10512,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 63.5 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7464a1a2-e82f-5beb-8d84-aa371d481b9f")
+		(property "Reference" "TP1"
+			(at 66.04 39.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 66.04 42.418 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c2ee13b-a9d0-5c3f-bbec-a07a71630ceb")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GS_Power_Symbols:GND")
 		(at 335.28 177.8 0)
 		(unit 1)
@@ -10899,6 +10741,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 160.02 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8208098c-9ed8-5319-9b02-00f6e5a975ad")
+		(property "Reference" "TP2"
+			(at 162.56 39.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 162.56 42.418 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 160.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 160.02 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a3860d3-0d0b-5dee-bc17-ea95a43b5479")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -13052,6 +12973,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
 					(reference "C144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 50.8 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d48507ec-3cf2-5019-b9d2-04264be1d441")
+		(property "Reference" "TP8"
+			(at 57.15 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82bca62c-e13b-5d4a-ac42-c7b17cbbcab3")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -16033,7 +16033,7 @@
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(page "15")
+					(page "18")
 				)
 			)
 		)
@@ -16753,7 +16753,7 @@
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061"
-					(page "16")
+					(page "19")
 				)
 			)
 		)

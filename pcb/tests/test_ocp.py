@@ -1,4 +1,4 @@
-"""kitest verification suite for pcb/src/ocp.kicad_sch.
+"""kitest verification suite for the Hardware OCP sheet and its three channels.
 
 Verifies the < 1 us 3-phase bidirectional Hardware Overcurrent Protection block:
 - Symmetric 5.1k / 27k / 5.1k threshold ladder (V_HI = 4.345 V [+36.9 A], V_LO = 0.690 V [-36.2 A])
@@ -17,12 +17,21 @@ from typing import Callable
 import kitest
 import pytest
 
-SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "ocp.kicad_sch"
+SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "foc-controller.kicad_sch"
+SHEETS = ["Hardware OCP"]
+SUPPLIES = {
+    "/GND": 0.0,
+    "/+5V": 5.035,
+    "/+3.3V": 3.3,
+    "/VBAT": 0.0,
+    "/VBUS": 0.0,
+    "/USB_VBUS": 0.0,
+}
 
 
 @pytest.fixture(scope="session")
 def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+    design = kitest.export_design(str(SCHEMATIC), include=SHEETS)
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
@@ -37,9 +46,7 @@ def test_threshold_ladder_and_idle_wired_or(
     op = ng.run_op(
         netlist,
         [
-            kitest.DcSupply("/GND", 0.0),
-            kitest.DcSupply("/5V", 5.035),
-            kitest.DcSupply("/3.3V", 3.3),
+            *(kitest.DcSupply(node, volts) for node, volts in SUPPLIES.items()),
             kitest.DcSupply("/ISNS_A", 2.5),
             kitest.DcSupply("/ISNS_B", 2.5),
             kitest.DcSupply("/ISNS_C", 2.5),
@@ -73,9 +80,7 @@ def test_every_phase_and_polarity_trips_wired_or_and_latches_fault(
     fault_v: float,
 ) -> None:
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
-        kitest.DcSupply("/5V", 5.035),
-        kitest.DcSupply("/3.3V", 3.3),
+        *(kitest.DcSupply(node, volts) for node, volts in SUPPLIES.items()),
         kitest.DcSupply("/OCP_RESET", 3.3),  # Even with RESET high, fault must win!
     ]
     for ph in ("/ISNS_A", "/ISNS_B", "/ISNS_C"):
@@ -118,9 +123,7 @@ V_RST /OCP_RESET /GND PWL(
     tr = ng.run_tran(
         netlist + pwl_drives,
         [
-            kitest.TranSource.dc("/GND", 0.0),
-            kitest.TranSource.dc("/5V", 5.035),
-            kitest.TranSource.dc("/3.3V", 3.3),
+            *(kitest.TranSource.dc(node, volts) for node, volts in SUPPLIES.items()),
         ],
         kitest.Tran(step=2e-9, stop=3.0e-6),
     )
@@ -188,9 +191,7 @@ def test_self_test_injection_trips_at_zero_current(
     op = ng.run_op(
         netlist,
         [
-            kitest.DcSupply("/GND", 0.0),
-            kitest.DcSupply("/5V", 5.035),
-            kitest.DcSupply("/3.3V", 3.3),
+            *(kitest.DcSupply(node, volts) for node, volts in SUPPLIES.items()),
             kitest.DcSupply("/OCP_RESET", 0.0),
             kitest.DcSupply("/ISNS_A", 2.5),
             kitest.DcSupply("/ISNS_B", 2.5),
@@ -222,7 +223,7 @@ def test_self_test_sequence_trips_and_rearms(
     drives = """
 V_THI /OCP_TEST_HI /GND PWL(0 0  0.10m 0  0.101m 3.3  1.10m 3.3  1.101m 0  14m 0)
 V_TLO test_lo_on /GND PWL(0 0  7.00m 0  7.001m 1  8.00m 1  8.001m 0  14m 0)
-S_TLO /3.3V /OCP_TEST_LO test_lo_on /GND PIN_DRIVE
+S_TLO /+3.3V /OCP_TEST_LO test_lo_on /GND PIN_DRIVE
 .model PIN_DRIVE SW(vt=0.5 vh=0.1 ron=30 roff=10Meg)
 V_RST /OCP_RESET /GND PWL(
 + 0 0  0.05m 0  0.0501m 3.3  0.06m 3.3  0.0601m 0
@@ -233,9 +234,7 @@ V_RST /OCP_RESET /GND PWL(
     tr = ng.run_tran(
         netlist + drives,
         [
-            kitest.TranSource.dc("/GND", 0.0),
-            kitest.TranSource.dc("/5V", 5.035),
-            kitest.TranSource.dc("/3.3V", 3.3),
+            *(kitest.TranSource.dc(node, volts) for node, volts in SUPPLIES.items()),
             kitest.TranSource.dc("/ISNS_A", 2.5),
             kitest.TranSource.dc("/ISNS_B", 2.5),
             kitest.TranSource.dc("/ISNS_C", 2.5),

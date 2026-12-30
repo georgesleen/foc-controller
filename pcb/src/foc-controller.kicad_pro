@@ -517,16 +517,6 @@
         "wire_width": 6
       },
       {
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.29,
-        "name": "USB 90R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.29,
-        "tuning_profile": ""
-      },
-      {
         "diff_pair_gap": 0.4,
         "diff_pair_width": 0.2,
         "name": "CAN 120R",
@@ -534,6 +524,16 @@
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": ""
+      },
+      {
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.29,
+        "name": "USB 90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.29,
         "tuning_profile": ""
       }
     ],
@@ -795,6 +795,18 @@
     [
       "ed188200-4de9-4cc7-ae86-6b49b5a76990",
       "Hardware OCP"
+    ],
+    [
+      "d65c4bd4-935b-592c-8a8e-176185b99146",
+      "Channel A"
+    ],
+    [
+      "36651cba-a119-576a-81da-3863ac9cc128",
+      "Channel B"
+    ],
+    [
+      "ed219e15-dd0c-5e96-9890-ef3e8d97ddc8",
+      "Channel C"
     ],
     [
       "e19ebb73-03e9-5720-9e7f-59a2a6c63950",
