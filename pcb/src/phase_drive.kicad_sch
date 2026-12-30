@@ -11,216 +11,6 @@
 		(company "George Sleen")
 	)
 	(lib_symbols
-		(symbol "GS_Capacitor_0603:C_0603_470nF"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "470nF"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-				(at 0 22.352 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
-				(at 0 13.716 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
-				(at 0 15.748 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Samsung Electro-Mechanics"
-				(at 0 19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "CL10B474KA8NNNC"
-				(at 0 17.272 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC ID" "C1623"
-				(at 0 11.938 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "0603"
-				(at 0 20.574 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB Part Class" "Basic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_0603_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0603_470nF_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_0603_470nF_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -935,6 +725,216 @@
 				)
 			)
 			(symbol "C_0603_1uF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GS_Capacitor_0603:C_0603_470nF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "470nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+				(at 0 22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
+				(at 0 13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
+				(at 0 15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL10B474KA8NNNC"
+				(at 0 17.272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC ID" "C1623"
+				(at 0 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 20.574 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_0603_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0603_470nF_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_0603_470nF_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -3880,6 +3880,12 @@
 		(uuid "f03fa21f-1118-5258-b8da-e44a75554492")
 	)
 	(junction
+		(at 215.9 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbd8da34-0ec5-59f9-a465-b9e1b84f20b3")
+	)
+	(junction
 		(at 139.7 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4462,7 +4468,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 203.2) (xy 238.76 203.2)
+			(xy 378.46 72.39) (xy 365.76 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4472,7 +4478,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 193.04) (xy 238.76 193.04)
+			(xy 345.44 80.01) (xy 332.74 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4562,13 +4568,23 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 86.36) (xy 254 86.36)
+			(xy 205.74 86.36) (xy 215.9 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "491df1d5-987c-4021-9ea8-0cb31de46975")
+	)
+	(wire
+		(pts
+			(xy 215.9 86.36) (xy 254 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4c36143-b77a-539e-a0e8-5061f86142e9")
 	)
 	(wire
 		(pts
@@ -4799,16 +4815,6 @@
 			(type default)
 		)
 		(uuid "6bcf17d2-373a-4be4-a04e-78caad55dcf0")
-	)
-	(wire
-		(pts
-			(xy 251.46 182.88) (xy 238.76 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d462a98-abcc-59e4-8df9-3ed87dea345a")
 	)
 	(wire
 		(pts
@@ -5152,7 +5158,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 198.12) (xy 238.76 198.12)
+			(xy 345.44 76.2) (xy 332.74 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5262,7 +5268,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 213.36) (xy 238.76 213.36)
+			(xy 378.46 80.01) (xy 365.76 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5292,7 +5298,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 208.28) (xy 238.76 208.28)
+			(xy 378.46 76.2) (xy 365.76 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5312,7 +5318,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 187.96) (xy 238.76 187.96)
+			(xy 345.44 72.39) (xy 332.74 72.39)
 		)
 		(stroke
 			(width 0)
@@ -5831,7 +5837,7 @@
 		(uuid "88edd5c8-384c-4f2b-9ee6-7ab43021cceb")
 	)
 	(label "GATE_HA"
-		(at 238.76 198.12 0)
+		(at 332.74 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5851,7 +5857,7 @@
 		(uuid "8a24f177-d98e-450c-8c79-e694c729e7be")
 	)
 	(label "ISNS_A"
-		(at 238.76 208.28 0)
+		(at 365.76 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5889,16 +5895,6 @@
 			(justify left bottom)
 		)
 		(uuid "9ca84cf8-dac1-5c29-900d-ed059d15a3c4")
-	)
-	(label "GVDD"
-		(at 238.76 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a42257ca-2845-5474-b5c8-b5a97dd5bc78")
 	)
 	(label "PHASE_ADC.SDO_B"
 		(at 370.84 114.3 0)
@@ -5961,7 +5957,7 @@
 		(uuid "af987c41-02aa-48b0-9e5f-dbd9f6271ee8")
 	)
 	(label "GATE_LA"
-		(at 238.76 193.04 0)
+		(at 332.74 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6071,7 +6067,7 @@
 		(uuid "d25224ab-5651-498b-bf18-de03a379dd9c")
 	)
 	(label "PHASE_A"
-		(at 238.76 187.96 0)
+		(at 332.74 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6437,7 +6433,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 238.76 213.36 180)
+		(at 365.76 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6547,7 +6543,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 238.76 203.2 180)
+		(at 365.76 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6689,19 +6685,18 @@
 		(uuid "f4d4602e-3ddc-5edc-a384-21f5588caa28")
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_470nF")
-		(at 300.99 90.17 0)
+		(lib_id "Connector:TestPoint")
+		(at 215.9 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "405e8b96-6683-53dc-842c-b326b7eff531")
-		(property "Reference" "C90"
-			(at 304.8 88.8999 0)
+		(uuid "262b4dea-fa03-53a8-bcbc-2ce6ecc6508d")
+		(property "Reference" "TP9"
+			(at 218.44 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6711,8 +6706,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470nF"
-			(at 304.8 91.4399 0)
+		(property "Value" "GVDD"
+			(at 218.44 85.598 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6722,8 +6718,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-			(at 300.99 67.818 0)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6733,8 +6729,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
-			(at 300.99 76.454 0)
+		(property "Datasheet" ""
+			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6744,63 +6740,8 @@
 				)
 			)
 		)
-		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
-			(at 300.99 74.422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 300.99 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B474KA8NNNC"
-			(at 300.99 72.898 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C1623"
-			(at 300.99 78.232 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 300.99 69.596 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 300.99 90.17 0)
+		(property "Description" "test point"
+			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,289 +6752,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b93c17e-0f72-50bd-859d-3c04abd19c63")
-		)
-		(pin "2"
-			(uuid "5ef742bb-8169-5487-ac17-2bc0410cc083")
+			(uuid "fea110ef-647c-57f5-8450-f591047829ef")
 		)
 		(instances
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
-					(reference "C90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_470nF")
-		(at 300.99 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d71b1c25-f1b7-57cf-9980-56516ccacedf")
-		(property "Reference" "C91"
-			(at 304.8 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470nF"
-			(at 304.8 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-			(at 300.99 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
-			(at 300.99 94.234 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
-			(at 300.99 92.202 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 300.99 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B474KA8NNNC"
-			(at 300.99 90.678 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C1623"
-			(at 300.99 96.012 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 300.99 87.376 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 300.99 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c294a431-fc56-54d5-9993-f02b110e334a")
-		)
-		(pin "2"
-			(uuid "e7ce5b41-09b9-564b-b7bc-ccdd9ae0ba26")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
-					(reference "C91")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "GS_Capacitor_0603:C_0603_470nF")
-		(at 300.99 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9514182b-c4bf-5aae-8fde-d114f620cda8")
-		(property "Reference" "C92"
-			(at 304.8 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470nF"
-			(at 304.8 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
-			(at 300.99 103.378 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
-			(at 300.99 112.014 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
-			(at 300.99 109.982 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 300.99 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B474KA8NNNC"
-			(at 300.99 108.458 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C1623"
-			(at 300.99 113.792 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 300.99 105.156 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 300.99 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "01bd0818-e403-54a5-848e-318f5423dd9e")
-		)
-		(pin "2"
-			(uuid "e4d2da9d-2ffc-5fcc-bf61-074e8684fec3")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
-					(reference "C92")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -7453,7 +7117,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 198.12 270)
+		(at 345.44 76.2 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7463,7 +7127,7 @@
 		(dnp no)
 		(uuid "1bf66ab2-8a53-58c0-8fae-329441627268")
 		(property "Reference" "TP12"
-			(at 257.81 198.12 90)
+			(at 351.79 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7474,7 +7138,7 @@
 			)
 		)
 		(property "Value" "GATE_HA"
-			(at 257.81 200.66 90)
+			(at 351.79 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7486,7 +7150,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 198.12 0)
+			(at 345.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7497,7 +7161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 198.12 0)
+			(at 345.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7508,7 +7172,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 198.12 0)
+			(at 345.44 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7532,7 +7196,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 208.28 270)
+		(at 378.46 76.2 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7542,7 +7206,7 @@
 		(dnp no)
 		(uuid "252b1541-8b7c-54ae-a80c-9e9cdad9762b")
 		(property "Reference" "TP14"
-			(at 257.81 208.28 90)
+			(at 384.81 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7553,7 +7217,7 @@
 			)
 		)
 		(property "Value" "ISNS_A"
-			(at 257.81 210.82 90)
+			(at 384.81 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7565,7 +7229,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 208.28 0)
+			(at 378.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7576,7 +7240,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 208.28 0)
+			(at 378.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7587,7 +7251,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 208.28 0)
+			(at 378.46 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7604,85 +7268,6 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
 					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 251.46 182.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "262b4dea-fa03-53a8-bcbc-2ce6ecc6508d")
-		(property "Reference" "TP9"
-			(at 257.81 182.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GVDD"
-			(at 257.81 185.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 251.46 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fea110ef-647c-57f5-8450-f591047829ef")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
-					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -7899,6 +7484,143 @@
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
 					(reference "U13")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_470nF")
+		(at 300.99 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "405e8b96-6683-53dc-842c-b326b7eff531")
+		(property "Reference" "C90"
+			(at 304.8 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470nF"
+			(at 304.8 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 300.99 67.818 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
+			(at 300.99 76.454 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
+			(at 300.99 74.422 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 300.99 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B474KA8NNNC"
+			(at 300.99 72.898 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C1623"
+			(at 300.99 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 300.99 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 300.99 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b93c17e-0f72-50bd-859d-3c04abd19c63")
+		)
+		(pin "2"
+			(uuid "5ef742bb-8169-5487-ac17-2bc0410cc083")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
+					(reference "C90")
+					(unit 1)
 				)
 			)
 		)
@@ -8459,7 +8181,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 187.96 270)
+		(at 345.44 72.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8469,7 +8191,7 @@
 		(dnp no)
 		(uuid "8e34f224-4d12-5c3c-b312-102aa7398f11")
 		(property "Reference" "TP10"
-			(at 257.81 187.96 90)
+			(at 351.79 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8480,7 +8202,7 @@
 			)
 		)
 		(property "Value" "PHASE_A"
-			(at 257.81 190.5 90)
+			(at 351.79 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8492,7 +8214,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 187.96 0)
+			(at 345.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8503,7 +8225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 187.96 0)
+			(at 345.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8514,7 +8236,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 187.96 0)
+			(at 345.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,6 +8683,143 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
 					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_470nF")
+		(at 300.99 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9514182b-c4bf-5aae-8fde-d114f620cda8")
+		(property "Reference" "C92"
+			(at 304.8 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470nF"
+			(at 304.8 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 300.99 103.378 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
+			(at 300.99 112.014 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
+			(at 300.99 109.982 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 300.99 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B474KA8NNNC"
+			(at 300.99 108.458 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C1623"
+			(at 300.99 113.792 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 300.99 105.156 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 300.99 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01bd0818-e403-54a5-848e-318f5423dd9e")
+		)
+		(pin "2"
+			(uuid "e4d2da9d-2ffc-5fcc-bf61-074e8684fec3")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -9919,7 +9778,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 203.2 270)
+		(at 378.46 72.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9929,7 +9788,7 @@
 		(dnp no)
 		(uuid "c1c33377-8a39-5d38-a80d-2000b6cf0212")
 		(property "Reference" "TP13"
-			(at 257.81 203.2 90)
+			(at 384.81 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9940,7 +9799,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 205.74 90)
+			(at 384.81 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,7 +9811,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 203.2 0)
+			(at 378.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9963,7 +9822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 203.2 0)
+			(at 378.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9974,7 +9833,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 203.2 0)
+			(at 378.46 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10427,8 +10286,145 @@
 		)
 	)
 	(symbol
+		(lib_id "GS_Capacitor_0603:C_0603_470nF")
+		(at 300.99 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d71b1c25-f1b7-57cf-9980-56516ccacedf")
+		(property "Reference" "C91"
+			(at 304.8 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470nF"
+			(at 304.8 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Capacitors:C_0603_1608Metric"
+			(at 300.99 85.598 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1623"
+			(at 300.99 94.234 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470nF 10% Unpolarized Capacitor, 25V Max Voltage, X7R"
+			(at 300.99 92.202 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 300.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B474KA8NNNC"
+			(at 300.99 90.678 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC ID" "C1623"
+			(at 300.99 96.012 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 300.99 87.376 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part Class" "Basic"
+			(at 300.99 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c294a431-fc56-54d5-9993-f02b110e334a")
+		)
+		(pin "2"
+			(uuid "e7ce5b41-09b9-564b-b7bc-ccdd9ae0ba26")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 193.04 270)
+		(at 345.44 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10438,7 +10434,7 @@
 		(dnp no)
 		(uuid "d835d3d7-3e68-5958-a6f9-d593a57c7a37")
 		(property "Reference" "TP11"
-			(at 257.81 193.04 90)
+			(at 351.79 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10449,7 +10445,7 @@
 			)
 		)
 		(property "Value" "GATE_LA"
-			(at 257.81 195.58 90)
+			(at 351.79 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10461,7 +10457,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 193.04 0)
+			(at 345.44 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10472,7 +10468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 193.04 0)
+			(at 345.44 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10483,7 +10479,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 193.04 0)
+			(at 345.44 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11190,7 +11186,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 251.46 213.36 270)
+		(at 378.46 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11200,7 +11196,7 @@
 		(dnp no)
 		(uuid "f8ca858f-ae72-5f1b-a270-8c37a99f6f65")
 		(property "Reference" "TP15"
-			(at 257.81 213.36 90)
+			(at 384.81 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11211,7 +11207,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 215.9 90)
+			(at 384.81 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11219,7 @@
 			)
 		)
 		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 251.46 213.36 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11234,7 +11230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 213.36 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11245,7 +11241,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 251.46 213.36 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

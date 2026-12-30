@@ -3253,6 +3253,18 @@
 		(uuid "f021dfa2-69ff-48bf-a199-b69193c2a189")
 	)
 	(junction
+		(at 143.51 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f98078e-e788-5eb4-9153-0dcc1221ccff")
+	)
+	(junction
+		(at 163.83 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d162ece4-ad29-5751-85fa-0b971d03f032")
+	)
+	(junction
 		(at 156.21 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3438,7 +3450,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 68.58) (xy 143.51 86.36)
+			(xy 143.51 68.58) (xy 143.51 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3448,13 +3460,33 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 60.96) (xy 170.18 60.96)
+			(xy 143.51 76.2) (xy 143.51 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27393109-98b3-5695-acb1-276af1627154")
+	)
+	(wire
+		(pts
+			(xy 156.21 60.96) (xy 163.83 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "665320b3-e5fa-4bea-bc99-722d40797526")
+	)
+	(wire
+		(pts
+			(xy 163.83 60.96) (xy 170.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fdcffbd-93fb-5f00-a553-a32002b40c3a")
 	)
 	(wire
 		(pts
@@ -3465,16 +3497,6 @@
 			(type default)
 		)
 		(uuid "67a179bf-ca7c-4de5-aae2-37b4039f80e0")
-	)
-	(wire
-		(pts
-			(xy 185.42 30.48) (xy 172.72 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67ab56fa-32f0-50e7-be42-db94a5bc85ed")
 	)
 	(wire
 		(pts
@@ -4139,16 +4161,163 @@
 		)
 		(uuid "d8281f9d-8ae2-4193-a7a4-2ddbf88df305")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 172.72 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 143.51 76.2 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "fa9cebb3-d5b0-5c3c-b9b2-a2b5e6599b67")
+		(property "Reference" "TP16"
+			(at 149.86 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify right)
 		)
-		(uuid "fdfab771-d374-58e4-b74f-c8a2b12b26cb")
+		(property "Value" "GND"
+			(at 149.86 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 143.51 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 143.51 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b591dc3-a065-57d5-abce-b239b0301230")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 163.83 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c6fd63c5-4402-5fcd-96df-2552ce07d611")
+		(property "Reference" "TP5"
+			(at 166.37 57.658 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+5V"
+			(at 166.37 60.198 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 163.83 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 163.83 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54839ad0-f96c-53e4-b0fe-1016945ca36d")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "GS_Capacitor_1206:C_1206_10uF")
@@ -6428,85 +6597,6 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
 					(reference "NT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 185.42 30.48 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "fa9cebb3-d5b0-5c3c-b9b2-a2b5e6599b67")
-		(property "Reference" "TP16"
-			(at 191.77 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 191.77 33.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 185.42 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 185.42 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b591dc3-a065-57d5-abce-b239b0301230")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417/76874d38-1bef-4b86-9e68-e418a520b394"
-					(reference "TP16")
 					(unit 1)
 				)
 			)

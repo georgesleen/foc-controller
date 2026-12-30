@@ -4467,6 +4467,12 @@
 		(uuid "d52d97b7-7a83-5e48-95a0-c60896b4a1bd")
 	)
 	(junction
+		(at 114.3 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35a8431e-bc5e-5a53-a182-542e4e05d69e")
+	)
+	(junction
 		(at 309.88 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5095,16 +5101,6 @@
 		)
 		(uuid "0d9eb655-5b70-5f96-bf44-4c57bd7b73fb")
 	)
-	(wire
-		(pts
-			(xy 60.96 86.36) (xy 48.26 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0df3045b-0fd6-517c-908c-85176a412852")
-	)
 	(bus
 		(pts
 			(xy 121.92 160.02) (xy 121.92 157.48)
@@ -5557,13 +5553,23 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 86.36) (xy 157.48 86.36)
+			(xy 99.06 86.36) (xy 114.3 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5cb9c3b5-0270-5b65-ab07-f2defb641361")
+	)
+	(wire
+		(pts
+			(xy 114.3 86.36) (xy 157.48 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9892adc6-d000-5a58-9d58-5192e2dfff95")
 	)
 	(wire
 		(pts
@@ -6335,16 +6341,6 @@
 		)
 		(uuid "299edd2f-9a70-5838-80e2-acf8f3057c16")
 	)
-	(label "DVDD"
-		(at 48.26 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2d094505-7b82-5034-9af2-f64272a2a241")
-	)
 	(label "PHASE_ADC.~{CS}"
 		(at 271.78 124.46 180)
 		(effects
@@ -7066,6 +7062,85 @@
 			(justify left)
 		)
 		(uuid "fe849c99-6a5c-58be-bd96-1fcf977d2582")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 114.3 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
+		(property "Reference" "TP17"
+			(at 116.84 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DVDD"
+			(at 116.84 85.598 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -10845,85 +10920,6 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
 					(reference "C130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 60.96 86.36 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "e6b4c272-fe49-5489-9690-f7f238f25c88")
-		(property "Reference" "TP17"
-			(at 67.31 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DVDD"
-			(at 67.31 88.9 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 60.96 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 60.96 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "280064f8-1aaa-559d-bf4b-5238b8b68230")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8"
-					(reference "TP17")
 					(unit 1)
 				)
 			)
