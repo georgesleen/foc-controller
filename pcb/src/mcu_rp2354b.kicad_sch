@@ -4771,6 +4771,10 @@
 		(uuid "30ca61ce-bae5-5b94-8ca0-89167b5f25f4")
 	)
 	(no_connect
+		(at 220.98 182.88)
+		(uuid "a6a1254c-fbf7-53fc-b499-64c82403a937")
+	)
+	(no_connect
 		(at 139.7 172.72)
 		(uuid "570b21e5-66c8-5741-9b0e-3d86e9f9d1c5")
 	)
@@ -5338,16 +5342,6 @@
 			(type default)
 		)
 		(uuid "337eb3c0-e48e-50e2-a645-da775b82ff26")
-	)
-	(wire
-		(pts
-			(xy 220.98 182.88) (xy 226.06 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34d367b4-77d9-5ec4-bb2d-70060574b49c")
 	)
 	(wire
 		(pts
@@ -7022,17 +7016,6 @@
 			(justify left)
 		)
 		(uuid "d2b83080-58a3-5111-945f-e02440288ad0")
-	)
-	(hierarchical_label "RC_PWM"
-		(shape input)
-		(at 226.06 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "db3b4441-11aa-5030-ac8b-d0de8dec63be")
 	)
 	(hierarchical_label "QWIIC_I2C1{I2C}"
 		(shape bidirectional)

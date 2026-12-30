@@ -11,7 +11,7 @@ Verifies the User IO sheet:
 - Qwiic pull-ups to 3.3 V, which cutting JP2 removes
 - A series resistor on every encoder and comms signal limits the current when
   a wrong cable makes two outputs drive one line
-- RC header pin 2 isolated from 5 V unless JP4 is bridged
+- JP4 leaving the comms connector supply pin open, or selecting 3.3 V or 5 V
 """
 
 from __future__ import annotations
@@ -32,7 +32,6 @@ IDLE = {
     "/~_PD_FAULT_": 3.3,
     "/PD_PG": 0.0,
     "/RGB_LED": 0.0,
-    "/RC_PWM": 0.0,
     "/CAN.TX": 3.3,
     "/SWD.SWCLK": 3.3,
     "/SWD.SWDIO": 3.3,
@@ -62,13 +61,13 @@ PORT_PINS = {
     "/ENC_SPI1.SCK": "J9-Pin_3",
     "/ENC_SPI1.MISO": "J9-Pin_4",
     "/ENC_SPI1.MOSI": "J9-Pin_5",
-    "/COMMS.CS": "J10-Pin_2",
-    "/COMMS.SCK": "J10-Pin_3",
-    "/COMMS.MISO": "J10-Pin_4",
-    "/COMMS.MOSI": "J10-Pin_5",
+    "/COMMS.CS": "J10-Pin_1",
+    "/COMMS.SCK": "J10-Pin_2",
+    "/COMMS.MISO": "J10-Pin_3",
+    "/COMMS.MOSI": "J10-Pin_4",
 }
-# RC header pin 2.
-RC_POWER_PIN = "/RC_VCC"
+# Comms connector pin 5.
+COMMS_POWER_PIN = "/COMMS_VCC"
 # A typical RC BEC output, set above the board's 5 V.
 EXTERNAL_BEC = 6.0
 # Highest current through an open jumper or a dark LED that still counts as none.
@@ -227,16 +226,19 @@ def test_cutting_jp2_removes_the_qwiic_pull_ups(
     assert point.supply(node).near(-sunk, kitest.Tolerance.abs(LEAKAGE_MAX))
 
 
-def test_rc_pin_2_does_not_meet_an_external_bec_by_default(
+def test_the_comms_supply_pin_does_not_meet_an_external_bec_by_default(
     ng: kitest.Ngspice, design: kitest.Design
 ) -> None:
-    point = op(ng, netlist(design), {RC_POWER_PIN: EXTERNAL_BEC})
-    assert abs(point.supply(RC_POWER_PIN).amps()) < LEAKAGE_MAX
+    point = op(ng, netlist(design), {COMMS_POWER_PIN: EXTERNAL_BEC})
+    assert abs(point.supply(COMMS_POWER_PIN).amps()) < LEAKAGE_MAX
 
 
-def test_bridging_jp4_puts_5_v_on_rc_pin_2(ng: kitest.Ngspice, design: kitest.Design) -> None:
-    point = op(ng, netlist(design, {"JP4": "closed"}))
-    assert point.node(RC_POWER_PIN).near(5.0, kitest.Tolerance.abs(0.01))
+@pytest.mark.parametrize(("position", "volts"), [("1-2", 3.3), ("2-3", 5.0)])
+def test_jp4_selects_the_comms_supply(
+    ng: kitest.Ngspice, design: kitest.Design, position: str, volts: float
+) -> None:
+    point = op(ng, netlist(design, {"JP4": position}))
+    assert point.node(COMMS_POWER_PIN).near(volts, kitest.Tolerance.abs(0.01))
 
 
 @pytest.mark.parametrize("signal", PORT_PINS)

@@ -5495,16 +5495,6 @@
 		)
 		(uuid "6494df8f-7598-4c26-812a-b0119fde35a8")
 	)
-	(wire
-		(pts
-			(xy 81.28 222.25) (xy 101.6 222.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6530fafa-3b8c-58db-82ce-3beb51f72abd")
-	)
 	(bus
 		(pts
 			(xy 208.28 208.28) (xy 238.76 208.28)
@@ -5684,16 +5674,6 @@
 			(type default)
 		)
 		(uuid "7a93b0a5-0eb6-48f3-bbd9-e0be91cab407")
-	)
-	(wire
-		(pts
-			(xy 208.28 213.36) (xy 238.76 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ba92a12-1291-5573-819d-1b3ebf2e4605")
 	)
 	(wire
 		(pts
@@ -7605,16 +7585,6 @@
 		)
 		(uuid "b6f4e72e-ac50-5602-9ec7-039197a3e445")
 	)
-	(label "RC_PWM"
-		(at 238.76 213.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b703bd79-0556-56ad-9cd2-155e5a461951")
-	)
 	(label "ISNS_C"
 		(at 331.47 71.12 0)
 		(effects
@@ -7674,16 +7644,6 @@
 			(justify right bottom)
 		)
 		(uuid "bccf6a15-4eb4-50f2-a6be-b45d8984611f")
-	)
-	(label "RC_PWM"
-		(at 101.6 222.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c145cdaf-2f7a-5852-97f5-b9c8933ab8e7")
 	)
 	(label "USB.CC1"
 		(at 67.31 146.05 0)
@@ -15196,16 +15156,6 @@
 				(justify right)
 			)
 		)
-		(pin "RC_PWM" input
-			(at 208.28 213.36 0)
-			(uuid "61d6c81f-87ee-55fe-b559-af984678c874")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "RGB_LED" output
 			(at 208.28 215.9 0)
 			(uuid "38885631-25fb-5b47-87e2-fbeb903867e1")
@@ -16713,16 +16663,6 @@
 		(pin "CAN{CAN}" bidirectional
 			(at 81.28 217.17 0)
 			(uuid "37ba95eb-a3d5-55c4-bc8c-b7beb4a344e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "RC_PWM" output
-			(at 81.28 222.25 0)
-			(uuid "9ea50e5c-15d8-5389-adfc-39202af77ae6")
 			(effects
 				(font
 					(size 1.27 1.27)
