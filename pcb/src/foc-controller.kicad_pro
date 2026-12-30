@@ -515,6 +515,26 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.29,
+        "name": "USB 90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.29,
+        "tuning_profile": ""
+      },
+      {
+        "diff_pair_gap": 0.4,
+        "diff_pair_width": 0.2,
+        "name": "CAN 120R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -522,7 +542,20 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB 90R",
+        "pattern": "/USB.D*"
+      },
+      {
+        "netclass": "USB 90R",
+        "pattern": "/USB_PRO.D*"
+      },
+      {
+        "netclass": "CAN 120R",
+        "pattern": "/User IO/CAN*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
