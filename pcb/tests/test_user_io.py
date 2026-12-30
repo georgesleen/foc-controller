@@ -5,6 +5,7 @@ Verifies the User IO sheet:
 - RGB status LED supplied inside its range from VLOGIC, with the 3.3 V GPIO
   crossing its data input thresholds
 - Battery, OCP and USB-PD LEDs light on their own signal only
+- CAN transceiver loopback, and a recessive bus while the MCU is in reset
 - JP1 placing the 120 ohm CAN termination
 - JP3 selecting 3.3 V or 5 V for the encoder connector
 - Qwiic pull-ups to 3.3 V, which cutting JP2 removes
@@ -32,6 +33,7 @@ IDLE = {
     "/PD_PG": 0.0,
     "/RGB_LED": 0.0,
     "/RC_PWM": 0.0,
+    "/CAN.TX": 3.3,
     "/SWD.SWCLK": 3.3,
     "/SWD.SWDIO": 3.3,
     "/DBG_UART0.TX": 3.3,
@@ -45,6 +47,14 @@ VIL = 0.8
 PAD_PULL_UP_OHMS = 32e3
 QWIIC_PULL_UP_OHMS = 5.1e3
 CAN_TERMINATION_OHMS = 120.0
+# ISO 11898-2 minimum dominant differential output.
+CAN_VOD_MIN = 1.5
+# Highest recessive differential a receiver must read as recessive.
+CAN_RECESSIVE_MAX = 0.5
+# Lowest voltage the SN65HVD230 D input reads as recessive.
+CAN_D_VIH = 2.0
+# Strongest RP2350 pad pull-down at 3.3 V, which every GPIO has in reset.
+PAD_PULL_DOWN_OHMS = 36e3
 PORT_SERIES_OHMS = 100.0
 # Connector and pin of each multi-mode port signal.
 PORT_PINS = {
@@ -151,15 +161,44 @@ def test_each_indicator_lights_on_its_signal_only(
     assert abs(lit.node(node).volts() - far_volts) / ohms > LED_ON_MIN
 
 
+def can_bus(ng: kitest.Ngspice, design: kitest.Design, tx: float) -> kitest.OperatingPoint:
+    """The unterminated bus with CAN.TX at `tx`."""
+    return op(ng, netlist(design), {"/CAN.TX": tx})
+
+
+def differential(point: kitest.OperatingPoint) -> float:
+    return point.between("/CAN+", "/CAN-").volts()
+
+
+def test_a_dominant_bit_loops_back_to_can_rx(ng: kitest.Ngspice, design: kitest.Design) -> None:
+    dominant = can_bus(ng, design, tx=0.0)
+    assert differential(dominant) > CAN_VOD_MIN
+    assert dominant.node("/CAN.RX").near(0.0, kitest.Tolerance.abs(0.1))
+    recessive = can_bus(ng, design, tx=3.3)
+    assert abs(differential(recessive)) < CAN_RECESSIVE_MAX
+    assert recessive.node("/CAN.RX").near(3.3, kitest.Tolerance.abs(0.1))
+
+
+def test_the_bus_is_recessive_while_the_mcu_is_in_reset(
+    ng: kitest.Ngspice, design: kitest.Design
+) -> None:
+    deck = netlist(design) + f"\nR_PAD /CAN.TX /GND {PAD_PULL_DOWN_OHMS}\n"
+    driven = {node: v for node, v in DRIVEN.items() if node != "/CAN.TX"}
+    point = ng.run_op(deck, [kitest.DcSupply(node, v) for node, v in driven.items()])
+    assert point.node("/CAN.TX").volts() > CAN_D_VIH
+    assert abs(differential(point)) < CAN_RECESSIVE_MAX
+
+
 def test_jp1_places_the_120_ohm_termination_across_the_bus(
     ng: kitest.Ngspice, design: kitest.Design
 ) -> None:
-    bus = {"/CAN.H": 3.0, "/CAN.L": 1.0}
-    unterminated = op(ng, netlist(design), bus)
-    assert abs(unterminated.supply("/CAN.H").amps()) < LEAKAGE_MAX
-    terminated = op(ng, netlist(design, {"JP1": "closed"}), bus)
-    expected = (bus["/CAN.H"] - bus["/CAN.L"]) / CAN_TERMINATION_OHMS
-    assert terminated.supply("/CAN.H").near(expected, kitest.Tolerance.percent(1.0))
+    bus = {"/CAN+": 3.0, "/CAN-": 1.0}
+    expected = (bus["/CAN+"] - bus["/CAN-"]) / CAN_TERMINATION_OHMS
+    # The recessive transceiver loads the bus through its input resistance.
+    unterminated = op(ng, netlist(design), bus).supply("/CAN+").amps()
+    assert abs(unterminated) < 0.05 * expected
+    terminated = op(ng, netlist(design, {"JP1": "closed"}), bus).supply("/CAN+").amps()
+    assert terminated - unterminated == pytest.approx(expected, rel=0.01)
 
 
 @pytest.mark.parametrize(("position", "volts"), [(None, 3.3), ("2-3", 5.0)])

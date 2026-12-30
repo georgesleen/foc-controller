@@ -1,13 +1,12 @@
-"""kitest verification suite for pcb/src/mcu_io.kicad_sch.
+"""kitest verification suite for pcb/src/sensing.kicad_sch.
 
-Verifies the MCU IO sheet:
+Verifies the Sensing sheet:
 - VBUS and VBAT sense dividers (100k / 10k) stay inside the 3.3 V ADC range,
   with D17 blocking a reversed battery
 - VBUS_SENSE anti-alias filter (100k || 10k with 10 nF, corner 1.75 kHz)
 - FET and brake NTC dividers readable from -20 C to 120 C, with at least one
   ADC step per degree at the hot end, and an open or shorted thermistor
   reading outside that range
-- CAN transceiver loopback, and a recessive bus while the MCU is in reset
 """
 
 from __future__ import annotations
@@ -19,26 +18,15 @@ from pathlib import Path
 import kitest
 import pytest
 
-SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "mcu_io.kicad_sch"
+SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "sensing.kicad_sch"
 
 RAILS = {"/GND": 0.0, "/3.3V": 3.3, "/VBUS": 20.0, "/VBAT": 16.8}
-# MCU outputs into this sheet, at rest: CAN recessive.
-MCU_OUTPUTS = {"/CAN_TX": 3.3}
-DRIVEN = {**RAILS, **MCU_OUTPUTS}
 ADC_FULL_SCALE = 3.3
 # Highest VBUS the HUSB238 can negotiate, plus the PD tolerance.
 VBUS_MAX = 21.0
 # A full 4S pack.
 VBAT_MAX = 16.8
 SENSE_RATIO = 10e3 / (100e3 + 10e3)
-# ISO 11898-2 minimum dominant differential output.
-CAN_VOD_MIN = 1.5
-# Highest recessive differential a receiver must read as recessive.
-CAN_RECESSIVE_MAX = 0.5
-# Lowest voltage the SN65HVD230 D input reads as recessive.
-CAN_D_VIH = 2.0
-# Strongest RP2350 pad pull-down at 3.3 V, which every GPIO has in reset.
-PAD_PULL_DOWN_OHMS = 36e3
 # One step of the RP2350's 12-bit ADC on a 3.3 V reference.
 ADC_STEP = 3.3 / 4096
 # The NTC dividers: thermistor by sense net.
@@ -70,8 +58,8 @@ def op(
     deck: str,
     **overrides: float,
 ) -> kitest.OperatingPoint:
-    """Solve `deck` with the rails and MCU outputs driven, as `overrides` changes them."""
-    volts = {**DRIVEN, **{f"/{node}": v for node, v in overrides.items()}}
+    """Solve `deck` with the rails driven, as `overrides` changes them."""
+    volts = {**RAILS, **{f"/{node}": v for node, v in overrides.items()}}
     return ng.run_op(deck, [kitest.DcSupply(node, v) for node, v in volts.items()])
 
 
@@ -90,7 +78,7 @@ def test_vbus_sense_filter_corner_is_near_1_75_khz(
     corner = 1 / (2 * math.pi * (100e3 * 10e3 / 110e3) * 10e-9)
     supplies = [
         kitest.AcSupply(node).bias(v).magnitude(1.0 if node == "/VBUS" else 0.0)
-        for node, v in DRIVEN.items()
+        for node, v in RAILS.items()
     ]
     spectra = ng.run_ac(
         netlist(design), supplies, kitest.Ac(kitest.Sweep.Dec, points=50, fstart=10.0, fstop=1e6)
@@ -163,30 +151,3 @@ def test_a_shorted_thermistor_reads_below_the_working_range(
 ) -> None:
     deck = netlist(design, faults={THERMISTORS[node]: "short"})
     assert op(ng, deck).node(node).volts() < NTC_SHORTED_BELOW
-
-
-def can_bus(ng: kitest.Ngspice, design: kitest.Design, tx: float) -> kitest.OperatingPoint:
-    """The unterminated bus with CAN_TX at `tx`."""
-    return op(ng, netlist(design), CAN_TX=tx)
-
-
-def differential(point: kitest.OperatingPoint) -> float:
-    return point.between("/CAN.H", "/CAN.L").volts()
-
-
-def test_a_dominant_bit_loops_back_to_can_rx(ng: kitest.Ngspice, design: kitest.Design) -> None:
-    dominant = can_bus(ng, design, tx=0.0)
-    assert differential(dominant) > CAN_VOD_MIN
-    assert dominant.node("/CAN_RX").near(0.0, kitest.Tolerance.abs(0.1))
-    recessive = can_bus(ng, design, tx=3.3)
-    assert abs(differential(recessive)) < CAN_RECESSIVE_MAX
-    assert recessive.node("/CAN_RX").near(3.3, kitest.Tolerance.abs(0.1))
-
-
-def test_the_bus_is_recessive_while_the_mcu_is_in_reset(
-    ng: kitest.Ngspice, design: kitest.Design
-) -> None:
-    deck = netlist(design) + f"\nR_PAD /CAN_TX /GND {PAD_PULL_DOWN_OHMS}\n"
-    point = ng.run_op(deck, [kitest.DcSupply(node, v) for node, v in RAILS.items()])
-    assert point.node("/CAN_TX").volts() > CAN_D_VIH
-    assert abs(differential(point)) < CAN_RECESSIVE_MAX

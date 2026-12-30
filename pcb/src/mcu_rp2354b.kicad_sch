@@ -5603,7 +5603,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 180.34) (xy 360.68 180.34)
+			(xy 355.6 218.44) (xy 360.68 218.44)
 		)
 		(stroke
 			(width 0)
@@ -5653,7 +5653,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 177.8) (xy 360.68 177.8)
+			(xy 355.6 215.9) (xy 360.68 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5893,7 +5893,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 177.8) (xy 314.96 177.8)
+			(xy 220.98 177.8) (xy 271.78 177.8)
 		)
 		(stroke
 			(width 0)
@@ -5973,7 +5973,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 182.88) (xy 360.68 182.88)
+			(xy 355.6 220.98) (xy 360.68 220.98)
 		)
 		(stroke
 			(width 0)
@@ -6003,7 +6003,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 180.34) (xy 314.96 180.34)
+			(xy 220.98 180.34) (xy 271.78 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6240,16 +6240,6 @@
 			(type default)
 		)
 		(uuid "f4f8a2c8-30e1-5ce9-8b24-e4618f4f5270")
-	)
-	(bus
-		(pts
-			(xy 355.6 193.04) (xy 360.68 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f630d0eb-372a-5aa6-a83a-e967e056a240")
 	)
 	(wire
 		(pts
@@ -6658,7 +6648,7 @@
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 360.68 182.88 0)
+		(at 360.68 220.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6724,7 +6714,7 @@
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
-		(at 360.68 177.8 0)
+		(at 360.68 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6834,7 +6824,7 @@
 	)
 	(hierarchical_label "VBAT"
 		(shape input)
-		(at 360.68 180.34 0)
+		(at 360.68 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6964,17 +6954,6 @@
 		)
 		(uuid "d1767e15-e883-5db5-8a61-a7fe789de62b")
 	)
-	(hierarchical_label "CAN{CAN}"
-		(shape bidirectional)
-		(at 360.68 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d25c7028-323f-5c44-9c86-8474fde4b02e")
-	)
 	(hierarchical_label "~{PD_EN}"
 		(shape output)
 		(at 226.06 137.16 0)
@@ -7062,6 +7041,75 @@
 			(justify left)
 		)
 		(uuid "fe849c99-6a5c-58be-bd96-1fcf977d2582")
+	)
+	(bus
+		(pts
+			(xy 274.32 177.8) (xy 274.32 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc402da6-15aa-5afb-974f-7444344c7af3")
+	)
+	(bus
+		(pts
+			(xy 274.32 175.26) (xy 279.4 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14082a05-603b-5ccf-a5cf-1a99962add58")
+	)
+	(bus_entry
+		(at 271.78 180.34)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c071246c-e87c-5673-8acb-84c5f7cbaa0a")
+	)
+	(bus_entry
+		(at 271.78 177.8)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651b821b-9913-5b1a-891a-63690990e271")
+	)
+	(hierarchical_label "CAN{CAN}"
+		(shape bidirectional)
+		(at 279.4 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e51c4b93-ae40-5ba2-aa85-e7f07a54fb28")
+	)
+	(label "CAN.TX"
+		(at 271.78 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8df4a348-ca21-5d2e-a3a5-0b801aa5a146")
+	)
+	(label "CAN.RX"
+		(at 271.78 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "161c4f9b-e93b-5096-91a0-ffaca9b519a6")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -11198,8 +11246,8 @@
 		)
 	)
 	(sheet
-		(at 314.96 172.72)
-		(size 40.64 63.5)
+		(at 314.96 210.82)
+		(size 40.64 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -11213,8 +11261,8 @@
 			(color 153 200 173 1)
 		)
 		(uuid "e19ebb73-03e9-5720-9e7f-59a2a6c63950")
-		(property "Sheetname" "MCU IO"
-			(at 314.96 172.0084 0)
+		(property "Sheetname" "Sensing"
+			(at 314.96 210.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11224,7 +11272,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mcu_io.kicad_sch"
+		(property "Sheetfile" "sensing.kicad_sch"
 			(at 314.96 236.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11233,26 +11281,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "CAN_TX" input
-			(at 314.96 177.8 180)
-			(uuid "20c384e4-4228-59c1-8eab-2b06a07ae42e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CAN_RX" output
-			(at 314.96 180.34 180)
-			(uuid "8e90b808-6848-55e5-a0e9-6dd2eb907abf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "VBUS_SENSE" output
@@ -11296,7 +11324,7 @@
 			)
 		)
 		(pin "VBUS" input
-			(at 355.6 177.8 0)
+			(at 355.6 215.9 0)
 			(uuid "6d7ed96c-7674-5ce1-8c2a-45885b3d0939")
 			(effects
 				(font
@@ -11306,7 +11334,7 @@
 			)
 		)
 		(pin "VBAT" input
-			(at 355.6 180.34 0)
+			(at 355.6 218.44 0)
 			(uuid "7fdcb296-365f-5ed3-b374-f653451c9721")
 			(effects
 				(font
@@ -11316,18 +11344,8 @@
 			)
 		)
 		(pin "3.3V" input
-			(at 355.6 182.88 0)
+			(at 355.6 220.98 0)
 			(uuid "e07497b9-cb6e-5fde-9032-1bc185420b04")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CAN{CAN}" bidirectional
-			(at 355.6 193.04 0)
-			(uuid "4c665242-17b8-52da-bdd1-6f834c962f76")
 			(effects
 				(font
 					(size 1.27 1.27)

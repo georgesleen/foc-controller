@@ -5,7 +5,7 @@
 	(uuid "7d143fdb-375d-50d8-b3bd-a36a1eb01437")
 	(paper "A4")
 	(title_block
-		(title "MCU IO: CAN, sensing")
+		(title "Sensing: Voltages and Temperatures")
 		(rev "v1.0.0")
 		(company "George Sleen")
 	)
@@ -685,352 +685,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "GS_IC:SN65HVD230DR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -2.54 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "SN65HVD230DR"
-				(at -2.54 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" "GS_SO:SOIC-8_L4.9-W3.9-P1.27-LS6.0-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C12084.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SN65HVD230DR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC ID" "C12084"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "SOIC-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB Part Class" "Extended"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SN65HVD230DR.lib"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Name" "SN65HVD230DR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "SUBCKT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "can transeiver ti low-power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SN65HVD230DR_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "SN65HVD230DR_1_1"
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "R"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "Vref"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "Rs"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1880,29 +1534,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "CAN transceiver for DroneCAN (can2040 on PIO1). Rs to GND selects high-speed mode. R99 holds the bus recessive while the MCU is in reset. The connector, its ESD part and the termination jumper are on the User IO sheet."
-		(exclude_from_sim no)
-		(at 43.18 27.94 0)
-		(size 76.2 8.89)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "3bee8531-1a69-55f0-87ae-098e920398bf")
-	)
 	(text_box "Dividers 100k/10k: 1.91 V at 21 V, 3.29 V at the 35.5 V TVS clamp. D17 blocks a reversed battery. Place TH1 at the Phase B half-bridge and TH2 at the brake resistors."
 		(exclude_from_sim no)
-		(at 25.4 152.4 0)
+		(at 25.4 91.44 0)
 		(size 205.74 6.35)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1921,90 +1555,56 @@
 		(uuid "7c419f44-2fae-563c-9f48-a04d964f10ef")
 	)
 	(junction
-		(at 149.86 124.46)
+		(at 149.86 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29f30905-02ec-5f8c-930f-b8be5508c1dc")
 	)
 	(junction
-		(at 210.82 124.46)
+		(at 210.82 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35d7c300-2480-5b68-b74a-26be31e519d2")
 	)
 	(junction
-		(at 157.48 124.46)
+		(at 157.48 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e44b0bb-0d4f-57ca-81ed-38732fde85e1")
 	)
 	(junction
-		(at 50.8 124.46)
+		(at 50.8 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73cbbc3a-8da2-5399-b027-2a776561f058")
 	)
 	(junction
-		(at 203.2 124.46)
+		(at 203.2 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b865e96-574f-517f-845a-3a746cdf6101")
 	)
 	(junction
-		(at 104.14 124.46)
+		(at 104.14 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e66d804-1341-5c92-8133-d2ac4dd1b84b")
 	)
 	(junction
-		(at 76.2 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9db0bac5-7a6d-5201-9499-c152ecb7cee9")
-	)
-	(junction
-		(at 43.18 124.46)
+		(at 43.18 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aeef0f74-c0a8-5a15-ac5b-5111afeb2995")
 	)
 	(junction
-		(at 45.72 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b08ce23a-7c9c-5266-9440-287fd775c5eb")
-	)
-	(junction
-		(at 96.52 124.46)
+		(at 96.52 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea75688f-610a-53d1-887e-0afba68dbba3")
 	)
-	(no_connect
-		(at 66.04 68.58)
-		(uuid "4cedab9c-72a4-5b1b-a1d9-3e8209fc426b")
-	)
-	(bus_entry
-		(at 99.06 68.58)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b9eb01f-b062-5d69-aeda-9e9b621059ca")
-	)
-	(bus_entry
-		(at 99.06 66.04)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f113cb73-fb73-5acf-8d71-8b4e7f0e396d")
-	)
 	(wire
 		(pts
-			(xy 50.8 134.62) (xy 50.8 137.16)
+			(xy 50.8 73.66) (xy 50.8 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2014,7 +1614,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 124.46) (xy 210.82 127)
+			(xy 210.82 63.5) (xy 210.82 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2024,7 +1624,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 134.62) (xy 203.2 137.16)
+			(xy 203.2 73.66) (xy 203.2 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2034,17 +1634,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 76.2) (xy 76.2 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15f63831-7fe4-5777-949b-7dfd5e127235")
-	)
-	(wire
-		(pts
-			(xy 210.82 134.62) (xy 210.82 137.16)
+			(xy 210.82 73.66) (xy 210.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2054,7 +1644,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 124.46) (xy 203.2 127)
+			(xy 203.2 63.5) (xy 203.2 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2064,7 +1654,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 88.9 124.46)
+			(xy 96.52 63.5) (xy 88.9 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2074,27 +1664,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 66.04) (xy 40.64 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "397f39da-735d-584b-ae17-919959bca718")
-	)
-	(wire
-		(pts
-			(xy 68.58 53.34) (xy 68.58 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b74485f-be4e-50f1-943b-136c1d584005")
-	)
-	(wire
-		(pts
-			(xy 157.48 124.46) (xy 149.86 124.46)
+			(xy 157.48 63.5) (xy 149.86 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2104,17 +1674,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 71.12) (xy 63.5 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "469ae3b0-953f-5f99-a9f5-4fdec3c86b5d")
-	)
-	(wire
-		(pts
-			(xy 50.8 115.57) (xy 50.8 113.03)
+			(xy 50.8 54.61) (xy 50.8 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2124,17 +1684,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 45.72) (xy 76.2 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e1438df-c678-5d7f-aa36-27a814448f98")
-	)
-	(wire
-		(pts
-			(xy 43.18 134.62) (xy 43.18 137.16)
+			(xy 43.18 73.66) (xy 43.18 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2144,17 +1694,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 63.5) (xy 40.64 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "596ed754-474c-55fa-abde-396e66ff45c6")
-	)
-	(wire
-		(pts
-			(xy 50.8 124.46) (xy 43.18 124.46)
+			(xy 50.8 63.5) (xy 43.18 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2164,7 +1704,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 124.46) (xy 104.14 127)
+			(xy 104.14 63.5) (xy 104.14 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2174,7 +1714,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 124.46) (xy 149.86 127)
+			(xy 149.86 63.5) (xy 149.86 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2184,27 +1724,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 66.04) (xy 99.06 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88c36549-d768-5067-8c13-fe026ac537fd")
-	)
-	(wire
-		(pts
-			(xy 76.2 45.72) (xy 68.58 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9029cdf4-ae01-5822-bde8-bda5b088a2d1")
-	)
-	(wire
-		(pts
-			(xy 149.86 124.46) (xy 142.24 124.46)
+			(xy 149.86 63.5) (xy 142.24 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2214,7 +1734,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 111.76) (xy 91.44 111.76)
+			(xy 96.52 50.8) (xy 91.44 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2224,7 +1744,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 123.19) (xy 104.14 124.46)
+			(xy 104.14 62.23) (xy 104.14 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2234,17 +1754,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 55.88) (xy 45.72 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98a55839-5dec-504a-b6a0-1d5a78c55109")
-	)
-	(wire
-		(pts
-			(xy 157.48 115.57) (xy 157.48 113.03)
+			(xy 157.48 54.61) (xy 157.48 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2252,19 +1762,9 @@
 		)
 		(uuid "9f2fbcca-da0b-5435-9c8c-84cff2b8ae73")
 	)
-	(bus
-		(pts
-			(xy 101.6 63.5) (xy 106.68 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f86e33e-b9cc-506d-ad11-2c8d5f3eec43")
-	)
 	(wire
 		(pts
-			(xy 43.18 124.46) (xy 43.18 127)
+			(xy 43.18 63.5) (xy 43.18 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2274,7 +1774,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 123.19) (xy 210.82 124.46)
+			(xy 210.82 62.23) (xy 210.82 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2284,7 +1784,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 134.62) (xy 104.14 137.16)
+			(xy 104.14 73.66) (xy 104.14 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2294,7 +1794,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 134.62) (xy 149.86 137.16)
+			(xy 149.86 73.66) (xy 149.86 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2304,7 +1804,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 134.62) (xy 96.52 137.16)
+			(xy 96.52 73.66) (xy 96.52 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2314,7 +1814,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 124.46) (xy 96.52 127)
+			(xy 96.52 63.5) (xy 96.52 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2324,7 +1824,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 124.46) (xy 96.52 124.46)
+			(xy 104.14 63.5) (xy 96.52 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2334,17 +1834,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 58.42) (xy 76.2 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b34aebd0-e854-59dd-b447-92ebbe8ea3e7")
-	)
-	(wire
-		(pts
-			(xy 210.82 115.57) (xy 210.82 113.03)
+			(xy 210.82 54.61) (xy 210.82 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2354,7 +1844,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 124.46) (xy 203.2 124.46)
+			(xy 210.82 63.5) (xy 203.2 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2364,7 +1854,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 124.46) (xy 157.48 127)
+			(xy 157.48 63.5) (xy 157.48 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2374,7 +1864,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 123.19) (xy 157.48 124.46)
+			(xy 157.48 62.23) (xy 157.48 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2382,29 +1872,9 @@
 		)
 		(uuid "c193525d-b1f9-5d96-9a31-9fb17d3ce9a1")
 	)
-	(bus
-		(pts
-			(xy 101.6 66.04) (xy 101.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c85a6bc2-cbb0-5094-bec2-5b798102f546")
-	)
 	(wire
 		(pts
-			(xy 66.04 71.12) (xy 63.5 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cac07eb4-1ccb-586c-ac2e-42af5765208f")
-	)
-	(wire
-		(pts
-			(xy 50.8 123.19) (xy 50.8 124.46)
+			(xy 50.8 62.23) (xy 50.8 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2414,7 +1884,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 111.76) (xy 104.14 115.57)
+			(xy 104.14 50.8) (xy 104.14 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2424,7 +1894,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 134.62) (xy 157.48 137.16)
+			(xy 157.48 73.66) (xy 157.48 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2434,17 +1904,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 68.58) (xy 99.06 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7050cf1-ad6b-582f-aae1-58300b8a65dc")
-	)
-	(wire
-		(pts
-			(xy 43.18 124.46) (xy 35.56 124.46)
+			(xy 43.18 63.5) (xy 35.56 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2454,7 +1914,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 124.46) (xy 195.58 124.46)
+			(xy 203.2 63.5) (xy 195.58 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2464,7 +1924,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 124.46) (xy 50.8 127)
+			(xy 50.8 63.5) (xy 50.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2472,29 +1932,9 @@
 		)
 		(uuid "fd958efd-b4bc-5fe9-952b-6f9cf473e096")
 	)
-	(label "CAN.H"
-		(at 99.06 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "882c21f0-f992-5981-aec6-3d85260e25c2")
-	)
-	(label "CAN.L"
-		(at 99.06 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b69f9d7a-37a0-539a-97bd-e9193721856c")
-	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 210.82 113.03 90)
+		(at 210.82 52.07 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2503,31 +1943,9 @@
 		)
 		(uuid "05dfab3d-5fe3-5825-b5f5-3cfb86b57475")
 	)
-	(hierarchical_label "CAN_TX"
-		(shape input)
-		(at 40.64 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "255dffbb-6d6e-5711-814e-27ab28ef8706")
-	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 63.5 76.2 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2f85d004-88b0-5188-9235-5538265addec")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 149.86 137.16 270)
+		(at 149.86 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2538,7 +1956,7 @@
 	)
 	(hierarchical_label "VBUS_SENSE"
 		(shape output)
-		(at 35.56 124.46 180)
+		(at 35.56 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2549,7 +1967,7 @@
 	)
 	(hierarchical_label "TEMP_FET"
 		(shape output)
-		(at 142.24 124.46 180)
+		(at 142.24 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2560,7 +1978,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 43.18 137.16 270)
+		(at 43.18 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2569,31 +1987,9 @@
 		)
 		(uuid "591de837-7a00-5200-a6fe-77f7c83067f8")
 	)
-	(hierarchical_label "3.3V"
-		(shape input)
-		(at 45.72 53.34 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "59ff638a-2401-5fc2-b4da-0ba332fdf404")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 76.2 78.74 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e5837e3-6972-5acf-b2f4-e12499811d0f")
-	)
 	(hierarchical_label "TEMP_BRAKE"
 		(shape output)
-		(at 195.58 124.46 180)
+		(at 195.58 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2604,7 +2000,7 @@
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
-		(at 50.8 113.03 90)
+		(at 50.8 52.07 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2615,7 +2011,7 @@
 	)
 	(hierarchical_label "VBAT_SENSE"
 		(shape output)
-		(at 88.9 124.46 180)
+		(at 88.9 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2626,18 +2022,7 @@
 	)
 	(hierarchical_label "3.3V"
 		(shape input)
-		(at 76.2 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8cc92676-031b-5024-afac-9363567e5711")
-	)
-	(hierarchical_label "3.3V"
-		(shape input)
-		(at 157.48 113.03 90)
+		(at 157.48 52.07 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2648,7 +2033,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 104.14 137.16 270)
+		(at 104.14 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2659,7 +2044,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 157.48 137.16 270)
+		(at 157.48 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2670,18 +2055,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 68.58 55.88 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bcf36923-6c2b-5572-91ba-fc009c6e530e")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 210.82 137.16 270)
+		(at 210.82 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2692,7 +2066,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 50.8 137.16 270)
+		(at 50.8 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2703,7 +2077,7 @@
 	)
 	(hierarchical_label "VBAT"
 		(shape input)
-		(at 91.44 111.76 180)
+		(at 91.44 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2712,31 +2086,9 @@
 		)
 		(uuid "c507d400-5c96-5168-a447-fead8483f995")
 	)
-	(hierarchical_label "CAN_RX"
-		(shape output)
-		(at 40.64 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ccb0818b-6bb4-572c-bd27-25bfd71cc4f4")
-	)
-	(hierarchical_label "CAN{CAN}"
-		(shape bidirectional)
-		(at 106.68 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dc876c3d-e144-5885-8d2c-9cc5220525fd")
-	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 203.2 137.16 270)
+		(at 203.2 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2747,7 +2099,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 96.52 137.16 270)
+		(at 96.52 76.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2758,7 +2110,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_10k")
-		(at 50.8 130.81 0)
+		(at 50.8 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2768,7 +2120,7 @@
 		(dnp no)
 		(uuid "05a341a0-ed47-5fee-aafe-0c0ec423c509")
 		(property "Reference" "R94"
-			(at 53.34 129.54 0)
+			(at 53.34 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2779,7 +2131,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 53.34 132.08 0)
+			(at 53.34 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2790,7 +2142,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2801,7 +2153,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2812,7 +2164,7 @@
 			)
 		)
 		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2823,7 +2175,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2834,7 +2186,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,7 +2197,7 @@
 			)
 		)
 		(property "LCSC ID" "C25744"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2856,7 +2208,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2219,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 50.8 130.81 0)
+			(at 50.8 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +2246,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_10k")
-		(at 210.82 119.38 0)
+		(at 210.82 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2904,7 +2256,7 @@
 		(dnp no)
 		(uuid "092e375a-5889-5dbf-af72-4d94de4d936a")
 		(property "Reference" "R98"
-			(at 213.36 118.11 0)
+			(at 213.36 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2915,7 +2267,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 213.36 120.65 0)
+			(at 213.36 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2926,7 +2278,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2937,7 +2289,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2948,7 +2300,7 @@
 			)
 		)
 		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,7 +2311,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2970,7 +2322,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2981,7 +2333,7 @@
 			)
 		)
 		(property "LCSC ID" "C25744"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,7 +2344,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3003,7 +2355,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 210.82 119.38 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3029,206 +2381,8 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_IC:SN65HVD230DR")
-		(at 76.2 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1867ed0b-1aa3-5c30-96c6-ae38c5a90c7b")
-		(property "Reference" "U26"
-			(at 78.74 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SN65HVD230DR"
-			(at 78.74 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_SO:SOIC-8_L4.9-W3.9-P1.27-LS6.0-TR"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C12084.pdf"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3.3V CAN transceiver, ISO 11898-2, 1Mbps, slope control and standby via Rs, SOIC-8, JLC Extended"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN65HVD230DR"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C12084"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOIC-8"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Extended"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/SN65HVD230DR.lib"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "SN65HVD230DR"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8"
-			(at 76.2 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7dab94ae-a39a-586a-9a76-4bf9e0fe81e8")
-		)
-		(pin "2"
-			(uuid "3fc7c1fd-5477-5e46-83bd-c994b74b0bde")
-		)
-		(pin "3"
-			(uuid "7d39981d-9aab-578f-9c9b-b632bddd3dd8")
-		)
-		(pin "4"
-			(uuid "3545a1b3-0780-5a3f-a6b6-34970a85741a")
-		)
-		(pin "5"
-			(uuid "e2615e3f-b383-5283-890d-21394c26a280")
-		)
-		(pin "6"
-			(uuid "981f95dd-6262-553c-919d-5f1a15e44e65")
-		)
-		(pin "7"
-			(uuid "0b30ab10-ff26-56b6-97b1-ac3f7b8e6dfa")
-		)
-		(pin "8"
-			(uuid "aebb38dd-d376-5dee-b573-d5642a15e5d4")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "U26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_100k")
-		(at 50.8 119.38 0)
+		(at 50.8 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3238,7 +2392,7 @@
 		(dnp no)
 		(uuid "285488b5-6415-57d4-9363-f948801fc845")
 		(property "Reference" "R93"
-			(at 53.34 118.11 0)
+			(at 53.34 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3249,7 +2403,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 53.34 120.65 0)
+			(at 53.34 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3260,7 +2414,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,7 +2425,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3282,7 +2436,7 @@
 			)
 		)
 		(property "Description" "100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3293,7 +2447,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3304,7 +2458,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1003TCE"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3315,7 +2469,7 @@
 			)
 		)
 		(property "LCSC ID" "C25741"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3326,7 +2480,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3337,7 +2491,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 50.8 119.38 0)
+			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3364,7 +2518,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_100k")
-		(at 104.14 119.38 0)
+		(at 104.14 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3374,7 +2528,7 @@
 		(dnp no)
 		(uuid "3879e16e-847f-523b-83c1-424c04de3eb3")
 		(property "Reference" "R95"
-			(at 106.68 118.11 0)
+			(at 106.68 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3385,7 +2539,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 106.68 120.65 0)
+			(at 106.68 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3396,7 +2550,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3407,7 +2561,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3418,7 +2572,7 @@
 			)
 		)
 		(property "Description" "100k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3429,7 +2583,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3440,7 +2594,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1003TCE"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3451,7 +2605,7 @@
 			)
 		)
 		(property "LCSC ID" "C25741"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +2616,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +2627,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 104.14 119.38 0)
+			(at 104.14 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,144 +2653,8 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Capacitor_0402:C_0402_100nF")
-		(at 68.58 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "56bc15fa-0f59-5778-95e5-424c5021946c")
-		(property "Reference" "C131"
-			(at 66.04 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100nF"
-			(at 66.04 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C307331"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87322daa-7932-5835-8a3a-2545eda0b120")
-		)
-		(pin "2"
-			(uuid "33a549ec-43c4-5958-bf6b-0e70cc51decb")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "C131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_10nF")
-		(at 43.18 130.81 0)
+		(at 43.18 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3646,7 +2664,7 @@
 		(dnp no)
 		(uuid "6a145aba-1435-5bd1-8bf1-34270fd04321")
 		(property "Reference" "C133"
-			(at 40.64 129.54 0)
+			(at 40.64 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3657,7 +2675,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 40.64 132.08 0)
+			(at 40.64 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3668,7 +2686,7 @@
 			)
 		)
 		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3679,7 +2697,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15195"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3690,7 +2708,7 @@
 			)
 		)
 		(property "Description" "10nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3701,7 +2719,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3712,7 +2730,7 @@
 			)
 		)
 		(property "MPN" "CL05B103KB5NNNC"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,7 +2741,7 @@
 			)
 		)
 		(property "LCSC ID" "C15195"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3734,7 +2752,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3745,7 +2763,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 43.18 130.81 0)
+			(at 43.18 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +2790,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_10k")
-		(at 157.48 119.38 0)
+		(at 157.48 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3782,7 +2800,7 @@
 		(dnp no)
 		(uuid "714e31ef-e212-5e70-8cca-18ba805ec6ad")
 		(property "Reference" "R97"
-			(at 160.02 118.11 0)
+			(at 160.02 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3793,7 +2811,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 160.02 120.65 0)
+			(at 160.02 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3804,7 +2822,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3815,7 +2833,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3826,7 +2844,7 @@
 			)
 		)
 		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +2855,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +2866,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,7 +2877,7 @@
 			)
 		)
 		(property "LCSC ID" "C25744"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3870,7 +2888,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +2899,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 157.48 119.38 0)
+			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,144 +2925,8 @@
 		)
 	)
 	(symbol
-		(lib_id "GS_Resistor_0402:R_0402_10k")
-		(at 45.72 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71d09112-58d7-5012-bf27-2d917cff5ac3")
-		(property "Reference" "R99"
-			(at 43.18 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 43.18 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1002TCE"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC ID" "C25744"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part Class" "Basic"
-			(at 45.72 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93c0bcc9-a092-52b5-b53e-339920f25876")
-		)
-		(pin "2"
-			(uuid "c5f35bdb-f102-50f2-8388-49a8b38ba4dc")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/0c9470f0-cd4d-462d-94d0-fa2778745dd8/e19ebb73-03e9-5720-9e7f-59a2a6c63950"
-					(reference "R99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Diodes:D_Switching_100V_150mA")
-		(at 100.33 111.76 180)
+		(at 100.33 50.8 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4054,7 +2936,7 @@
 		(dnp no)
 		(uuid "8a9230d2-a3ec-596c-9c8e-eaa02e03f6f4")
 		(property "Reference" "D17"
-			(at 100.33 106.68 0)
+			(at 100.33 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4064,7 +2946,7 @@
 			)
 		)
 		(property "Value" "100V, 150mA"
-			(at 100.33 109.22 0)
+			(at 100.33 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4074,7 +2956,7 @@
 			)
 		)
 		(property "Footprint" "GS_Diodes:D_SOD-323"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,7 +2967,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2128.pdf"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4096,7 +2978,7 @@
 			)
 		)
 		(property "Description" "Fast switching diode, 100V Vr, 150mA If, 4ns trr, SOD-323, JLC Basic"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4107,7 +2989,7 @@
 			)
 		)
 		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4118,7 +3000,7 @@
 			)
 		)
 		(property "MPN" "1N4148WS"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4129,7 +3011,7 @@
 			)
 		)
 		(property "LCSC ID" "C2128"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4140,7 +3022,7 @@
 			)
 		)
 		(property "Package" "SOD-323"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +3033,7 @@
 			)
 		)
 		(property "Sim.Library" "${GS_SPICE_MODEL_DIR}/1N4148WS.lib"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4162,7 +3044,7 @@
 			)
 		)
 		(property "Sim.Name" "1N4148WS"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4173,7 +3055,7 @@
 			)
 		)
 		(property "Sim.Device" "SUBCKT"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +3066,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +3077,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 100.33 111.76 0)
+			(at 100.33 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4222,7 +3104,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
-		(at 210.82 130.81 0)
+		(at 210.82 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4232,7 +3114,7 @@
 		(dnp no)
 		(uuid "8f3a7ff3-243f-5134-9f11-8446a4405270")
 		(property "Reference" "TH2"
-			(at 213.36 129.54 0)
+			(at 213.36 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4243,7 +3125,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 213.36 132.08 0)
+			(at 213.36 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4254,7 +3136,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +3147,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C13564.pdf"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,7 +3158,7 @@
 			)
 		)
 		(property "Description" "NTC thermistor, 10k 1% at 25C, B25/50 3380K, 0603, JLC Extended"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4287,7 +3169,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4298,7 +3180,7 @@
 			)
 		)
 		(property "MPN" "NCP18XH103F03RB"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,7 +3191,7 @@
 			)
 		)
 		(property "LCSC ID" "C13564"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,7 +3202,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,7 +3213,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4342,7 +3224,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Extended"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +3235,7 @@
 			)
 		)
 		(property "B" "3380"
-			(at 210.82 130.81 0)
+			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4380,7 +3262,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0603:NTC_0603_10k")
-		(at 157.48 130.81 0)
+		(at 157.48 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4390,7 +3272,7 @@
 		(dnp no)
 		(uuid "94efe2c6-b44c-5c1f-9dd3-14e7187f0f89")
 		(property "Reference" "TH1"
-			(at 160.02 129.54 0)
+			(at 160.02 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4401,7 +3283,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 160.02 132.08 0)
+			(at 160.02 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4412,7 +3294,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0603_1608Metric"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4423,7 +3305,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C13564.pdf"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4434,7 +3316,7 @@
 			)
 		)
 		(property "Description" "NTC thermistor, 10k 1% at 25C, B25/50 3380K, 0603, JLC Extended"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4445,7 +3327,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4456,7 +3338,7 @@
 			)
 		)
 		(property "MPN" "NCP18XH103F03RB"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +3349,7 @@
 			)
 		)
 		(property "LCSC ID" "C13564"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +3360,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4489,7 +3371,7 @@
 			)
 		)
 		(property "Sim.Device" "R"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4500,7 +3382,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Extended"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +3393,7 @@
 			)
 		)
 		(property "B" "3380"
-			(at 157.48 130.81 0)
+			(at 157.48 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4538,7 +3420,7 @@
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
-		(at 96.52 130.81 0)
+		(at 96.52 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4548,7 +3430,7 @@
 		(dnp no)
 		(uuid "999c344a-6618-5429-b0bc-11814a696283")
 		(property "Reference" "C134"
-			(at 93.98 129.54 0)
+			(at 93.98 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4559,7 +3441,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 93.98 132.08 0)
+			(at 93.98 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4570,7 +3452,7 @@
 			)
 		)
 		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,7 +3463,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,7 +3474,7 @@
 			)
 		)
 		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4603,7 +3485,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4614,7 +3496,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4625,7 +3507,7 @@
 			)
 		)
 		(property "LCSC ID" "C307331"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4636,7 +3518,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +3529,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 96.52 130.81 0)
+			(at 96.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +3556,7 @@
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
-		(at 203.2 130.81 0)
+		(at 203.2 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4684,7 +3566,7 @@
 		(dnp no)
 		(uuid "a48be486-01c5-5552-a2eb-cf706df15930")
 		(property "Reference" "C136"
-			(at 200.66 129.54 0)
+			(at 200.66 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4695,7 +3577,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 200.66 132.08 0)
+			(at 200.66 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4706,7 +3588,7 @@
 			)
 		)
 		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4717,7 +3599,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4728,7 +3610,7 @@
 			)
 		)
 		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4739,7 +3621,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4750,7 +3632,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4761,7 +3643,7 @@
 			)
 		)
 		(property "LCSC ID" "C307331"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4772,7 +3654,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4783,7 +3665,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 203.2 130.81 0)
+			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4810,7 +3692,7 @@
 	)
 	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_10k")
-		(at 104.14 130.81 0)
+		(at 104.14 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4820,7 +3702,7 @@
 		(dnp no)
 		(uuid "a748a36a-20c1-56ec-83e7-c895b0041ab8")
 		(property "Reference" "R96"
-			(at 106.68 129.54 0)
+			(at 106.68 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4831,7 +3713,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 106.68 132.08 0)
+			(at 106.68 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4842,7 +3724,7 @@
 			)
 		)
 		(property "Footprint" "GS_Resistors:R_0402_1005Metric"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +3735,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4864,7 +3746,7 @@
 			)
 		)
 		(property "Description" "10k 1% Resistor, 62.5mW Max Power, 50V Max Voltage, 100ppm, JLC Basic"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4875,7 +3757,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4886,7 +3768,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4897,7 +3779,7 @@
 			)
 		)
 		(property "LCSC ID" "C25744"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4908,7 +3790,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4919,7 +3801,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 104.14 130.81 0)
+			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4946,7 +3828,7 @@
 	)
 	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_100nF")
-		(at 149.86 130.81 0)
+		(at 149.86 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4956,7 +3838,7 @@
 		(dnp no)
 		(uuid "cddad3d2-249d-58bf-b51e-54e9898679be")
 		(property "Reference" "C135"
-			(at 147.32 129.54 0)
+			(at 147.32 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4967,7 +3849,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 147.32 132.08 0)
+			(at 147.32 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4978,7 +3860,7 @@
 			)
 		)
 		(property "Footprint" "GS_Capacitors:C_0402_1005Metric"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,7 +3871,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307331"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +3882,7 @@
 			)
 		)
 		(property "Description" "100nF 10% Unpolarized Capacitor, 50V Max Voltage, X7R, JLC Basic"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,7 +3893,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5022,7 +3904,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5033,7 +3915,7 @@
 			)
 		)
 		(property "LCSC ID" "C307331"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5044,7 +3926,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5055,7 +3937,7 @@
 			)
 		)
 		(property "JLCPCB Part Class" "Basic"
-			(at 149.86 130.81 0)
+			(at 149.86 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
