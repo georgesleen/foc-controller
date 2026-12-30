@@ -1,6 +1,6 @@
-"""kitest verification suite for the overcurrent path across its three sheets.
+"""kitest verification suite for the overcurrent path across its sheets.
 
-Loads Phase Drives, Current Sense and Hardware OCP together, wired as on the root sheet:
+Loads Phase Drives and Hardware OCP together, wired as on the root sheet:
 - A shorted motor lead on any phase, in either direction, turns all six gates off and
   keeps them off while the MCU still commands PWM
 - Rated peak current through switching edges does not trip the latch
@@ -17,7 +17,7 @@ import kitest
 import pytest
 
 SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "foc-controller.kicad_sch"
-SHEETS = ["Phase Drives", "Current Sense", "Hardware OCP"]
+SHEETS = ["Phase Drives", "Hardware OCP"]
 PHASES = ["A", "B", "C"]
 
 VBUS = 16.8
@@ -44,8 +44,8 @@ GATE_OFF_VOLTS = 1.0
 # The gate net of each FET, by side and phase.
 GATE_NETS = {
     ("HIGH", "A"): "/GATE_HA",
-    ("HIGH", "B"): "/Phase_Drives/GATE_HB",
-    ("HIGH", "C"): "/Phase_Drives/GATE_HC",
+    ("HIGH", "B"): "/Phase_Drives/Phase_B/GATE_H",
+    ("HIGH", "C"): "/Phase_Drives/Phase_C/GATE_H",
     ("LOW", "A"): "/GATE_LA",
     ("LOW", "B"): "/GATE_LB",
     ("LOW", "C"): "/GATE_LC",
@@ -107,7 +107,7 @@ def test_a_shorted_motor_lead_turns_every_gate_off(
     # Positive amps is the direction that the fault drives.
     sign = 1.0 if side == "HIGH" else -1.0
     testbench = f"""
-L_FAULT /Current_Sense/MOTOR_{phase} fault_1 1u
+L_FAULT /Phase_Drives/MOTOR_{phase} fault_1 1u
 R_FAULT fault_1 fault_2 5m
 V_FAULT fault_2 {short_to} DC 0
 H_FAULT /fault_amps /GND V_FAULT {sign}
@@ -165,7 +165,7 @@ def test_rated_peak_current_with_switching_edges_does_not_trip(
         ramp = -amps * WINDING_HENRIES / (ramp_end - ramp_start)
         hold = -amps * WINDING_OHMS
         testbench += (
-            f"L_{phase} /Current_Sense/MOTOR_{phase} coil_{phase} {WINDING_HENRIES}\n"
+            f"L_{phase} /Phase_Drives/MOTOR_{phase} coil_{phase} {WINDING_HENRIES}\n"
             f"R_{phase} coil_{phase} emf_{phase} {WINDING_OHMS}\n"
             f"V_EMF_{phase} emf_{phase} star PWL(0 0 {ramp_start} 0 {ramp_start + 1e-8} {ramp} "
             f"{ramp_end} {ramp} {ramp_end + 1e-8} {hold} 1 {hold})\n"
@@ -205,9 +205,9 @@ def test_the_trip_window_holds_with_parts_at_their_limits(
 
     def sensed(netlist: str, amps: float) -> kitest.OperatingPoint:
         load = (
-            f"\nI_A /Current_Sense/MOTOR_A /GND DC {amps}\n"
-            f"I_B /Current_Sense/MOTOR_B /GND DC {-amps}\n"
-            "I_C /Current_Sense/MOTOR_C /GND DC 0\n"
+            f"\nI_A /Phase_Drives/MOTOR_A /GND DC {amps}\n"
+            f"I_B /Phase_Drives/MOTOR_B /GND DC {-amps}\n"
+            "I_C /Phase_Drives/MOTOR_C /GND DC 0\n"
         )
         return ng.run_op(netlist + load, supplies)
 

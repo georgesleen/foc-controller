@@ -1,11 +1,11 @@
-"""kitest verification suite for pcb/src/phase_drive.kicad_sch.
+"""kitest verification suite for the Phase Drives sheet and its three Phase sheets.
 
 Verifies the complete 3-phase power stage and gate-drive chain:
 - TPS7A1901DRBR 11.10 V GVDD gate supply LDO
 - 2x 74LVC08APW active-LOW PWM gating buffer (dual-key MCU_PWM_EN & ~OCP_FAULT)
 - DRV8300DRGER 3-phase gate driver (integrated bootstrap, 215 ns dead-time,
   shoot-through interlock, GVDDUV Hi-Z)
-- 6x NTMFS5C430NLT1G half-bridges with 10R || 1N5819WS gate networks and
+- 6x NTMFS5C430NLT1G half-bridges with 33R || 1N5819WS gate networks and
   10k G-S pull-downs
 """
 
@@ -17,7 +17,19 @@ from typing import Callable
 import kitest
 import pytest
 
-SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "phase_drive.kicad_sch"
+SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "foc-controller.kicad_sch"
+SHEETS = ["Phase Drives"]
+# The nets that the rest of the board drives, which no test here changes.
+BOARD = {
+    "/GND": 0.0,
+    "/VBAT": 0.0,
+    "/USB_VBUS": 0.0,
+    "/+3.3V": 3.3,
+    "/+5V": 5.0,
+    "/2.5V_REF": 2.5,
+    "/PHASE_ADC.SCLK": 0.0,
+    "/PHASE_ADC.~_CS_": 3.3,
+}
 
 PWM_INPUTS = (
     "/MCU_PHASE_PWM.HIGH_A",
@@ -44,7 +56,7 @@ R_MN motor_n /GND 1meg
 
 @pytest.fixture(scope="session")
 def design() -> kitest.Design:
-    return kitest.export_design(str(SCHEMATIC))
+    return kitest.export_design(str(SCHEMATIC), include=SHEETS)
 
 
 @pytest.fixture(scope="session")
@@ -70,16 +82,15 @@ def test_gvdd_regulation_across_bus_voltage(
     tol_v: float,
 ) -> None:
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
+        *[kitest.DcSupply(node, volts) for node, volts in BOARD.items()],
         kitest.DcSupply("/VBUS", vbus),
-        kitest.DcSupply("/3.3V", 3.3),
         kitest.DcSupply("/MCU_PWM_EN", 0.0),
         kitest.DcSupply("/~_OCP_FAULT_", 3.3),
         *[kitest.DcSupply(sig, 0.0) for sig in PWM_INPUTS],
     ]
     op = ng.run_op(netlist + MOTOR_LOAD, supplies)
     # V_GVDD = 1.233 V * (1 + 120k / 15k) = 11.097 V.
-    assert op.node("/GVDD").near(expected_gvdd, kitest.Tolerance.abs(tol_v))
+    assert op.node("/Phase_Drives/GVDD").near(expected_gvdd, kitest.Tolerance.abs(tol_v))
 
 
 def test_gvdd_low_bus_dropout_stays_above_uvlo(
@@ -88,15 +99,14 @@ def test_gvdd_low_bus_dropout_stays_above_uvlo(
 ) -> None:
     # At 7.0 V min bus (2S), TPS7A1901 drops out cleanly well above DRV8300 4.70 V UVLO max.
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
+        *[kitest.DcSupply(node, volts) for node, volts in BOARD.items()],
         kitest.DcSupply("/VBUS", 7.0),
-        kitest.DcSupply("/3.3V", 3.3),
         kitest.DcSupply("/MCU_PWM_EN", 0.0),
         kitest.DcSupply("/~_OCP_FAULT_", 3.3),
         *[kitest.DcSupply(sig, 0.0) for sig in PWM_INPUTS],
     ]
     op = ng.run_op(netlist + MOTOR_LOAD, supplies)
-    assert op.node("/GVDD").volts() > 6.5
+    assert op.node("/Phase_Drives/GVDD").volts() > 6.5
 
 
 def test_boot_safe_default_off_when_mcu_pwm_en_floats(
@@ -106,29 +116,28 @@ def test_boot_safe_default_off_when_mcu_pwm_en_floats(
     # RP2354B in reset (MCU_PWM_EN floating), ~OCP_FAULT at 5.0 V (testing 5 V tolerance),
     # and all 6 PWM lines forced HIGH: R39 (100k) must hold GATE_EN and all 6 gates OFF.
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
+        *[kitest.DcSupply(node, volts) for node, volts in BOARD.items()],
         kitest.DcSupply("/VBUS", 16.8),
-        kitest.DcSupply("/3.3V", 3.3),
         kitest.DcSupply("/~_OCP_FAULT_", 5.0),
         *[kitest.DcSupply(sig, 3.3) for sig in PWM_INPUTS],
     ]
     op = ng.run_op(netlist + MOTOR_LOAD, supplies)
     assert op.node("/MCU_PWM_EN").near(0.0, kitest.Tolerance.abs(0.05))
-    assert op.node("/GATE_EN").near(0.0, kitest.Tolerance.abs(0.05))
+    assert op.node("/Phase_Drives/GATE_EN").near(0.0, kitest.Tolerance.abs(0.05))
     for gated in (
-        "/PRO.HIGH_A",
-        "/PRO.LOW_A",
-        "/PRO.HIGH_B",
-        "/PRO.LOW_B",
-        "/PRO.HIGH_C",
-        "/PRO.LOW_C",
+        "/Phase_Drives/PRO.HIGH_A",
+        "/Phase_Drives/PRO.LOW_A",
+        "/Phase_Drives/PRO.HIGH_B",
+        "/Phase_Drives/PRO.LOW_B",
+        "/Phase_Drives/PRO.HIGH_C",
+        "/Phase_Drives/PRO.LOW_C",
     ):
         assert op.node(gated).near(0.0, kitest.Tolerance.abs(0.05))
-    for gate in ("/GLA", "/GLB", "/GLC"):
+    for gate in ("/Phase_Drives/GLA", "/Phase_Drives/GLB", "/Phase_Drives/GLC"):
         assert op.node(gate).near(0.0, kitest.Tolerance.abs(0.1))
-    assert abs(op.between("/GHA", "/PHASE_A").volts()) < 0.1
-    assert abs(op.between("/GHB", "/PHASE_B").volts()) < 0.1
-    assert abs(op.between("/GHC", "/PHASE_C").volts()) < 0.1
+    assert abs(op.between("/Phase_Drives/GHA", "/PHASE_A").volts()) < 0.1
+    assert abs(op.between("/Phase_Drives/GHB", "/PHASE_B").volts()) < 0.1
+    assert abs(op.between("/Phase_Drives/GHC", "/PHASE_C").volts()) < 0.1
 
 
 def test_shoot_through_interlock_forces_both_gates_off(
@@ -138,9 +147,8 @@ def test_shoot_through_interlock_forces_both_gates_off(
     # Drive HIGH_A and LOW_A both HIGH simultaneously with GATE_EN active:
     # DRV8300's internal interlock must force both GHA and GLA OFF.
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
+        *[kitest.DcSupply(node, volts) for node, volts in BOARD.items()],
         kitest.DcSupply("/VBUS", 16.8),
-        kitest.DcSupply("/3.3V", 3.3),
         kitest.DcSupply("/MCU_PWM_EN", 3.3),
         kitest.DcSupply("/~_OCP_FAULT_", 5.0),
         kitest.DcSupply("/MCU_PHASE_PWM.HIGH_A", 3.3),
@@ -152,12 +160,12 @@ def test_shoot_through_interlock_forces_both_gates_off(
     ]
     op = ng.run_op(netlist + MOTOR_LOAD, supplies)
     # Confirm both gated inputs genuinely reached DRV8300 at 3.3 V.
-    assert op.node("/PRO.HIGH_A").near(3.3, kitest.Tolerance.abs(0.1))
-    assert op.node("/PRO.LOW_A").near(3.3, kitest.Tolerance.abs(0.1))
+    assert op.node("/Phase_Drives/PRO.HIGH_A").near(3.3, kitest.Tolerance.abs(0.1))
+    assert op.node("/Phase_Drives/PRO.LOW_A").near(3.3, kitest.Tolerance.abs(0.1))
     # Confirm DRV8300 interlock forced both phase-A FETs OFF (while phase B LS stays ON).
-    assert op.node("/GLA").near(0.0, kitest.Tolerance.abs(0.1))
-    assert abs(op.between("/GHA", "/PHASE_A").volts()) < 0.1
-    assert op.node("/GLB").near(11.1, kitest.Tolerance.abs(0.3))
+    assert op.node("/Phase_Drives/GLA").near(0.0, kitest.Tolerance.abs(0.1))
+    assert abs(op.between("/Phase_Drives/GHA", "/PHASE_A").volts()) < 0.1
+    assert op.node("/Phase_Drives/GLB").near(11.1, kitest.Tolerance.abs(0.3))
 
 
 def test_gvdduv_hiz_and_gs_pulldowns_hold_gates_off(
@@ -167,9 +175,8 @@ def test_gvdduv_hiz_and_gs_pulldowns_hold_gates_off(
     # VBUS = 3.5 V -> GVDD ~ 3.4 V < 4.35 V GVDDUV falling threshold.
     # DRV8300 goes Hi-Z and our 10k G-S pull-downs (R47..R52) must hold gates at 0 V.
     supplies = [
-        kitest.DcSupply("/GND", 0.0),
+        *[kitest.DcSupply(node, volts) for node, volts in BOARD.items()],
         kitest.DcSupply("/VBUS", 3.5),
-        kitest.DcSupply("/3.3V", 3.3),
         kitest.DcSupply("/MCU_PWM_EN", 3.3),
         kitest.DcSupply("/~_OCP_FAULT_", 3.3),
         kitest.DcSupply("/MCU_PHASE_PWM.HIGH_A", 0.0),
@@ -180,8 +187,8 @@ def test_gvdduv_hiz_and_gs_pulldowns_hold_gates_off(
         kitest.DcSupply("/MCU_PHASE_PWM.LOW_C", 3.3),
     ]
     op = ng.run_op(netlist + MOTOR_LOAD, supplies)
-    assert op.node("/GVDD").volts() < 4.0
-    for gate in ("/GLA", "/GLB", "/GLC"):
+    assert op.node("/Phase_Drives/GVDD").volts() < 4.0
+    for gate in ("/Phase_Drives/GLA", "/Phase_Drives/GLB", "/Phase_Drives/GLC"):
         assert op.node(gate).near(0.0, kitest.Tolerance.abs(0.1))
 
 
@@ -198,9 +205,8 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
 
     # Phase A starts low-side ON to pre-charge BSTA cleanly, then toggles at 30 kHz.
     sources = [
-        kitest.TranSource.dc("/GND", 0.0),
+        *[kitest.TranSource.dc(node, volts) for node, volts in BOARD.items()],
         kitest.TranSource.dc("/VBUS", 16.8),
-        kitest.TranSource.dc("/3.3V", 3.3),
         kitest.TranSource.dc("/MCU_PWM_EN", 3.3),
         kitest.TranSource.dc("/~_OCP_FAULT_", 5.0),
         kitest.TranSource.pulse(
@@ -265,7 +271,7 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
         kitest.Tran(step=50e-9, stop=4.0 * period),
     )
 
-    gvdd_sig = tr.node("/GVDD")
+    gvdd_sig = tr.node("/Phase_Drives/GVDD")
     gvdd_lo = gvdd_sig.stays_above(10.5)
     gvdd_hi = gvdd_sig.stays_below(11.6)
 
@@ -273,11 +279,11 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
     t_cycle = 2.0 * period
     t_end = 3.0 * period
     times = tr.node("/PHASE_A").time()
-    vgs_ha = tr.between("/GHA", "/PHASE_A")
-    vgs_la = tr.node("/GLA").values()
+    vgs_ha = tr.between("/Phase_Drives/GHA", "/PHASE_A")
+    vgs_la = tr.node("/Phase_Drives/GLA").values()
 
     # Bootstrap voltage stays healthy throughout switching.
-    bootstrap = tr.between("/BSTA", "/PHASE_A").stays_above(9.5, start=t_cycle, end=t_end)
+    bootstrap = tr.between("/Phase_Drives/BSTA", "/PHASE_A").stays_above(9.5, start=t_cycle, end=t_end)
 
     # All 3 phases swing rail-to-rail (0 V .. 16.8 V).
     for phase in ("/PHASE_A", "/PHASE_B", "/PHASE_C"):
@@ -296,21 +302,21 @@ def test_three_phase_30khz_switching_bootstrap_and_dead_time(
     # Measure DRV8300 hardware dead-time on cycle 3:
     # At t = 2.5*T: LOW_A falls -> GLA falls, then GHA rises after t_DEAD.
     # At t = 3.0*T: HIGH_A falls -> GHA falls, then GLA rises after t_DEAD.
-    t_la_off = tr.node("/GLA").falls_through(2.0, start=2.5 * period)
+    t_la_off = tr.node("/Phase_Drives/GLA").falls_through(2.0, start=2.5 * period)
     t_ha_on = vgs_ha.rises_through(2.0, start=t_la_off)
     dt_lh = t_ha_on - t_la_off
 
     t_ha_off = vgs_ha.falls_through(2.0, start=3.0 * period)
-    t_la_on = tr.node("/GLA").rises_through(2.0, start=t_ha_off)
+    t_la_on = tr.node("/Phase_Drives/GLA").rises_through(2.0, start=t_ha_off)
     dt_hl = t_la_on - t_ha_off
 
     cap = tr.capture("phase_drive_switching")
-    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
-    cap.add_between("/vbst_a", "/BSTA", "/PHASE_A")
-    cap.show("/MCU_PHASE_PWM.HIGH_A", "/MCU_PHASE_PWM.LOW_A", "/vgs_ha", "/GLA", "/PHASE_A")
+    cap.add_between("/vgs_ha", "/Phase_Drives/GHA", "/PHASE_A")
+    cap.add_between("/vbst_a", "/Phase_Drives/BSTA", "/PHASE_A")
+    cap.show("/MCU_PHASE_PWM.HIGH_A", "/MCU_PHASE_PWM.LOW_A", "/vgs_ha", "/Phase_Drives/GLA", "/PHASE_A")
     cap.expect("/vbst_a", bootstrap)
-    cap.expect("/GVDD", gvdd_lo)
-    cap.expect("/GVDD", gvdd_hi)
+    cap.expect("/Phase_Drives/GVDD", gvdd_lo)
+    cap.expect("/Phase_Drives/GVDD", gvdd_hi)
     save_capture(cap, "phase_drive_switching")
 
     assert bootstrap, str(bootstrap)
@@ -329,9 +335,8 @@ def test_ocp_fault_shuts_off_all_gates_under_300ns(
     # then assert hardware ~OCP_FAULT (3.3 V -> 0.0 V) at t_fault = 45 us.
     t_fault = 45e-6
     sources = [
-        kitest.TranSource.dc("/GND", 0.0),
+        *[kitest.TranSource.dc(node, volts) for node, volts in BOARD.items()],
         kitest.TranSource.dc("/VBUS", 16.8),
-        kitest.TranSource.dc("/3.3V", 3.3),
         kitest.TranSource.dc("/MCU_PWM_EN", 3.3),
         kitest.TranSource.pulse(
             "/~_OCP_FAULT_",
@@ -357,27 +362,27 @@ def test_ocp_fault_shuts_off_all_gates_under_300ns(
         kitest.Tran(step=10e-9, stop=50e-6),
     )
 
-    vgs_ha = tr.between("/GHA", "/PHASE_A")
+    vgs_ha = tr.between("/Phase_Drives/GHA", "/PHASE_A")
     t_trip = tr.node("/~_OCP_FAULT_").falls_through(1.65, start=t_fault - 1e-6)
-    t_buf_off = tr.node("/PRO.HIGH_A").falls_through(0.8, start=t_trip)
+    t_buf_off = tr.node("/Phase_Drives/PRO.HIGH_A").falls_through(0.8, start=t_trip)
     t_hs_off = vgs_ha.falls_through(1.0, start=t_trip)
-    t_ls_off = tr.node("/GLB").falls_through(1.0, start=t_trip)
+    t_ls_off = tr.node("/Phase_Drives/GLB").falls_through(1.0, start=t_trip)
 
     buf_delay = t_buf_off - t_trip
     hs_delay = t_hs_off - t_trip
     ls_delay = t_ls_off - t_trip
 
     # Keep-out fail boxes after shutoff window: GATE_EN and V_GS_HA must stay OFF.
-    gate_en_off = tr.node("/GATE_EN").stays_below(0.2, start=t_fault + 50e-9)
+    gate_en_off = tr.node("/Phase_Drives/GATE_EN").stays_below(0.2, start=t_fault + 50e-9)
     hs_stays_off = vgs_ha.stays_below(0.5, start=t_fault + 300e-9)
-    ls_stays_off = tr.node("/GLB").stays_below(0.5, start=t_fault + 300e-9)
+    ls_stays_off = tr.node("/Phase_Drives/GLB").stays_below(0.5, start=t_fault + 300e-9)
 
     cap = tr.capture("phase_drive_ocp_shutoff")
-    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
-    cap.show("/~_OCP_FAULT_", "/MCU_PHASE_PWM.HIGH_A", "/PRO.HIGH_A")
-    cap.expect("/GATE_EN", gate_en_off)
+    cap.add_between("/vgs_ha", "/Phase_Drives/GHA", "/PHASE_A")
+    cap.show("/~_OCP_FAULT_", "/MCU_PHASE_PWM.HIGH_A", "/Phase_Drives/PRO.HIGH_A")
+    cap.expect("/Phase_Drives/GATE_EN", gate_en_off)
     cap.expect("/vgs_ha", hs_stays_off)
-    cap.expect("/GLB", ls_stays_off)
+    cap.expect("/Phase_Drives/GLB", ls_stays_off)
     save_capture(cap, "phase_drive_ocp_shutoff")
 
     assert buf_delay < 20e-9, f"74LVC08A buffer shutoff too slow: {buf_delay*1e9:.1f} ns"
@@ -412,7 +417,7 @@ V_LA /MCU_PHASE_PWM.LOW_A /GND PWL(0 3.3 1u 3.3 1.005u 0 1 0)
 V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
 .options method=gear reltol=1e-4
 """
-    levels = {"/GND": 0.0, "/VBUS": vbus, "/3.3V": 3.3, "/MCU_PWM_EN": 3.3, "/~_OCP_FAULT_": 3.3}
+    levels = {**BOARD, "/VBUS": vbus, "/MCU_PWM_EN": 3.3, "/~_OCP_FAULT_": 3.3}
     # The other phases stay low.
     levels |= {f"/MCU_PHASE_PWM.HIGH_{phase}": 0.0 for phase in "BC"}
     levels |= {f"/MCU_PHASE_PWM.LOW_{phase}": 3.3 for phase in "BC"}
@@ -432,7 +437,7 @@ V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
     cap = tr.capture(name)
     cap.add_between("/vds_low_a", "xq12.d_int", "xq12.s_int")
     cap.add_between("/vds_high_a", "xq9.d_int", "xq9.s_int")
-    cap.add_between("/vgs_ha", "/GHA", "/PHASE_A")
+    cap.add_between("/vgs_ha", "/Phase_Drives/GHA", "/PHASE_A")
     cap.show("/MCU_PHASE_PWM.HIGH_A", "/vgs_ha", "/PHASE_A")
     cap.expect("/vds_low_a", low)
     cap.expect("/vds_high_a", high)

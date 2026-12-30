@@ -625,6 +625,10 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "CAN": [
+        "H",
+        "L"
+      ],
       "I2C": [
         "SCL",
         "SDA"
@@ -644,10 +648,6 @@
         "LOW_B",
         "LOW_C"
       ],
-      "USB": [
-        "D+",
-        "D-"
-      ],
       "SPI": [
         "CS",
         "SCK",
@@ -662,9 +662,9 @@
         "TX",
         "RX"
       ],
-      "CAN": [
-        "H",
-        "L"
+      "USB": [
+        "D+",
+        "D-"
       ]
     },
     "connection_grid_size": 50.0,
@@ -724,10 +724,6 @@
       "Motor Power Muxing"
     ],
     [
-      "c7b4a3e8-ba81-45b7-8778-ae9ec5e03819",
-      "Bus Capacitance"
-    ],
-    [
       "a183d893-edec-4b01-a528-e4660e0a54e0",
       "2.5V Reference"
     ],
@@ -748,8 +744,16 @@
       "Phase Drives"
     ],
     [
-      "5d7f7aa2-5d7f-4038-861e-30b7681de938",
-      "Current Sense"
+      "9a5fede8-08a3-5cff-8245-9a0ae95223ac",
+      "Phase A"
+    ],
+    [
+      "6f40eb51-9caf-5db2-903c-2b012967ee4b",
+      "Phase B"
+    ],
+    [
+      "ce608f45-9ae7-53dc-b507-db895d9b37fc",
+      "Phase C"
     ],
     [
       "0c9470f0-cd4d-462d-94d0-fa2778745dd8",

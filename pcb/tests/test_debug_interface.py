@@ -50,6 +50,8 @@ BOARD = {
     "/MCU_DBG_SYNC": 0.0,
     "/MCU_DBG_TRIG": 0.0,
 }
+# The nets that the current sense channels need.
+SENSE = {"/+5V": 5.0, "/2.5V_REF": 2.5, "/PHASE_ADC.SCLK": 0.0, "/PHASE_ADC.~_CS_": 3.3}
 DIVIDER_RATIO = 1 + 47 / 5.1
 READING_ERROR_MAX = 0.1
 # Input capacitance of one channel on a card with 16 channels and with 32 channels.
@@ -125,10 +127,10 @@ V_LA /MCU_PHASE_PWM.LOW_A /GND PWL(0 3.3 1u 3.3 1.005u 0 1 0)
 V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
 .options method=gear reltol=1e-4
 """
-    levels = {**BOARD, "/VBUS": VBUS_5S, "/MCU_PWM_EN": 3.3, "/~_OCP_FAULT_": 3.3}
+    levels = {**BOARD, **SENSE, "/VBUS": VBUS_5S, "/MCU_PWM_EN": 3.3, "/~_OCP_FAULT_": 3.3}
     levels |= {f"/MCU_PHASE_PWM.HIGH_{phase}": 0.0 for phase in "BC"}
     levels |= {f"/MCU_PHASE_PWM.LOW_{phase}": 3.3 for phase in "BC"}
-    levels |= dict.fromkeys(SERIES, 0.0)
+    levels |= {node: 0.0 for node in SERIES if not node.startswith("/ISNS_")}
     tr = ng.run_tran(
         netlist + card(farads) + testbench,
         [kitest.TranSource.dc(node, volts) for node, volts in levels.items()],

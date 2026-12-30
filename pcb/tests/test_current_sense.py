@@ -1,4 +1,4 @@
-"""kitest verification suite for pcb/src/current_sense.kicad_sch.
+"""kitest verification suite for the current sense channel of each Phase sheet.
 
 Verifies the 3-channel inline phase current sensing chain:
 - 3x 1 mOhm shunts (LR2512-23R001F4) in series from PHASE_x -> MOTOR_x
@@ -16,30 +16,41 @@ from typing import Callable
 import kitest
 import pytest
 
-SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "current_sense.kicad_sch"
+SCHEMATIC = Path(__file__).resolve().parents[1] / "src" / "foc-controller.kicad_sch"
+SHEETS = ["Phase Drives"]
 
 CHANNELS = ("A", "B", "C")
 
 
 @pytest.fixture(scope="session")
 def netlist() -> str:
-    design = kitest.export_design(str(SCHEMATIC))
+    design = kitest.export_design(str(SCHEMATIC), include=SHEETS)
     nl = design.netlist()
     assert nl.defaulted() == [], f"unexpected defaulted SPICE models: {nl.defaulted()}"
     return nl.text()
 
 
+def _levels(v_cm: float) -> dict[str, float]:
+    """The supply levels with every gate off and each phase node held at `v_cm` volts."""
+    return {
+        "/GND": 0.0,
+        "/VBAT": 0.0,
+        "/USB_VBUS": 0.0,
+        "/VBUS": 22.8,
+        "/+3.3V": 3.3,
+        "/+5V": 5.0,
+        "/2.5V_REF": 2.5,
+        "/MCU_PWM_EN": 0.0,
+        "/~_OCP_FAULT_": 3.3,
+        "/PHASE_ADC.SCLK": 0.0,
+        "/PHASE_ADC.~_CS_": 3.3,
+        **{f"/MCU_PHASE_PWM.{side}_{ch}": 0.0 for side in ("HIGH", "LOW") for ch in CHANNELS},
+        **{f"/PHASE_{ch}": v_cm for ch in CHANNELS},
+    }
+
+
 def _base_dc_supplies(v_cm: float = 10.0) -> list[kitest.DcSupply]:
-    return [
-        kitest.DcSupply("/GND", 0.0),
-        kitest.DcSupply("/5V", 5.0),
-        kitest.DcSupply("/2.5V_REF", 2.5),
-        kitest.DcSupply("/PHASE_ADC.SCLK", 0.0),
-        kitest.DcSupply("/PHASE_ADC.~_CS_", 3.3),
-        kitest.DcSupply("/PHASE_A", v_cm),
-        kitest.DcSupply("/PHASE_B", v_cm),
-        kitest.DcSupply("/PHASE_C", v_cm),
-    ]
+    return [kitest.DcSupply(node, volts) for node, volts in _levels(v_cm).items()]
 
 
 def test_zero_current_midpoint_and_nc_pin_grounded(
@@ -77,9 +88,9 @@ def test_bidirectional_gain_50mv_per_amp_across_common_mode(
     # Positive current I_x flows PHASE_x -> MOTOR_x -> GND, producing +50 mV/A above 2.500 V.
     tb = (
         netlist
-        + f"\nI_A /MOTOR_A /GND DC {i_a}\n"
-        + f"I_B /MOTOR_B /GND DC {i_b}\n"
-        + f"I_C /MOTOR_C /GND DC {i_c}\n"
+        + f"\nI_A /Phase_Drives/MOTOR_A /GND DC {i_a}\n"
+        + f"I_B /Phase_Drives/MOTOR_B /GND DC {i_b}\n"
+        + f"I_C /Phase_Drives/MOTOR_C /GND DC {i_c}\n"
     )
     op = ng.run_op(tb, _base_dc_supplies(v_cm=v_cm))
     for ch, current in zip(CHANNELS, (i_a, i_b, i_c)):
@@ -117,21 +128,12 @@ def test_step_response_bandwidth_and_sar_filter_settling(
     adc_vin_node = u18_line.split()[3]  # pin 3 = VIN
     tb = (
         netlist
-        + "\nI_STEP_A /MOTOR_A /GND PULSE(0 30 1u 10n 10n 5u 10u)\n"
+        + "\nI_STEP_A /Phase_Drives/MOTOR_A /GND PULSE(0 30 1u 10n 10n 5u 10u)\n"
         + f"E_ADC_VIN /adc_vin_a /GND {adc_vin_node} /GND 1.0\n"
     )
     tr = ng.run_tran(
         tb,
-        [
-            kitest.TranSource.dc("/GND", 0.0),
-            kitest.TranSource.dc("/5V", 5.0),
-            kitest.TranSource.dc("/2.5V_REF", 2.5),
-            kitest.TranSource.dc("/PHASE_ADC.SCLK", 0.0),
-            kitest.TranSource.dc("/PHASE_ADC.~_CS_", 3.3),
-            kitest.TranSource.dc("/PHASE_A", 16.8),
-            kitest.TranSource.dc("/PHASE_B", 16.8),
-            kitest.TranSource.dc("/PHASE_C", 16.8),
-        ],
+        [kitest.TranSource.dc(node, volts) for node, volts in _levels(16.8).items()],
         kitest.Tran(step=5e-9, stop=4e-6),
     )
 
