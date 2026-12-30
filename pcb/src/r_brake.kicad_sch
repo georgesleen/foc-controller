@@ -3610,7 +3610,7 @@
 	(text_box "Optional extra resistance for bigger loads (J3, User IO)\n\nFreewheeling diode in case of large parasitic inductance on extra resistance"
 		(exclude_from_sim no)
 		(at 170.18 46.99 0)
-		(size 15.24 9.0605)
+		(size 15.24 10.1599)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)

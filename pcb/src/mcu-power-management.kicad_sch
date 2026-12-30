@@ -2119,18 +2119,6 @@
 		(uuid "ce5c8034-9a74-40c1-b1e3-478264f065f6")
 	)
 	(junction
-		(at 242.57 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7500612d-34e2-5118-afc7-2a8fc402ae5f")
-	)
-	(junction
-		(at 200.66 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e72a548e-5b31-5621-9ae3-34f8acea7b35")
-	)
-	(junction
 		(at 135.89 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2155,6 +2143,12 @@
 		(uuid "4da1b087-4104-491e-b28b-ef8189541069")
 	)
 	(junction
+		(at 242.57 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7500612d-34e2-5118-afc7-2a8fc402ae5f")
+	)
+	(junction
 		(at 245.11 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2177,6 +2171,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d16361ed-e94a-40e1-9ab5-6738a63ce4de")
+	)
+	(junction
+		(at 200.66 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e72a548e-5b31-5621-9ae3-34f8acea7b35")
 	)
 	(junction
 		(at 55.88 99.06)
@@ -2235,16 +2235,6 @@
 			(type default)
 		)
 		(uuid "141e7784-1ab9-4676-98a7-64c0c79cfb4c")
-	)
-	(wire
-		(pts
-			(xy 242.57 87.63) (xy 254 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "453f0cf5-2d6c-5c54-af83-7a5eccea6f50")
 	)
 	(wire
 		(pts
@@ -2348,6 +2338,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 87.63) (xy 254 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "453f0cf5-2d6c-5c54-af83-7a5eccea6f50")
+	)
+	(wire
+		(pts
 			(xy 100.33 99.06) (xy 106.68 99.06)
 		)
 		(stroke
@@ -2425,6 +2425,16 @@
 			(type default)
 		)
 		(uuid "8ca3e507-07a3-4a74-84d3-53b920597e61")
+	)
+	(wire
+		(pts
+			(xy 200.66 87.63) (xy 209.55 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90307998-1f1d-5104-8541-d12bae386436")
 	)
 	(wire
 		(pts
@@ -2555,16 +2565,6 @@
 			(type default)
 		)
 		(uuid "f44d1776-5542-4049-b14c-b491bd51ff99")
-	)
-	(wire
-		(pts
-			(xy 200.66 87.63) (xy 209.55 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90307998-1f1d-5104-8541-d12bae386436")
 	)
 	(wire
 		(pts
@@ -2845,85 +2845,6 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417"
 					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 200.66 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "8657150b-f87f-51f1-931e-dbd2769ee89f")
-		(property "Reference" "TP4"
-			(at 203.2 84.328 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VLOGIC"
-			(at 203.2 86.868 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 200.66 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 200.66 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ddb69b03-6524-57bd-ac4c-792693b7f399")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -3386,6 +3307,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417"
 					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 200.66 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8657150b-f87f-51f1-931e-dbd2769ee89f")
+		(property "Reference" "TP4"
+			(at 203.2 84.328 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VLOGIC"
+			(at 203.2 86.868 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddb69b03-6524-57bd-ac4c-792693b7f399")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a18c56ce-f43f-4148-87cd-1fee592a9417"
+					(reference "TP4")
 					(unit 1)
 				)
 			)

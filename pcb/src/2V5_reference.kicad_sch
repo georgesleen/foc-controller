@@ -659,12 +659,6 @@
 		)
 	)
 	(junction
-		(at 129.54 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c5c0ccf-23e9-58db-97c1-62522e52c416")
-	)
-	(junction
 		(at 82.55 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -675,6 +669,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a4d1819-29af-40e4-b8e0-3c38fd028a66")
+	)
+	(junction
+		(at 129.54 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c5c0ccf-23e9-58db-97c1-62522e52c416")
 	)
 	(junction
 		(at 134.62 57.15)
@@ -697,16 +697,6 @@
 			(type default)
 		)
 		(uuid "0e73c197-028a-4098-bd56-edce3db5f54d")
-	)
-	(wire
-		(pts
-			(xy 129.54 57.15) (xy 134.62 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43a68103-c7b6-585e-bc84-d0473bc9870c")
 	)
 	(wire
 		(pts
@@ -737,6 +727,16 @@
 			(type default)
 		)
 		(uuid "3c47bb4c-5e2e-45e0-bf95-313535309f51")
+	)
+	(wire
+		(pts
+			(xy 129.54 57.15) (xy 134.62 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a68103-c7b6-585e-bc84-d0473bc9870c")
 	)
 	(wire
 		(pts
@@ -925,85 +925,6 @@
 		(uuid "a5e3b33f-03c1-491e-b1c5-b424b4907408")
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 129.54 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "aeb43fe3-7492-5c71-9484-ee4c7dbc80ac")
-		(property "Reference" "TP7"
-			(at 132.08 53.848 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.5V_REF"
-			(at 132.08 56.388 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 129.54 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 129.54 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57272733-533b-5507-94ff-05590522b656")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a183d893-edec-4b01-a528-e4660e0a54e0"
-					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Capacitor_0402:C_0402_1uF")
 		(at 82.55 64.77 0)
 		(unit 1)
@@ -1134,6 +1055,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a183d893-edec-4b01-a528-e4660e0a54e0"
 					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 129.54 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "aeb43fe3-7492-5c71-9484-ee4c7dbc80ac")
+		(property "Reference" "TP7"
+			(at 132.08 53.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.5V_REF"
+			(at 132.08 56.388 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 129.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 129.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57272733-533b-5507-94ff-05590522b656")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/a183d893-edec-4b01-a528-e4660e0a54e0"
+					(reference "TP7")
 					(unit 1)
 				)
 			)

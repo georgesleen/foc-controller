@@ -3880,12 +3880,6 @@
 		(uuid "f03fa21f-1118-5258-b8da-e44a75554492")
 	)
 	(junction
-		(at 215.9 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbd8da34-0ec5-59f9-a465-b9e1b84f20b3")
-	)
-	(junction
 		(at 139.7 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3992,6 +3986,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb2823e6-b31b-40d5-90cc-957f3cbe7a77")
+	)
+	(junction
+		(at 215.9 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbd8da34-0ec5-59f9-a465-b9e1b84f20b3")
 	)
 	(no_connect
 		(at 254 124.46)
@@ -4575,16 +4575,6 @@
 			(type default)
 		)
 		(uuid "491df1d5-987c-4021-9ea8-0cb31de46975")
-	)
-	(wire
-		(pts
-			(xy 215.9 86.36) (xy 254 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4c36143-b77a-539e-a0e8-5061f86142e9")
 	)
 	(wire
 		(pts
@@ -5425,6 +5415,16 @@
 			(type default)
 		)
 		(uuid "e46398c4-11e5-5748-8c48-121cb67e4fc6")
+	)
+	(wire
+		(pts
+			(xy 215.9 86.36) (xy 254 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4c36143-b77a-539e-a0e8-5061f86142e9")
 	)
 	(wire
 		(pts
@@ -6685,85 +6685,6 @@
 		(uuid "f4d4602e-3ddc-5edc-a384-21f5588caa28")
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 215.9 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "262b4dea-fa03-53a8-bcbc-2ce6ecc6508d")
-		(property "Reference" "TP9"
-			(at 218.44 83.058 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GVDD"
-			(at 218.44 85.598 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
-			(at 215.9 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 215.9 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fea110ef-647c-57f5-8450-f591047829ef")
-		)
-		(instances
-			(project "foc-controller"
-				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
-					(reference "TP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GS_Resistor_0402:R_0402_120k")
 		(at 177.8 90.17 0)
 		(unit 1)
@@ -7268,6 +7189,85 @@
 			(project "foc-controller"
 				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
 					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 215.9 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "262b4dea-fa03-53a8-bcbc-2ce6ecc6508d")
+		(property "Reference" "TP9"
+			(at 218.44 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GVDD"
+			(at 218.44 85.598 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GS_Virtual:TestPoint_Pad_D1.5mm"
+			(at 215.9 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 215.9 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fea110ef-647c-57f5-8450-f591047829ef")
+		)
+		(instances
+			(project "foc-controller"
+				(path "/141e357a-700a-49b1-b4b3-5b76fe842061/15d0acb1-c1db-4eb7-a9a5-970cbdeb3bc5"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
