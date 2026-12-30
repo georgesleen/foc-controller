@@ -4,7 +4,7 @@ Verifies the debug slot with the input capacitance of a debug card on each chann
 - Every divided tap has one ratio from DC to 10 MHz
 - Slot voltages stay inside the input range of the card at the highest battery voltage
 - The taps do not raise the FET voltages at rated current, or move the slow nodes
-- A card without power holds the overcurrent comparators tripped
+- A card without power takes its mux supply from VREF, and does not trip the overcurrent comparators
 """
 
 from __future__ import annotations
@@ -57,8 +57,15 @@ READING_ERROR_MAX = 0.1
 # Input capacitance of one channel on a card with 16 channels and with 32 channels.
 CARD_FARADS = {"16 channels": 31e-12, "32 channels": 45e-12}
 CARD_INPUT_MAX = 5.0
-# Highest voltage at an input of a card without power.
-UNPOWERED_CARD_VOLTS = 0.4
+# The most current that a card without power takes from VREF.
+CARD_SUPPLY_AMPS = 50e-6
+# A mux input above its supply by this voltage conducts to GND.
+CLAMP_VOLTS = 0.5
+CLAMP_OHMS = 5.0
+ZERO_CURRENT_VOLTS = 2.5
+# The overcurrent limit with a card without power in the slot, as a part of the limit with an empty slot.
+LIMIT_SHARE_MIN = 0.6
+LIMIT_SHARE_MAX = 1.1
 
 VBUS_5S = 21.0
 RATED_PEAK_AMPS = 30.0
@@ -148,21 +155,22 @@ V_HA /MCU_PHASE_PWM.HIGH_A /GND PWL(0 0 1u 0 1.005u 3.3 3u 3.3 3.005u 0 1 0)
         assert reading, f"{node}: {reading}"
 
 
-@pytest.mark.parametrize("unpowered_card", [False, True], ids=["no card", "unpowered card"])
-def test_only_an_unpowered_card_trips_the_overcurrent_comparators(
-    ng: kitest.Ngspice, unpowered_card: bool
-) -> None:
-    design = kitest.export_design(str(SCHEMATIC), include=["Hardware OCP", "Debug Interface"])
-    clamps = "\n" + "".join(
-        f"V_CLAMP_{channel} {slot(channel)} /GND DC {UNPOWERED_CARD_VOLTS}\n"
-        for channel in SERIES.values()
+def test_a_card_without_power_does_not_trip_the_overcurrent_comparators(ng: kitest.Ngspice) -> None:
+    netlist = kitest.export_design(str(SCHEMATIC), include=["Hardware OCP", "Debug Interface"]).netlist().text()
+    supply = slot("DBG_VREF")
+    unpowered_card = f"\nI_CARD {supply} /GND DC {CARD_SUPPLY_AMPS}\n" + "".join(
+        f"B_CLAMP_{channel} {slot(channel)} /GND "
+        f"I = max(V({slot(channel)}) - V({supply}) - {CLAMP_VOLTS}, 0) / {CLAMP_OHMS}\n"
+        for channel in [*DIVIDED.values(), *SERIES.values()]
     )
     levels = {**BOARD, "/+5V": 5.0, "/OCP_RESET": 0.0, "/OCP_TEST_HI": 0.0, "/VIN_DIV": 0.0}
     # No phase current.
-    levels |= {f"/ISNS_{phase}": 2.5 for phase in "ABC"}
-    point = ng.run_op(
-        design.netlist().text() + (clamps if unpowered_card else ""),
-        [kitest.DcSupply(node, volts) for node, volts in levels.items()],
-    )
-    trip = point.node("/~_COMP_TRIP_").volts()
-    assert trip < 0.8 if unpowered_card else trip > 3.0
+    levels |= {f"/ISNS_{phase}": ZERO_CURRENT_VOLTS for phase in "ABC"} | dict.fromkeys(DIVIDED, 0.0)
+    sources = [kitest.DcSupply(node, volts) for node, volts in levels.items()]
+    empty_slot, with_card = ng.run_op(netlist, sources), ng.run_op(netlist + unpowered_card, sources)
+    assert with_card.node("/~_COMP_TRIP_").volts() > 3.0
+    for node in ("/V_HI", "/V_LO"):
+        empty_limit, card_limit = (
+            abs(point.node(node).volts() - ZERO_CURRENT_VOLTS) for point in (empty_slot, with_card)
+        )
+        assert LIMIT_SHARE_MIN < card_limit / empty_limit < LIMIT_SHARE_MAX, (node, card_limit / empty_limit)
