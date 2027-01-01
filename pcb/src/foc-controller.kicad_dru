@@ -1,0 +1,19 @@
+(version 1)
+
+# JLCPCB, multilayer with 1 oz outer copper, with margin: https://jlcpcb.com/capabilities/pcb-capabilities
+(rule "Pad hole to copper"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type != 'Via'")
+	(constraint hole_clearance (min 0.35mm)))
+
+(rule "Pad hole to pad hole"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint hole_to_hole (min 0.5mm)))
+
+(rule "Pad ring"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.2mm)))
+
+# The pins of these ICs are closer together than the board clearance.
+(rule "Pins of one fine-pitch IC"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U3') && B.memberOfFootprint('U3')) || (A.memberOfFootprint('U4') && B.memberOfFootprint('U4')) || (A.memberOfFootprint('U15') && B.memberOfFootprint('U15')) || (A.memberOfFootprint('U16') && B.memberOfFootprint('U16')) || (A.memberOfFootprint('U17') && B.memberOfFootprint('U17')))")
+	(constraint clearance (min 0.15mm)))
